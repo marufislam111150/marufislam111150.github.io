@@ -6,6 +6,16 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়, সহজে: সরকারি চাকরির ফটো ও সিগনেচার, ফটো এডিটর, কভার পেজ, অ্যাসাইনমেন্ট মেকার, লেখা সাজানো, CV, সার্কুলার যোগ্যতা চেক ও রাজশাহী টিউশন ম্যাচিং।" />
 <meta name="theme-color" content="#006a4e" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="কাজসহজ (KajShohoj)" />
+<meta property="og:title" content="কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়" />
+<meta property="og:description" content="সরকারি চাকরির ফটো ও সিগনেচার, ফটো এডিটর, কভার পেজ, অ্যাসাইনমেন্ট মেকার, লেখা সাজানো, CV, যোগ্যতা চেক ও রাজশাহী টিউশন ম্যাচিং — ৩ বার ফ্রি, লগইন লাগবে না।" />
+<meta property="og:url" content="https://marufislam111150.github.io/kajshohoj/" />
+<meta property="og:image" content="https://marufislam111150.github.io/kajshohoj/assets/icon-512.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="কাজসহজ (KajShohoj)" />
+<meta name="twitter:description" content="ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। ৮টি টুল, ৩ বার ফ্রি ব্যবহার।" />
+<meta name="twitter:image" content="https://marufislam111150.github.io/kajshohoj/assets/icon-512.png" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -115,7 +125,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-o
 .spec span{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:600;font-size:15px}
 .drop{border:2px dashed var(--line);border-radius:14px;padding:22px 16px;text-align:center;background:var(--surface2);cursor:pointer;display:block}
 .drop:hover,.drop:focus-within{border-color:var(--green)}
-.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop{position:relative}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:.01;cursor:pointer}
 .drop .big{font-weight:700;font-size:18px;color:var(--green)}
 .drop .sub{color:var(--muted);font-size:15px}
 .preview-box{margin-top:16px;text-align:center}
@@ -174,7 +185,8 @@ input[type=range]{width:100%;height:40px;accent-color:var(--green)}
 /* ---------- Tuition ---------- */
 .role-toggle{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
 .role-toggle label{cursor:pointer}
-.role-toggle input{position:absolute;opacity:0}
+.role-toggle label{position:relative}
+.role-toggle input{position:absolute;inset:0;width:100%;height:100%;opacity:.01;cursor:pointer;margin:0}
 .role-toggle .opt{display:block;text-align:center;padding:14px 8px;border:2px solid var(--line);border-radius:14px;font-weight:700;font-size:18px;background:var(--surface)}
 .role-toggle .opt small{display:block;font-weight:400;color:var(--muted);font-size:15px}
 .role-toggle input:checked + .opt{border-color:var(--green);background:var(--green-soft);color:var(--green)}
@@ -402,6 +414,64 @@ nav.bottom-nav{display:none}
 .lock-tuition-note{margin:14px 0 0}
 @media print{ .lock-overlay,.gate-toast,.free-left-chip{display:none!important} }
 
+/* ---------- Final polish: sharing-ready, balanced, lively ---------- */
+::selection{background:#006a4e;color:#fff}
+:focus-visible{outline:3px solid #f42a41;outline-offset:2px;border-radius:6px}
+.hero{background-image:radial-gradient(rgba(255,255,255,.10) 1.3px,transparent 1.4px),linear-gradient(155deg,#003d2c 0%,#00563f 42%,#006a4e 72%,#008a64 100%);background-size:26px 26px,100% 100%}
+@media(min-width:1024px){ .tool-cards{grid-template-columns:repeat(4,1fr)} }
+.tool-card{position:relative}
+.tool-card::after{content:"›";position:absolute;right:14px;bottom:8px;font-size:24px;font-weight:700;color:rgba(255,255,255,.55);transition:transform .18s,color .18s}
+.tool-card:hover::after,.tool-card:focus-visible::after{transform:translateX(4px);color:#fff}
+@media(min-width:761px){
+  nav.tools .wrap{flex-wrap:nowrap;justify-content:space-between}
+  nav.tools a{font-size:15px;padding:9px 12px;white-space:nowrap}
+}
+nav.tools a.active{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme: dark){ nav.tools a.active{color:#06231a} }
+.how{display:grid;gap:12px;margin:26px 0 2px}
+@media(min-width:760px){ .how{grid-template-columns:repeat(3,1fr);gap:16px} }
+.how-step{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px}
+.how-step .n{flex:0 0 auto;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,#008a64,#00563f);color:#fff;font-weight:800;font-size:20px;
+  box-shadow:0 8px 18px rgba(0,90,60,.28)}
+.how-step b{display:block;font-size:18px;line-height:1.4}
+.how-step small{display:block;color:var(--muted);font-size:15px;line-height:1.5;margin-top:2px}
+.sec-head h2{background-image:linear-gradient(90deg,var(--red),var(--red));background-repeat:no-repeat;
+  background-size:54px 4px;background-position:0 100%;padding-bottom:8px}
+.card{border-color:color-mix(in srgb,var(--line) 70%,var(--green))}
+input[type=text]:focus,input[type=tel]:focus,input[type=email]:focus,input[type=number]:focus,
+input[type=date]:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--green-soft)}
+.drop{transition:border-color .15s,background .15s}
+.drop:hover,.drop:focus-within{background:var(--green-soft)}
+.price-card.hot{position:relative}
+.pop-badge{position:absolute;top:-15px;right:20px;background:var(--red);color:#fff;font-weight:800;
+  font-size:14.5px;padding:5px 16px;border-radius:999px;box-shadow:0 8px 18px rgba(217,43,58,.35)}
+details{transition:border-color .15s}
+details[open]{border-color:var(--green)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"›";flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--green-soft);
+  color:var(--green);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;
+  transition:transform .2s}
+details[open] summary::after{transform:rotate(90deg)}
+footer .foot-grid{display:grid;gap:22px}
+@media(min-width:760px){ footer .foot-grid{grid-template-columns:1.4fr 1fr 1fr} }
+footer h3{color:#fff;font-size:18px;margin:0 0 10px}
+footer .foot-links{list-style:none;margin:0;padding:0}
+footer .foot-links li{margin:7px 0}
+footer .foot-links a{color:rgba(255,255,255,.88);text-decoration:none}
+footer .foot-links a:hover,footer .foot-links a:focus-visible{color:#fff;text-decoration:underline}
+footer .foot-bar{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.22);
+  display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:15px}
+#toTop{position:fixed;right:16px;z-index:45;width:52px;height:52px;border:0;border-radius:50%;cursor:pointer;
+  background:linear-gradient(150deg,#008a64,#00563f);color:#fff;font-size:24px;font-weight:800;line-height:1;
+  box-shadow:0 14px 30px rgba(0,60,40,.35);display:none;
+  bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(min-width:761px){ #toTop{bottom:26px;right:26px} }
+#toTop.show{display:block}
+@media print{ #toTop,.how{display:none!important} }
+
 /* ---------- Print: only the chosen A4 sheet ---------- */
 @media print{
   @page{size:A4;margin:0}
@@ -507,6 +577,12 @@ nav.bottom-nav{display:none}
 </nav>
 
 <main class="wrap">
+
+<div class="how" aria-label="কীভাবে কাজ করে">
+  <div class="how-step"><span class="n" aria-hidden="true">১</span><span><b>টুল বেছে নাও</b><small>উপরের ৮টি টুল থেকে যেটা দরকার, সেটায় চাপ দাও।</small></span></div>
+  <div class="how-step"><span class="n" aria-hidden="true">২</span><span><b>ফটো বা তথ্য দাও</b><small>মোবাইল থেকেই ফটো দাও বা তথ্য লেখো — লগইন লাগবে না।</small></span></div>
+  <div class="how-step"><span class="n" aria-hidden="true">৩</span><span><b>ডাউনলোড করো</b><small>তৈরি ফাইল ডাউনলোড করে ফর্মে দাও বা প্রিন্ট করো।</small></span></div>
+</div>
 
 <!-- ============ 1. PHOTO & SIGNATURE ============ -->
 <section class="tool" id="photo">
@@ -944,6 +1020,7 @@ nav.bottom-nav{display:none}
       </ul>
     </div>
     <div class="price-card hot">
+      <span class="pop-badge">সীমাহীন ব্যবহার</span>
       <h3>মাসিক পাস</h3>
       <div class="amount">৯৯ টাকা <small>/ মাস</small></div>
       <ul>
@@ -1023,10 +1100,40 @@ nav.bottom-nav{display:none}
 
 <footer>
   <div class="wrap">
-    <p class="owner">কাজসহজ (KajShohoj) — মোঃ মারুফ ইসলাম (Md. Maruf Islam), রাজশাহী</p>
-    <p>ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। যোগ্যতা চেকের ফলাফল সাধারণ নির্দেশনা মাত্র — আবেদনের আগে অফিসিয়াল সার্কুলার যাচাই করুন।</p>
+    <div class="foot-grid">
+      <div>
+        <p class="owner">কাজসহজ (KajShohoj) — মোঃ মারুফ ইসলাম (Md. Maruf Islam), রাজশাহী</p>
+        <p>ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। যোগ্যতা চেকের ফলাফল সাধারণ নির্দেশনা মাত্র — আবেদনের আগে অফিসিয়াল সার্কুলার যাচাই করুন।</p>
+      </div>
+      <div>
+        <h3>সব টুল</h3>
+        <ul class="foot-links">
+          <li><a href="#photo">ফটো ও সিগনেচার</a></li>
+          <li><a href="#photo-editor">ফটো এডিটর</a></li>
+          <li><a href="#cover">কভার পেজ</a></li>
+          <li><a href="#assignment">অ্যাসাইনমেন্ট মেকার</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>আরও</h3>
+        <ul class="foot-links">
+          <li><a href="#writing">লেখা সাজানো</a></li>
+          <li><a href="#cv">CV তৈরি</a></li>
+          <li><a href="#eligibility">যোগ্যতা চেক</a></li>
+          <li><a href="#tuition">টিউশন ম্যাচিং</a></li>
+          <li><a href="#pricing">দাম</a></li>
+          <li><a href="#faq">সাধারণ প্রশ্ন</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© ২০২৬ কাজসহজ (KajShohoj)</span>
+      <span>রাজশাহী, বাংলাদেশ</span>
+    </div>
   </div>
 </footer>
+
+<button type="button" id="toTop" aria-label="উপরে যাও">↑</button>
 
 
 <div class="gate-toast" id="gateToast" data-no-i18n role="status" hidden></div>
@@ -1091,6 +1198,21 @@ Object.assign(I18N, {
   "ফ্রি ব্যবহার কয়বার করা যাবে?": "How many free uses do I get?",
   "সব টুল মিলিয়ে মোট ৩ বার ফ্রি ব্যবহার করা যাবে — প্রতিটি ডাউনলোড বা ফলাফল দেখা একবার করে গণনা হয়। শুধু টিউশন মেসেজ তৈরি সবসময় ফ্রি। ৩ বার শেষ হলে মাসিক পাস (৯৯ টাকা) কিনতে হবে: bKash Personal নম্বরে Send Money করে TrxID পাঠালে যাচাই করে আনলক কোড দেওয়া হবে, কোড বসালেই সীমাহীন ব্যবহার চালু হবে।":
     "You get 3 free uses in total across all tools — each download or result counts as one. Only the tuition message is always free. After the 3 uses, buy the monthly pass (99 taka): Send Money to the bKash Personal number, share the TrxID, and after verification you will get an unlock code — enter it for unlimited use."
+});
+Object.assign(I18N, {
+  "কীভাবে কাজ করে": "How it works",
+  "টুল বেছে নাও": "Pick a tool",
+  "উপরের ৮টি টুল থেকে যেটা দরকার, সেটায় চাপ দাও।": "Tap whichever of the 8 tools above you need.",
+  "ফটো বা তথ্য দাও": "Add your photo or details",
+  "মোবাইল থেকেই ফটো দাও বা তথ্য লেখো — লগইন লাগবে না।": "Add a photo or type your details right from your phone — no login needed.",
+  "ডাউনলোড করো": "Download",
+  "তৈরি ফাইল ডাউনলোড করে ফর্মে দাও বা প্রিন্ট করো।": "Download the finished file and submit it with your form, or print it.",
+  "সীমাহীন ব্যবহার": "Unlimited use",
+  "সব টুল": "All tools",
+  "আরও": "More",
+  "© ২০২৬ কাজসহজ (KajShohoj)": "© 2026 KajShohoj",
+  "উপরে যাও": "Back to top",
+  "১": "1", "২": "2", "৩": "3"
 });
 var FREE_LIMIT = 3;
 /* Only a hash of the unlock code ships in the page, so the code
@@ -2384,15 +2506,32 @@ $("copyBkash").addEventListener("click", function(){
   document.querySelectorAll("nav.bottom-nav a[data-nav]").forEach(function(a){
     links[a.getAttribute("data-nav")] = a;
   });
+  var topLinks = {};
+  document.querySelectorAll("nav.tools a[href^='#']").forEach(function(a){
+    topLinks[a.getAttribute("href").slice(1)] = a;
+  });
   if("IntersectionObserver" in window){
     var spy = new IntersectionObserver(function(entries){
       entries.forEach(function(en){
         if(!en.isIntersecting) return;
         Object.keys(links).forEach(function(k){ links[k].classList.toggle("active", k === en.target.id); });
+        Object.keys(topLinks).forEach(function(k){ topLinks[k].classList.toggle("active", k === en.target.id); });
       });
     }, {rootMargin: "-35% 0px -55% 0px"});
-    ["photo","photo-editor","cover","assignment","writing","cv","eligibility","tuition"].forEach(function(id){
+    ["photo","photo-editor","cover","assignment","writing","cv","eligibility","tuition","pricing","faq"].forEach(function(id){
       var el = $(id); if(el) spy.observe(el);
+    });
+  }
+
+  /* Back-to-top button */
+  var toTop = $("toTop");
+  if(toTop){
+    var onScroll = function(){ toTop.classList.toggle("show", window.scrollY > 700); };
+    window.addEventListener("scroll", onScroll, {passive: true});
+    onScroll();
+    toTop.addEventListener("click", function(){
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
     });
   }
 })();
