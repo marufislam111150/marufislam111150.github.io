@@ -1,0 +1,2109 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়, সহজে: সরকারি চাকরির ফটো ও সিগনেচার, ফটো এডিটর, কভার পেজ, অ্যাসাইনমেন্ট মেকার, লেখা সাজানো, CV, সার্কুলার যোগ্যতা চেক ও রাজশাহী টিউশন ম্যাচিং।" />
+<meta name="theme-color" content="#006a4e" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="কাজসহজ" />
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzAwNTYzZiIsImNhdGVnb3JpZXMiOlsiZWR1Y2F0aW9uIiwicHJvZHVjdGl2aXR5IiwidXRpbGl0aWVzIl0sImRlc2NyaXB0aW9uIjoi4Ka44Kaw4KaV4Ka+4Kaw4Ka/IOCmmuCmvuCmleCmsOCmv+CmsCDgpqvgpp/gp4sg4KaTIOCmuOCmv+Cml+CmqOCnh+CmmuCmvuCmsCwg4KaV4Kat4Ka+4KawIOCmquCnh+CmnCwg4KaF4KeN4Kav4Ka+4Ka44Ka+4KaH4Kao4Kau4KeH4Kao4KeN4KafIOCmruCnh+CmleCmvuCmsCwgQ1YsIOCmuOCmvuCmsOCnjeCmleCngeCmsuCmvuCmsCDgpq/gp4vgppfgp43gpq/gpqTgpr4g4Kaa4KeH4KaVIOCmkyDgprDgpr7gppzgprbgpr7gprngp4Ag4Kaf4Ka/4KaJ4Ka24KaoIOCmruCnjeCmr+CmvuCmmuCmv+CmgiDigJQg4Kas4Ka+4KaC4Kay4Ka+4Kav4Ka8IOCmkyDgpofgpoLgprDgp4fgppzgpr/gpqTgp4fgpaQiLCJkaXIiOiJsdHIiLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImljb25zIjpbeyJwdXJwb3NlIjoiYW55Iiwic2l6ZXMiOiIxOTJ4MTkyIiwic3JjIjoiaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJtYXNrYWJsZSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tbWFza2FibGUtNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sImxhbmciOiJibiIsIm5hbWUiOiLgppXgpr7gppzgprjgprngppwgKEthalNob2hvaikg4oCUIOCmm+CmvuCmpOCnjeCmsCDgppMg4Kaa4Ka+4KaV4Kaw4Ka/4Kaq4KeN4Kaw4Ka+4Kaw4KeN4Kal4KeA4Kam4KeH4KawIOCmuOCmrCDgppXgpr7gppwg4KaP4KaVIOCmnOCmvuCmr+CmvOCml+CmvuCmr+CmvCIsIm9yaWVudGF0aW9uIjoicG9ydHJhaXQiLCJzY29wZSI6Ii4uLyIsInNob3J0X25hbWUiOiLgppXgpr7gppzgprjgprngppwiLCJzdGFydF91cmwiOiIuLi8iLCJ0aGVtZV9jb2xvciI6IiMwMDZhNGUifQ==" />
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAbVklEQVR4nO2deZgU1bn/v+85Vb3PDggCRlAMbogIEkUIRBN3xSVq9LrFBSPXxO1GvTHexETibkyMxt+9GFFjXMDELaCCIoqAqIALLggKOoqsM8P0WnXO+/ujesZhm+mZ6pnpgvN56uFhoKb6VPe33/OedzlFGL0fDIaOIrp7AIZgYwRk8IURkMEXRkAGX1ig7h6CIchYMAoy+MBMYQZfGAEZfGF8IIMvjAUy+MLq7gEY2oZaHFvAAADd4u9djFmFlSAMEAECIMAFGMyEvEJoq3NB3v9IEAE6ryfumk/WWKDSggABYkATFDEAMFVpMdCV5Ux7u7JGC5fy1sgBv225GcLHUm0UWgnvfBCTBKkusUnGiS4VPJOjkNdNXyUPdqxRjv29nDVQyWqmMBOwlSgIClgr9GqhF9ru3JCz0HaXWq5LAJNkcNME12nDHjukM69vaBsCJOACEFymxQmZ0EnZ0Jic3VMLMJiQI3YAvS2L4pkiG7CZJANAUvBbtvt0OPdEJFsrFQDJ1HkyMgLqZiSgAAjdS8kJqej56fAAJQFkiHMAN3lCrc8TjLyl8bQYZwJjndBPRXJ3x9NLbRcMi8nthPEbAXUbniy04HIlLk9FL0pF+imZI50hoEk3HcPzfkJAVFOD4Mcj2dvi6WW2C02i2KaIMM4IqBsQDE0A8Wnp8A2b4vu6VlboDCCLt3ZiQAEWENe0Xuo74unb4mmXYGlyqWjuNWHcAcW6lqFALMAlTjDd3hCfkIy4hEbizguouHlrJGaHcxdWNi63lKWLNp2ZSHRXYwGu4CGO9cr6ignJSL3gNLHdmUEbC1BAndBjc/br6ypOToddwX6myJYYAXUpEnCJD8+EXtpQPtyx6gRbXfIZeCu1euIqpqkbyy5rjGriNn3zQjAC6jokoASfl4rM3FBezlRPbHftACwgB2wi/lN94p76RFE0ZAKJXYTn95yXivytPtFIzN2UBBAAA3VCT0xGAFxW2Sj9Le+NBeoKPL9nbDb0t7q8errxffemszrBE5PRazfFXOHLEJpkaqcjAJd435z92MZEurvV04wFNAj9u02xlVI/Gs9KTapD1ymFe9mR8ZyMGNOUukQvLZySecfz6Vjie+vj++YsRdyxgRkfqHMRgCK+fWPioJys8zdZFB0B5IAE04N1iXE96tMEan8Cv0S+Dzsm3rJrfDr8s2S4vsTU4yGBTcTDc/K3m2JKdMQIGQF1Ft63uULRpIZorqMTRBdgA42Cf5YMH5jtyERWsvcVeASgBU9MRvd2ZIpK+o3WQJRpUkOsA79rVmGdgldaWuOKS5PhjOASr/v0JrIfZu0x2dCcsCO5HSsy40R3CgJQgic0Rvq6or7kBYSmwqNrGyOvR5x2+dGlbFmDimd+4oouSoVzgmV3j6cQJJAk/lHGHpa1NLVjzEZAxUcCTHxcOrS7IzLBcREUIBnnpsLtGrERUPHxSv5Oy9iB0Q4AQAI5wcdl7YQSqmDdGx+oyHjzVx8lRmetTAmv3reGgAzwHVeMzlrTYzlRmCttVmFFRgCK9Agn1FOLhvY4E6UAA8QYl7Omx3PktSy2RYC+IcGAABCNylrg7uk19oMANGFkzhKaVGGWxQioyCjA1nRoVurSDh5uEwKyxPs6sq+SBVYNBO4eSxovfRHTNEAJhzhwzoHXil+jaYArUNj4jRNdTAhg4j0d2UOTG0zvkgEw9nflHOFQAS1kxgIVEwJASDCFuZA3vxTx/LZKXaj4jYCKifeu7+vIIHrQHt4t7OOIAm/BLOOLT41u3swnqNR4bbMFaMP4QMWG4Ab/LXVRqGExU1jxCb5+2nELRkDFxwjI4AunuwfgH6dgBRkBFRPPcX4npBDAMLRHe2/BAu0AFreUIKQFCi+HKDkIAJKCQARQm7cR0O9JiaIBMH1i6XVCW8EMBQkGCO/aLoBCchlGQMXE25u5QfLXFtso3jZgXYhX27rK8lIabWMEVGSERlbwgpCW3iZ2gUIDYY1PbL3c1qQLysaIzfbRN4fvw/McXo8UHoorITRBgt4Ma8frUi3gfo0FKjKe1VkQVknBVtASqp7iX4u4+W9CAZhcWJHRgNC0PKTfDKvvp63G4FS1MhDSWCt5VkSBTUVi9+Ft4ft0zBWFLWRKBA2EmV6NuKstLbjQFYARUPFRBDA9HnfXSw7pIC3mifBAmYu2oz/fYpzo4h9MkMDqkJ4Wd6NMKghGSAMxxuKQmh11iUkXfLPGAnUK3pO9bq/INQq2gmCCNMFiuq3CSUsW7QmBGgF1ChqQGsvC6tGEE9dU4hVCXif/u2E1LeEITe0KX5lVWGfBYGK6pdI5JWlHOf8ondKEAQn8ptLJCkjVPgEZH6izDk0kmFaE9c2VTkyVrhFygXJNz8bdf5a5UpMS7btNM4V1IpogNf2pMvdqTFWqDu6j26loIMxYY+kreuRE/sms7aP0tz4CACKSIpBa95qFL+rjLvjSTmhkBERrDipDdXX0Osy4uGduRUhJ1ZEFYxAERMSO46aTQKlOA22xTPKJIfuZryNW6yluS1IiDu6iZZsDVCq6pTr3dMKxOurpl7qABAmdTR8weP/zDj826zhCBFJDktEo8GVS7pcVObGt74FmCKE/+tSd+jxiUehOt0M5QpVLj5a71/bIWh3dph6l39bDYLLt2m9q/2PcUT3KK7t7OEUg1Mr/Met3P9TLPkM00qkayhGqFM2Nqom9st4+QB1OuRCOG1nUsRUfKaWq23j0uKOeu+F2x3WlCEp2ckvaeJyl0gjZauZr6QuupopyqM7yuR1CpUtvRNWxfbN1ggX7eopqAAQEQAqhUo3/vvn+ow86RGkdUIe6bbSGEJmfXuW+PJfKy4quIU8oZYoeLXcn9srWCfhUDwIUiSYSV0++O+s4BHBXuZndQuiqCRQOFX0KcwkhRkLTbdW5s/oURz0ofSfaQ2ktY/GlS9+95/mpV43/SdZxLCk6XUUEMIQQYju1VZpZa+2d5v+l8hOz44h997JOPc752+PUsxpuEYyQbnrowmrJE3fJPFXmSkW6SM//JhwfgCkMABGR65Ynyj66f+ouldXdPZziw027fQNAOpM66ixevRa27WdVrwFNKFMQoGfj7hW9csvD2nKLGRYPhgUCwMxkh+o2rLvonj+cftjhjlKd7QkRkZvLHjhonwMGDNLMLe2Q9+Pizz5ZvOxDKxT2OaUyYYBDo5OSgJxgzSxDtvjuHuqLrxEKdUBA7FkXQlxDKloc0X+ozj5RrsCQRVUPgpVM1VpTLPHs67OenT2jK15PSmxcf83Eaw8YMEhrLeS3qz/vx0dfffG2e29BVU0RvF2mw1Piqg3Wj1IyxMgR52IRjkWFzlfmtH0BTzcEAGFGRAOgRWF9d1Xu0TLlCBaa4BW7FZXAWCAPZhbhKEU68lyZdkGEkGUrRjQc2d450VA4VFFtV1S7SjGzZt1hS6TBsyoxqw8OSYuzN1lHNsqBOYbLTMgIOE1xmq3rTJv/3QLCDKkJjLWWfj6hp5SrGXHlSIaijqUpCqHUA4lbo9GJVaJEJEkw4Do5N51E3XrH3e4zjZXWuWRDjgClYFkIhaVlEUiz7oCUpAMNzIvoeRG3rJrGpsTYtBiZFnvnRLUCQPm2xc1unvI/ERoFvxfmhWE1N6pmxnRtiAGGJq88o/OqIgknfK+zrh0ciEiQAFg5OWTSIFHVo9eovYccdeDIEw4Z179HL2amFj6Q9+PXG9Yt+XzZp1/Xvv/5p4s+X7Z01WeNG9dDKUQiIhQmQLV/KS4AYihq+pum3Rwa6NC+WVGtaXCWaprSDgQ4xO+EOSV4UZi/tHhZSCsvVcskGNS0/upUdmoBESCEAKhJN9S7d9/Dh444bsTosfsP611V066r1a5fu+CTD2a8Pe+Fd+av+vJzMCOWkEIo3W4PiVooifOVN3llbHWq9+8AExiSQYCirqvk30kFJIiEEK5SSKegVXXP3j88cOSpo37wgyHDq8sqvHO01ppZCkHbiQN96/cQpBDNvQyN6dQLixZMfuFf09+eh2xaxMtB0B0NDIrN9bOFMsRm+umGDhDCCYd0+Yt2J1IIEFQ2i0xaJMrH7jf0J98/6tgRo/o02RulNcCCtqub7eHpCUBztu6ND9+9ddrDT78+C0QyGlOdlt7qRggn7hQCIiIhhNaaU0kw777bgNMPO+LMsUcN2X1P74QO62ZrPCU1+VV4/q03rnng7g8++UCUVzLzDpaH2fEF5FUzuq6LVBKRyLj9D7rwyPEnjByTiEQBMLNiLYuhm63RWjMghUhmM/895S9/euoRhMLCsjo8nZUgO7KA8tLJ5ZBOxiprTjl03CVHn3zo3kO8/3WVEiJvJDqV5vKBx1576YI/3pjKZEQ4otvvWZcmO6aAmqSTRTrdo1ef8444dsLRp+zZpx+a5peiTFWFw8xKa0vK+Z98MP63V36zcZ2IxHYMDRHG71ACIpCUws1mkUn17tN/wlEnTzjqpD7VPQAorZvW7d2Do1xbWu+tWnHEdZesqd8gwpEdYC4jjD+0u8dQFJhAQkrl5JBK7tK738RjT73k6JN7VlQhP1tttyqjK3GVsqR889MPx11zccZ1WFrMpdxy2DY7iICklEopNG6q6tFr4rE//s/jTtulMi+dVgI5PmFm7bVSEVH+j7bxNPT43JfP+P1VMpboQLS6pAi8gLwpSW/aFIrHLzpy/H+dcvZ3evYG4Grlc23FYK2/XY0XgtLay3KIVttHXOVa0rr0/91x35MPyoqqQMeHAiwg73NSqSSAkw474oafXDh0wCAUw+po1lqzJbdbve+p5It1a2rXr4lHomXRWFWirCKWaHlOK/OmZ7oyuex+P/+PlV+toiA7Q8HLxntIKVUupxpTw/YZ+ruzLznmoEMBKK0EiVY++NZpCgAKQUJIuFrNeOuNSDh6xAHDtygo85ZU973wzz9Mvsuq6SWFKIvG+1XVDNq1/8hB+4zeZ+iwPQZ7w1B5G7bZu0xEYB2PRG89b+JpN14pIpGAfgoIXD2QBxGphvqqmp6/Ov/nlx1/WkhaXm1yhzt+NLNmbQkpSQJ4b+Xyx+a8+K+Fry9dtODqC6844oDhWxSUeVhCkGUDyOay2Ux63drVi5cuefKlZxCJDu4/4OTvjT338GP32nU3AEqrLcYmhdRan3rIuBFDhi98/x0ZiwfUGQqegIiIc7kzjjh+0rkTB/TqgxaRug6gWTOzFFKQTGUzz775+gMzn5n13tuqcROiMRGLJaLR7f0uA8wgEAkJIckOEYgISuuPVq6YtOzDu575x5ljjrz2x+ft2buvl8HYoiZECHHlCWf85N23grsQC1JJK/INYsk7L/nlFSecDs/dkbJj6mnOM4Cwau03D856bsor01esXA4iRGNWRZUgkUsltW49dUWejJBvNsqfLMJREY2lXXfys088OXfWb868+IoTzkBTMXX+HCkYfPyIw/r1H/jl6loRCnW8orH7CJgPRERQ7pqGjQAc17WtjlhQz2P1lm9LPlt23/Rpj78+s279WoQjsqzMO8HVymqjk9QbUNOxxUtAaw0SJCsrG7KZK++56bWli6f84oayaKxZQwRSSsXDkRMOHnXv1IdENKIDuBwLTGOhh2aNSORvr0xvzKRtq93PM/E6uYQQQog3Pn7v9NuvH371+fc//Y+6dMqqqBShkNJatWVzCocBVymS0qqq+efLzx/5m1/UJRs3a4wkMHDMsENgySCaHwRQQCxD4W++XvXC4gXcnppRZlZaeXVk8z/54JRbrht1zcVPzHrOBayKSpLSVaqTPkJmdl3Xruoxb9H8026/3quYzpcykyBg2MDvxitrtOt2ZXquWARMQAAIRMwPzZ5B+Q362kYzE5EU8v1VK86644ZDf3nhU7Onk2XJRAUBXk9F0ccpiKQQlpSWlJaQSqlQVY+XXpv5u6lTpBD5aZQIQO/K6j136Qsn1579mUuF4AlIseZofObihV+sWyOEaNNsMCCI1jTUXfXA3Qdfdd6jM5+BZcmyCs8mdYbNEUJIIbTjqOQmt6HObahzG+t1JuUoN1RVffOTU5avrpVCeOWLXqBoQO9doVQQLVDwnljIgGXbqbr1U+e9csXxp28zQtOMFxh87u03zrr91w21K9Fzl3BlTc51lNZt3zgRqFWjkD9hsweTSCFVNg3X7btr/wMGDOpX08uW1rpNdR/Vrlry+bJcJkOue/9LT9969qVas5B5f6hvTU8wk6AgPRsBQBDjQAA0M2z7kddeuvy401pfwxMJAAfvufdDl//PP+bO/Nf8OdmN6xFPSMvqjAyUFFIlG/bafdANp//0uOGjtkhuLPrskzufeeyR55789zvzbz7rEill87K/KlbWZTvbFZdgCkhrikQXffLBW8s/HrHn4FYCid7XuVdF1Ykjx5w4cszSLz67d/q0B1/+d7J+A8XLhaAixn+FkCrZcMwh4/5+5Y2VsTi83CoYXpWSEAcO2OvhX9yw3257XPfIfWsa6npXVjev90K2XaxhdDHB84E8pBCcST0y5wUAbXazeOs1pfU+/Qfcc/HVb9855fxjToVyVCoppSyK5yGF0OnkQfsMfeqamytjcVe5zCyFsIS0RD7UqbR2lbrmpLPO+8Gxn33zVcuRK626oyenCAR1o3HNGpHotAWvJjNpKWTrASECpOfYMiutvrtr/wcuu37OpPtH7X+QaqhjraTnRW3ztVqn6TRmlpZ13yW/DNu2q5Qlra112TyGP5w1YfdefdAis5HMZvL+VtCOoFogzSzC4dralS8uWVh4QEgQSSE9GR2295A5k/5656XXxu2QSjVaVse3XvTMz5ihI0fsMdhL1G/vTC8zv0tltdeGRk0SWlO/EUIE0Qa1c2P7UjoEBDE/NOcFKjgglL9nIimkVyJ9xfFnzLt18iH7DnPr6ywhibZ4Q7wfW4E8VUCpHx0wosC2L2ZuNpletdqqdWsgJDddMEBHUC0QPBc1Entp8Zu1G9YCcFzXVUrpb+O8reMVnblK7b/bwNk33Tvx5HPcxgbiQitTW8LMkNag3v2ICvptonx4gMFElM5lP11dC9sOYs9hgAXEYMu2kxvWPT73ZSGEbVmWlFLkixGVVoVkJywpldYhYd1z0ZV3XXqdzqZJ64641UTxiLeTUDt+lzUD+LB2Ze3ar8m2g5gOC1g2fgsUa4rHb5z64IvvLhzQs/egXfvv13/gXn36fadn75YFXK33EEohmFkpffmxP64pKz/3rv8hsiFaLC+2x2Yn6MZMGkC7FlOaWQAvLlnI6aRVUeUGMBsfyDhQM8wMKeuTm16Y/wq0BgO2HYmX7dm77/CB3x29zwGj9x46qE8/z6ttpaWQiCwpHeWePeZIEJ1z+69lOFy4HSIiKLX8m6/a2/kuhFBa//31l2CHg2h+EHQBAQAzSSniZd7nrZkzTvb9FR+///F7D06fFiqvOHD3QSeOGHX8iNH79R/oVaxur2HDlpaj3LNH/6gu2fjzP//erqxyCh0CQ8jZSxdfc+KZhT/Nw+vveWrha+9//L6IJwJaVx+wisRtwgzVohqQSFLYEpE4g3OuWrB08YIlC69/bPK4fYaeM/aY8SPHlEdj2I6MbGk5Sl121MnLV9fePXUKtVGwlp/DtNYUjc9e8taKb74a0KuPV3LU1phZEKWy2Wsf/itJKx+vDiBBDSS2cjBBg11WijUJIaJxq6JKg2a9M+/c23815Mpzbpo25Zv6jZaQRNtIZVhCKK3uPGfi4QeP5k0NbfR4eK8ICMvKNNbf8MQD3jVbn4201pq1EOLSyXcu++wjEY1p5m5/3zp2BHgVVggM1qxdrYgg4wlZXrFyzVfXP/DHoVedM+mphxvSKa80p6XnQkRex9mU//xVpKZHOpdr7QUo/6fSSibK/z7zmcmvPG9bllcU29Ij4qYtFrx+MSnk1Q/9Zcr0qbKsQmmVv04A2cEF1Ew+HaaUsENWRdXquo2/mnzn8P867/G5s7yFf0tTJEi4WvWt7jHpwiuT2XSBL6HBIhy5+C+T/vTvqV4WzIsKNXdAU1OJ2Ypvvjr51uvueOIBmSgPaDdPM4TTxnT3GLqB/P4vmTQc55QxR/7xgsv7VffconuLmR3lvrty+fA9Bm/RWOj5v79+fPLvH7qn5fKbiMDM6dT3Dxx58Q/Hjx48pE9VTfMkuKFx07srP506f/bDr85oqFsv4+Ud2H+z1Aj+KqxDMLOrlAhFKByZ9uqMuR8uue9n14wfMdprhvc8ayIKWfbwPQajqfa0kMuCIOKJVxe/+eqi+bHKmt1qelUnyoloUyb11YZ16zasRS6LaHzHUA+CWJFYRLw9y2VF5eqGjSdNuvqGMyf89sc/ZXCzvWEAm+8QvRmErSsSAdasZTwBIJVJfbTyU3hCIQHLonBERqKKtWK1Y7zzO6kFaoIAKKVEKAwO3fjgn1esrn3g0v+2pfQ05BmijlxTawAkLZK2dwHPiWZmt6kjo5j30X3sLE5062itmWFV1jwy46njb/5lKpcVRP5Dw17s26tlKzjJGzCMgPIw2FWuXVnzwrxXTrzl2nQuSzv6oxGLwg4YSPRzOMq1K6tnLph9+h9/A0C3mdvq7gF3+2Es0OZ4GqqqeXbOjAn/d0fHnnSxU2EEtA0c17Uqq//3mUfvnjHNktI1Gto+O0IytTNQmq1ExVWT7xq2+16jB++/9Q5RADa35jspxgJtG2bWQiitz/3LTY2ZtBQyiNVeXYBxord7aNYyFvvsixUX/PWWZDbrFb9u5lR39whL4TAWqDWUUjJR9sScGQdfe8Fz78zL1+Ebl6gFRkBtoLSWsfjSL1Ycf9OV5/z5d1+sX2sJyeAtrdHOihFQ2yitRSQqIrGHZz4z7Jrz73vxX1JIKUTIsgO6I0IR2amTqYWjNYMgyyvXNW669N6b/jHv5d+ffuGKNV/Dsr3NV7t7gN0G4cxx3T2GIOE9+UClGmFZEAId3Zl6h2Enz8a3G2ZWrGQsrplNqgxGQB0j6HWoRcQ40QZfBLu12dDtmFyYwRdmCjP4wgjI4AsjIIMvjBNt8IWxQAZfmFWYwRfGAhl8YXwggy+MBTL4wgjI4AsjIIMvjIAMvjAlrQZfGAtk8IURkMEXRkAGX5hAosEXxgIZfGGSqQZfGAtk8IURkMEXxok2+MJYIIMvjIAMvjCrMIMvjA9k8IWZwgy+MAIy+MIIyOALIyCDL0xFosEXxgIZfGEEZPCFEZDBFyaQaPCFsUAGXxgBGXxhkqkGXxgLZPCFcaINvjAWyOALIyCDL4yADL4wyVSDL4wFMvjCCMjgCyMggy+MgAy+MIFEgy9MLszgCzOFGXxhBGTwhfGBDL4wFsjgi/8PUwUMmxUVVEoAAAAASUVORK5CYII=" />
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+<title>কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f4; --surface:#ffffff; --surface2:#eef4ee; --ink:#14231a; --muted:#52665a;
+  --line:#d8e3d9; --green:#006a4e; --green-d:#004d38; --green-soft:#e3f0e7;
+  --red:#d92b3a; --amber:#9a6200; --amber-bg:#fdf3dd; --ok:#006a4e; --bad:#b4232f;
+  --shadow:0 10px 30px rgba(0,60,40,.08); --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1511; --surface:#16211a; --surface2:#1b2a20; --ink:#e9f2ec; --muted:#a7bcb0;
+    --line:#2a3d30; --green:#2fbf8f; --green-d:#7fe0bd; --green-soft:#173528;
+    --amber:#f0c36d; --amber-bg:#33280f; --ok:#2fbf8f; --bad:#ff8a94; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;font-size:17px;line-height:1.65;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select,input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:48px}
+a{color:var(--green)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(160deg,#00563f 0%,#006a4e 55%,#00805e 100%);color:#fff;padding:38px 0 30px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,#f42a41 0 62%,transparent 63%);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.hero .place{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:3px 14px;border-radius:999px;font-size:15px;font-weight:600}
+.hero h1{font-family:"Noto Serif Bengali",serif;font-size:clamp(38px,8vw,58px);line-height:1.15;margin:14px 0 6px;font-weight:800}
+.hero h1 .en{display:block;font-family:"Hind Siliguri",sans-serif;font-size:clamp(16px,3.4vw,20px);font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:4px}
+.hero p.lead{font-size:clamp(18px,4vw,21px);max-width:640px;margin:8px 0 20px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hero-chips span{background:#fff;color:#004d38;font-weight:700;font-size:15px;padding:6px 14px;border-radius:999px}
+.hero-chips span b{color:var(--red)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.lang-toggle{display:flex;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px}
+.lang-toggle button{border:0;background:transparent;color:#fff;font-weight:700;font-size:16px;padding:8px 20px;border-radius:999px;cursor:pointer;min-height:44px}
+.lang-toggle button.active{background:#fff;color:#004d38}
+html[lang="en"] .sec-head h2 .en{display:none}
+html[lang="en"] .hero h1 .en{text-transform:none;letter-spacing:normal}
+.drop.small{padding:16px 10px}
+.logo-thumb{display:block;height:64px;max-width:100%;object-fit:contain;margin:12px auto 0}
+.btn.small{padding:8px 18px;min-height:44px;font-size:15px;margin-top:10px}
+.cover-logos{display:flex;justify-content:center;align-items:center;gap:5cqw;margin-top:1cqw}
+.cover-logos img{height:15cqw;max-width:25cqw;object-fit:contain}
+.cover-page.has-logo .uni{margin-top:3.5cqw}
+
+/* ---------- Nav ---------- */
+nav.tools{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.tools .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+nav.tools a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;
+  padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);min-height:44px;display:flex;align-items:center}
+nav.tools a:hover,nav.tools a:focus-visible{border-color:var(--green);color:var(--green)}
+
+/* ---------- Sections ---------- */
+section.tool{padding:38px 0 8px;scroll-margin-top:118px}
+.sec-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.sec-ico{flex:0 0 auto;width:52px;height:52px;border-radius:14px;background:var(--green-soft);color:var(--green);
+  display:flex;align-items:center;justify-content:center}
+.sec-ico svg{width:28px;height:28px}
+.sec-head h2{margin:0;font-size:clamp(24px,5.4vw,32px);line-height:1.3;font-weight:700}
+.sec-head h2 .en{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase;display:block}
+.sec-head p{margin:4px 0 0;color:var(--muted);max-width:720px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.grid2{display:grid;gap:18px}
+@media(min-width:880px){ .grid2{grid-template-columns:1fr 1fr} .grid2.wide-left{grid-template-columns:5fr 6fr} }
+.free-tag{display:inline-block;background:var(--green-soft);color:var(--green);font-weight:700;font-size:14px;padding:2px 12px;border-radius:999px;vertical-align:middle;margin-left:8px}
+
+/* ---------- Forms ---------- */
+label.f{display:block;font-weight:600;margin:0 0 14px}
+label.f>span{display:block;margin-bottom:5px}
+label.f small{color:var(--muted);font-weight:400}
+input[type=text],input[type=tel],input[type=email],input[type=number],input[type=date],select,textarea{
+  width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);font-size:17px}
+textarea{resize:vertical;min-height:84px;line-height:1.6}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.row2{display:grid;gap:0 14px}
+@media(min-width:560px){ .row2{grid-template-columns:1fr 1fr} }
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;
+  background:var(--green);color:#fff;font-weight:700;font-size:17px;padding:13px 24px;border-radius:12px;min-height:52px;transition:background .15s}
+.btn:hover{background:var(--green-d)}
+@media (prefers-color-scheme: dark){ .btn{color:#06231a} .btn:hover{background:#7fe0bd} }
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.btn.ghost:hover{background:var(--green-soft)}
+.btn[disabled],a.btn.disabled{opacity:.45;pointer-events:none}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{background:var(--amber-bg);color:var(--amber);border-radius:12px;padding:12px 16px;font-size:16px;margin-top:16px}
+.note b{font-weight:700}
+.hint{color:var(--muted);font-size:15px;margin-top:10px}
+
+/* ---------- Photo tool ---------- */
+.spec{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.spec span{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:600;font-size:15px}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:22px 16px;text-align:center;background:var(--surface2);cursor:pointer;display:block}
+.drop:hover,.drop:focus-within{border-color:var(--green)}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop .big{font-weight:700;font-size:18px;color:var(--green)}
+.drop .sub{color:var(--muted);font-size:15px}
+.preview-box{margin-top:16px;text-align:center}
+.preview-box img{max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
+#photoImg{width:220px;height:220px;object-fit:cover}
+#sigImg{width:min(320px,100%);aspect-ratio:300/80;object-fit:contain}
+.file-info{font-weight:700;margin-top:10px;font-size:17px}
+.file-info .ok{color:var(--ok)}
+.sliders{margin-top:14px;display:grid;gap:6px}
+.sliders label{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:10px;font-weight:600;font-size:16px}
+input[type=range]{width:100%;height:40px;accent-color:var(--green)}
+
+/* ---------- A4 previews ---------- */
+.a4-stage{background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.a4{background:#fff;color:#1a1a1a;width:100%;aspect-ratio:210/297;margin:0 auto;box-shadow:0 6px 24px rgba(0,0,0,.16);
+  container-type:inline-size;overflow:hidden;position:relative}
+.cover-page{padding:9cqw 8cqw;text-align:center;font-family:"Noto Serif Bengali","Hind Siliguri",serif}
+.cover-frame{position:absolute;inset:4.5cqw;border:.55cqw double #006a4e;pointer-events:none}
+.cover-frame::before,.cover-frame::after{content:"";position:absolute;width:7cqw;height:7cqw;border:.9cqw solid #006a4e}
+.cover-frame::before{top:-1.1cqw;left:-1.1cqw;border-right:0;border-bottom:0}
+.cover-frame::after{bottom:-1.1cqw;right:-1.1cqw;border-left:0;border-top:0}
+.cover-page .uni{font-size:6.4cqw;font-weight:800;line-height:1.35;color:#004d38;margin-top:5cqw}
+.cover-page .dept{font-size:4.4cqw;font-weight:600;margin-top:1.5cqw}
+.cover-page .rule{width:34cqw;height:.7cqw;background:#d92b3a;margin:4.5cqw auto;border-radius:1cqw}
+.cover-page .course{font-size:4.6cqw;font-weight:700;line-height:1.5}
+.cover-page .assign-label{font-size:4cqw;color:#555;margin-top:6cqw;letter-spacing:.05em}
+.cover-page .assign{font-size:5.6cqw;font-weight:800;line-height:1.45;margin-top:1cqw;padding:0 4cqw}
+.cover-page .who{margin-top:9cqw;font-size:4.3cqw;line-height:1.75;text-align:left;padding:0 6cqw}
+.cover-page .who b{color:#004d38}
+.cover-page .teacher{margin-top:7cqw;font-size:4.3cqw;line-height:1.7}
+.cover-page .teacher .tlabel{color:#555;font-size:3.8cqw}
+.cover-page .date{margin-top:5cqw;font-size:3.9cqw;color:#444}
+
+.cv-page{padding:8cqw 8.5cqw;font-family:"Hind Siliguri",sans-serif;font-size:3.55cqw;line-height:1.6}
+.cv-page .cv-name{font-family:"Noto Serif Bengali",serif;font-size:7cqw;font-weight:800;color:#004d38;line-height:1.25}
+.cv-page .cv-contact{color:#444;font-size:3.5cqw;margin-top:.6cqw}
+.cv-page .cv-rule{height:.8cqw;background:#006a4e;margin:3.4cqw 0 4cqw;border-radius:1cqw}
+.cv-page h3{font-size:4.1cqw;color:#006a4e;margin:4.2cqw 0 1.4cqw;text-transform:uppercase;letter-spacing:.04em;
+  border-bottom:.35cqw solid #cfe3d6;padding-bottom:.8cqw}
+.cv-page p,.cv-page li{font-size:3.55cqw}
+.cv-page p{margin:0;white-space:pre-line}
+.cv-page ul{margin:0;padding-left:5cqw}
+.cv-page .chips{display:flex;flex-wrap:wrap;gap:1.6cqw}
+.cv-page .chips span{background:#e3f0e7;color:#004d38;font-weight:600;padding:.5cqw 2.6cqw;border-radius:99cqw;font-size:3.3cqw}
+
+/* ---------- Eligibility ---------- */
+.result-summary{font-size:19px;font-weight:700;margin:0 0 14px}
+.post{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;background:var(--surface)}
+.post h3{margin:0 0 4px;font-size:19px}
+.post p{margin:4px 0;color:var(--muted)}
+.post .verdict{display:inline-block;font-weight:700;font-size:15px;padding:2px 14px;border-radius:999px;margin-bottom:8px}
+.post.yes{border-color:var(--green)} .post.yes .verdict{background:var(--green-soft);color:var(--green)}
+.post.near{border-color:var(--amber)} .post.near .verdict{background:var(--amber-bg);color:var(--amber)}
+.post.no .verdict{background:var(--surface2);color:var(--muted)}
+
+/* ---------- Tuition ---------- */
+.role-toggle{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.role-toggle label{cursor:pointer}
+.role-toggle input{position:absolute;opacity:0}
+.role-toggle .opt{display:block;text-align:center;padding:14px 8px;border:2px solid var(--line);border-radius:14px;font-weight:700;font-size:18px;background:var(--surface)}
+.role-toggle .opt small{display:block;font-weight:400;color:var(--muted);font-size:15px}
+.role-toggle input:checked + .opt{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.role-toggle input:focus-visible + .opt{outline:2px solid var(--green);outline-offset:2px}
+.fee-box{background:var(--green-soft);border-radius:14px;padding:16px 18px;margin-bottom:18px}
+.fee-box b{color:var(--green)}
+.fee-box p{margin:4px 0}
+#tuitionMsg{min-height:190px;background:var(--surface2)}
+.copied{color:var(--ok);font-weight:700;margin-left:6px}
+
+/* ---------- Pricing ---------- */
+.price-grid{display:grid;gap:16px}
+@media(min-width:760px){ .price-grid{grid-template-columns:1fr 1fr} }
+.price-card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.price-card.hot{border-color:var(--green);border-width:2.5px}
+.price-card h3{margin:0;font-size:21px}
+.price-card .amount{font-size:42px;font-weight:800;color:var(--green);line-height:1.2;margin:8px 0}
+.price-card .amount small{font-size:17px;color:var(--muted);font-weight:600}
+.price-card ul{margin:10px 0 0;padding-left:22px}
+.price-card li{margin:6px 0}
+.bkash{background:var(--green-soft);color:var(--ink);border-radius:12px;padding:16px;margin-top:16px}
+.pay-label{margin:0;font-weight:700;font-size:16px;color:#b0004d}
+@media (prefers-color-scheme: dark){ .pay-label{color:#ff8fbc} }
+.pay-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:6px 0 10px}
+.pay-number{font-size:clamp(27px,7vw,34px);font-weight:800;letter-spacing:.04em;line-height:1.2}
+.btn.small.pay-copy{margin-top:0}
+.bkash p.pay-how{margin:6px 0 0}
+.bkash p.pay-nagad{margin:10px 0 0;color:var(--muted);font-size:15px;font-weight:600}
+
+/* ---------- FAQ / footer ---------- */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 0;min-height:48px}
+details p{margin:0 0 14px;color:var(--muted)}
+footer{margin-top:48px;background:var(--surface);border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted)}
+footer .owner{color:var(--ink);font-weight:700;font-size:18px}
+footer p{margin:6px 0;max-width:760px}
+
+/* ---------- Premium design upgrade ---------- */
+:root{ --radius:20px; --shadow:0 14px 36px rgba(0,60,40,.10); --shadow-lg:0 22px 48px rgba(0,60,40,.16); }
+body{background-image:radial-gradient(rgba(0,106,78,.055) 1.2px,transparent 1.3px);background-size:26px 26px}
+.hero{background:linear-gradient(155deg,#003d2c 0%,#00563f 42%,#006a4e 72%,#008a64 100%);padding:44px 0 40px}
+.hero::before{content:"";position:absolute;left:-120px;bottom:-160px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14) 0 58%,transparent 59%)}
+.hero::after{right:-56px;top:-86px;width:240px;height:240px;opacity:.92;
+  box-shadow:0 0 0 26px rgba(244,42,65,.16),0 0 0 58px rgba(244,42,65,.08)}
+.hero h1{font-size:clamp(46px,10vw,72px);letter-spacing:.01em;text-shadow:0 3px 18px rgba(0,0,0,.22)}
+.hero h1 .en{font-size:clamp(15px,3.2vw,19px);letter-spacing:.34em}
+.hero p.lead{font-size:clamp(19px,4.2vw,23px);line-height:1.55}
+.hero .place{background:rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.hero-chips span{box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.tool-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+@media(min-width:820px){ .tool-cards{grid-template-columns:repeat(3,1fr);gap:16px} }
+.tool-card{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:#fff;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:16px;
+  backdrop-filter:blur(6px);transition:background .18s,transform .18s,border-color .18s}
+.tool-card:hover,.tool-card:focus-visible{background:rgba(255,255,255,.19);border-color:rgba(255,255,255,.55);transform:translateY(-2px)}
+.tool-card .tc-ico{flex:0 0 auto;width:46px;height:46px;border-radius:13px;background:#fff;color:#006a4e;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.tool-card .tc-ico svg{width:25px;height:25px}
+.tool-card b{display:block;font-size:18px;line-height:1.35}
+.tool-card small{display:block;color:rgba(255,255,255,.86);font-size:14.5px;line-height:1.45;margin-top:2px}
+nav.tools{box-shadow:0 8px 24px rgba(0,60,40,.10)}
+nav.tools a{transition:border-color .15s,color .15s,background .15s}
+nav.tools a:hover,nav.tools a:focus-visible{background:var(--green-soft)}
+section.tool{padding:46px 0 10px;scroll-margin-top:124px}
+.sec-ico{width:56px;height:56px;border-radius:16px;color:#fff;
+  background:linear-gradient(150deg,#008a64,#00563f);box-shadow:0 10px 22px rgba(0,90,60,.28)}
+.sec-head h2{font-family:"Noto Serif Bengali","Hind Siliguri",serif;font-size:clamp(26px,5.6vw,34px)}
+.card,.price-card{transition:box-shadow .2s}
+.card:hover,.price-card:hover{box-shadow:var(--shadow-lg)}
+.btn{background:linear-gradient(150deg,#00805e,#00563f);box-shadow:0 10px 22px rgba(0,90,60,.26)}
+.btn:hover{background:linear-gradient(150deg,#006a4e,#00402e)}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.ghost:hover{background:var(--green-soft)}
+@media (prefers-color-scheme: dark){
+  .btn{background:linear-gradient(150deg,#2fbf8f,#1d9e74)}
+  .btn:hover{background:linear-gradient(150deg,#7fe0bd,#2fbf8f)}
+  .sec-ico{background:linear-gradient(150deg,#1d9e74,#0d5c40)}
+}
+footer{background:linear-gradient(160deg,#003d2c,#00563f);color:rgba(255,255,255,.85);border-top:0}
+footer .owner{color:#fff;font-family:"Noto Serif Bengali",serif;font-size:21px}
+details{box-shadow:var(--shadow)}
+.fee-box{border:1px solid var(--line);box-shadow:var(--shadow)}
+
+/* ---------- Assignment maker document ---------- */
+.assign-doc{background:#fff;color:#1a1a1a;width:100%;margin:0 auto;box-shadow:0 6px 24px rgba(0,0,0,.16);
+  container-type:inline-size;position:relative;padding:8cqw 8.5cqw;font-family:"Hind Siliguri","Noto Sans Bengali",sans-serif}
+.assign-doc .doc-cover{text-align:center;font-family:"Noto Serif Bengali","Hind Siliguri",serif;
+  border:.55cqw double #006a4e;padding:7cqw 5cqw 6cqw;margin-bottom:7cqw}
+.assign-doc .doc-cover img{height:15cqw;max-width:30cqw;object-fit:contain}
+.assign-doc .doc-uni{font-size:6cqw;font-weight:800;color:#004d38;line-height:1.35;margin-top:2cqw}
+.assign-doc .doc-dept{font-size:4.2cqw;font-weight:600;margin-top:1cqw}
+.assign-doc .doc-rule{width:30cqw;height:.7cqw;background:#d92b3a;margin:4cqw auto;border-radius:1cqw}
+.assign-doc .doc-course{font-size:4.3cqw;font-weight:700}
+.assign-doc .doc-label{font-size:3.9cqw;color:#555;margin-top:5cqw}
+.assign-doc .doc-title{font-size:5.4cqw;font-weight:800;line-height:1.45;margin-top:1cqw;padding:0 3cqw}
+.assign-doc .doc-who{margin-top:7cqw;font-size:4.1cqw;line-height:1.75;text-align:left;padding:0 5cqw}
+.assign-doc .doc-who b{color:#004d38}
+.assign-doc .doc-teacher{margin-top:6cqw;font-size:4.1cqw;line-height:1.7}
+.assign-doc .doc-teacher .tlabel{color:#555;font-size:3.7cqw}
+.assign-doc h3.doc-h{font-family:"Noto Serif Bengali",serif;font-size:4.8cqw;color:#004d38;margin:6.5cqw 0 2cqw;
+  border-bottom:.35cqw solid #cfe3d6;padding-bottom:1cqw;line-height:1.4}
+.assign-doc h3.doc-h:first-of-type{margin-top:0}
+.assign-doc p.doc-p{font-size:3.9cqw;line-height:1.85;margin:0 0 2.5cqw;text-align:justify}
+.assign-doc ol.doc-toc{margin:0;padding-left:6cqw;font-size:4cqw;line-height:2}
+.assign-doc .doc-guide{background:#fdf3dd;color:#7a5200;border:.35cqw dashed #d9a441;border-radius:2cqw;
+  padding:2.4cqw 3.4cqw;font-size:3.6cqw;line-height:1.7;margin:2cqw 0 3cqw}
+.assign-doc .doc-lines{height:19cqw;margin:1cqw 0 3.5cqw;
+  background:repeating-linear-gradient(to bottom,transparent 0,transparent 6.1cqw,#c9d8cd 6.1cqw,#c9d8cd 6.45cqw)}
+.assign-doc .doc-refs{font-size:3.8cqw;line-height:2.1;color:#444;margin:0;padding-left:6cqw}
+.assign-status{font-weight:700;color:var(--green);margin-top:12px}
+
+/* ---------- App install + bottom navigation ---------- */
+body{-webkit-tap-highlight-color:transparent}
+.install-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.install-btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;
+  background:#fff;color:#004d38;font-weight:800;font-size:18px;padding:14px 26px;border-radius:999px;
+  min-height:56px;box-shadow:0 12px 26px rgba(0,0,0,.28);transition:transform .15s,box-shadow .15s}
+.install-btn:hover,.install-btn:focus-visible{transform:translateY(-2px);box-shadow:0 16px 32px rgba(0,0,0,.32)}
+.install-btn svg{width:24px;height:24px;flex:0 0 auto}
+.install-btn small{font-weight:600;color:#006a4e;font-size:14px}
+.installed-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:700;font-size:16px;
+  padding:10px 20px;border-radius:999px;min-height:48px}
+.install-panel{margin-top:16px;background:#fff;color:#14231a;border-radius:18px;padding:20px 22px;
+  max-width:640px;box-shadow:0 18px 40px rgba(0,0,0,.30)}
+.install-panel h3{margin:0 0 8px;font-size:20px;color:#004d38}
+.install-panel p{margin:6px 0}
+.install-panel ol{margin:8px 0;padding-left:24px}
+.install-panel li{margin:7px 0}
+.install-panel .honest{color:#52665a;font-size:15px}
+.install-close{margin-top:12px;background:#006a4e;color:#fff;border:0;cursor:pointer;font-weight:700;
+  font-size:16px;padding:11px 24px;border-radius:999px;min-height:48px}
+nav.bottom-nav{display:none}
+@media(max-width:760px){
+  body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  nav.bottom-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+    background:var(--surface);border-top:1px solid var(--line);
+    box-shadow:0 -8px 28px rgba(0,60,40,.14);
+    padding:6px 4px max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  nav.bottom-nav a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:2px;
+    text-decoration:none;color:var(--muted);font-weight:600;font-size:12.5px;line-height:1.25;
+    padding:7px 2px 5px;border-radius:12px;min-height:56px;justify-content:center;text-align:center}
+  nav.bottom-nav a svg{width:24px;height:24px}
+  nav.bottom-nav a.active{color:var(--green);background:var(--green-soft)}
+  section.tool{scroll-margin-top:76px}
+}
+@media print{ nav.bottom-nav,.install-row,.install-panel{display:none!important} }
+
+
+/* ---------- Photo editor + writing improver ---------- */
+.preset-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.preset-row button{border:2px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:9px 18px;font-weight:700;font-size:16px;cursor:pointer;min-height:48px}
+.preset-row button.active{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.ba-grid{display:grid;gap:14px;margin-top:16px}
+@media(min-width:560px){ .ba-grid{grid-template-columns:1fr 1fr} }
+.ba-grid figure{margin:0;text-align:center}
+.ba-grid figcaption{font-weight:700;color:var(--muted);margin-bottom:8px;font-size:15px}
+.ba-grid img,.ba-grid canvas{max-width:100%;max-height:380px;width:auto;height:auto;
+  border:1px solid var(--line);border-radius:10px;background:#fff}
+.check-row{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin-top:14px;cursor:pointer}
+.check-row input{width:24px;height:24px;flex:0 0 auto;margin-top:3px;accent-color:var(--green)}
+.check-row small{display:block;font-weight:400;color:var(--muted)}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:16px}
+@media(min-width:560px){ .stat-grid{grid-template-columns:repeat(4,1fr)} }
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.stat b{display:block;font-size:30px;line-height:1.2;color:var(--green)}
+.stat span{font-size:15px;color:var(--muted);font-weight:600}
+.write-out h3{margin:18px 0 8px;font-size:19px}
+.write-out h3:first-child{margin-top:0}
+.write-out ul{margin:0;padding-left:22px}
+.write-out li{margin:6px 0}
+.write-out .good{color:var(--ok);font-weight:600}
+.word-chips{display:flex;flex-wrap:wrap;gap:8px}
+.word-chips span{background:var(--amber-bg);color:var(--amber);font-weight:700;
+  padding:4px 14px;border-radius:999px;font-size:16px}
+#writeClean{min-height:170px;background:var(--surface2)}
+@media(max-width:760px){
+  nav.bottom-nav a{font-size:11.5px;padding:7px 1px 5px}
+  nav.bottom-nav a svg{width:22px;height:22px}
+}
+
+/* ---------- Print: only the chosen A4 sheet ---------- */
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff;padding:0}
+  .hero,nav.tools,footer,.sec-head,.no-print{display:none!important}
+  section.tool{padding:0;display:none}
+  #cover,#assignment,#cv{display:block;page-break-after:always}
+  .a4-stage{background:#fff;border:0;padding:0;border-radius:0}
+  .a4{width:210mm;height:297mm;box-shadow:none}
+  .assign-doc{box-shadow:none;width:210mm}
+  .grid2{display:block}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="place">রাজশাহী, বাংলাদেশ</span>
+      <div class="lang-toggle" data-no-i18n role="group" aria-label="Language / ভাষা">
+        <button type="button" id="langBn" class="active" aria-pressed="true">বাংলা</button>
+        <button type="button" id="langEn" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <h1>কাজসহজ<span class="en">KajShohoj</span></h1>
+    <p class="lead">ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। সরকারি চাকরির আবেদন, বিশ্ববিদ্যালয়ের অ্যাসাইনমেন্ট আর টিউশন, সব বাংলায়।</p>
+    <div class="hero-chips">
+      <span><b>৮টি</b> টুল</span>
+      <span>ফ্রি দিয়ে শুরু</span>
+      <span>লগইন লাগবে না</span>
+      <span>মোবাইলেই চলবে</span>
+    </div>
+    <div class="install-row">
+      <button type="button" class="install-btn" id="installBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+        <span>অ্যাপ ইনস্টল করো</span><small>Install App</small>
+      </button>
+      <span class="installed-chip" id="installedChip" hidden>অ্যাপ হিসেবে চলছে ✓</span>
+    </div>
+    <div class="install-panel" id="installPanel" hidden>
+      <h3>কীভাবে অ্যাপটা ইনস্টল করবে</h3>
+      <ol>
+        <li><b>Android (Chrome):</b> উপরের ডানদিকের মেনু (⋮) চাপো, তারপর “Install app” অথবা “Add to Home screen” বেছে নাও।</li>
+        <li><b>iPhone (Safari):</b> নিচের Share বাটন চাপো, তারপর “Add to Home Screen” বেছে নাও।</li>
+        <li><b>কম্পিউটার (Chrome / Edge):</b> ঠিকানার পাশের ইনস্টল আইকন চাপো, অথবা মেনু থেকে “Install কাজসহজ” বেছে নাও।</li>
+      </ol>
+      <p class="honest">সৎ কথা: কিছু ব্রাউজারে সরাসরি ইনস্টল বাটন আসে না, তখন উপরের ধাপগুলোই উপায়। ইনস্টল হলে কাজসহজ ফোনের হোম স্ক্রিন থেকে অ্যাপের মতো খুলবে, আর সব টুল আগের মতোই চলবে।</p>
+      <button type="button" class="install-close" id="installClose">বুঝেছি</button>
+    </div>
+    <div class="tool-cards">
+      <a class="tool-card" href="#photo">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg></span>
+        <span><b>ফটো ও সিগনেচার</b><small>চাকরির ফর্মের exact মাপে, 300×300 ও 300×80</small></span>
+      </a>
+
+      <a class="tool-card" href="#photo-editor">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h10M18 8h2M4 16h4M12 16h8"/><circle cx="16" cy="8" r="2.2"/><circle cx="10" cy="16" r="2.2"/></svg></span>
+        <span><b>ফটো এডিটর</b><small>আলো, রং, ক্রপ ও পাসপোর্ট মাপে সাজাও</small></span>
+      </a>
+      <a class="tool-card" href="#cover">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></span>
+        <span><b>কভার পেজ</b><small>ভার্সিটির লোগোসহ A4 কভার পেজ</small></span>
+      </a>
+      <a class="tool-card" href="#assignment">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <span><b>অ্যাসাইনমেন্ট মেকার</b><small>তোমার পয়েন্ট দাও, পুরো কাঠামো সাজিয়ে দিই</small></span>
+      </a>
+
+      <a class="tool-card" href="#writing">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14M5 9h14M5 14h9"/><path d="m15.5 19.5 2 2 4-4.5"/></svg></span>
+        <span><b>লেখা সাজানো</b><small>নিজের লেখার ভুল ধরা ও পরিষ্কার করা</small></span>
+      </a>
+      <a class="tool-card" href="#cv">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+        <span><b>CV তৈরি</b><small>পরিষ্কার এক পৃষ্ঠার A4 CV</small></span>
+      </a>
+      <a class="tool-card" href="#eligibility">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></span>
+        <span><b>যোগ্যতা চেক</b><small>কোন সরকারি চাকরিতে আবেদন করতে পারবে</small></span>
+      </a>
+      <a class="tool-card" href="#tuition">
+        <span class="tc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+        <span><b>টিউশন ম্যাচিং</b><small>রাজশাহীতে টিউটর ও অভিভাবক মেলানো, অগ্রিম ছাড়া</small></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="tools" aria-label="টুলসমূহ">
+  <div class="wrap">
+    <a href="#photo">ফটো ও সিগনেচার</a>
+    <a href="#photo-editor">ফটো এডিটর</a>
+    <a href="#cover">কভার পেজ</a>
+    <a href="#assignment">অ্যাসাইনমেন্ট মেকার</a>
+    <a href="#writing">লেখা সাজানো</a>
+    <a href="#cv">CV তৈরি</a>
+    <a href="#eligibility">যোগ্যতা চেক</a>
+    <a href="#tuition">টিউশন ম্যাচিং</a>
+    <a href="#pricing">দাম</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ 1. PHOTO & SIGNATURE ============ -->
+<section class="tool" id="photo">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg></div>
+    <div>
+      <h2>ফটো ও সিগনেচার প্যাক<span class="free-tag">ফ্রি</span><span class="en">Photo &amp; Signature Pack</span></h2>
+      <p>সরকারি চাকরির (Teletalk) অনলাইন ফর্মের মাপ অনুযায়ী ফটো ও সিগনেচার তৈরি করুন — দোকানে যাওয়ার দরকার নেই।</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">১. আপনার ফটো</h3>
+      <div class="spec"><span>মাপ: 300 × 300 px</span><span>সাইজ: 100 KB-এর নিচে</span><span>ফরম্যাট: JPG</span></div>
+      <label class="drop">
+        <input type="file" id="photoInput" accept="image/*">
+        <span class="big">ফটো বেছে নিন</span><br>
+        <span class="sub">মোবাইলের গ্যালারি থেকে একটি পরিষ্কার ফটো দিন</span>
+      </label>
+      <div class="preview-box" id="photoPreview" hidden>
+        <img id="photoImg" alt="তৈরি করা 300×300 ফটোর প্রিভিউ">
+        <div class="file-info" id="photoInfo" role="status"></div>
+        <div class="sliders">
+          <label>জুম <input type="range" id="photoZoom" min="1" max="2.5" step="0.01" value="1"></label>
+          <label>ডানে–বাঁয়ে <input type="range" id="photoX" min="-100" max="100" step="1" value="0"></label>
+          <label>উপরে–নিচে <input type="range" id="photoY" min="-100" max="100" step="1" value="0"></label>
+        </div>
+        <div class="btn-row"><a class="btn disabled" id="photoDownload" download="photo-300x300.jpg">ফটো ডাউনলোড করুন</a></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">২. আপনার সিগনেচার</h3>
+      <div class="spec"><span>মাপ: 300 × 80 px</span><span>সাইজ: 60 KB-এর নিচে</span><span>ফরম্যাট: JPG</span></div>
+      <label class="drop">
+        <input type="file" id="sigInput" accept="image/*">
+        <span class="big">সিগনেচারের ছবি বেছে নিন</span><br>
+        <span class="sub">সাদা কাগজে কালো কলমে সই করে ছবি তুলে দিন</span>
+      </label>
+      <div class="preview-box" id="sigPreview" hidden>
+        <img id="sigImg" alt="তৈরি করা 300×80 সিগনেচারের প্রিভিউ">
+        <div class="file-info" id="sigInfo" role="status"></div>
+        <div class="sliders">
+          <label>জুম <input type="range" id="sigZoom" min="0.6" max="2" step="0.01" value="1"></label>
+          <label>ডানে–বাঁয়ে <input type="range" id="sigX" min="-100" max="100" step="1" value="0"></label>
+          <label>উপরে–নিচে <input type="range" id="sigY" min="-100" max="100" step="1" value="0"></label>
+        </div>
+        <div class="btn-row"><a class="btn disabled" id="sigDownload" download="signature-300x80.jpg">সিগনেচার ডাউনলোড করুন</a></div>
+      </div>
+    </div>
+  </div>
+  <p class="hint">আপনার ফটো এই ব্রাউজারেই তৈরি হয়, কোনো সার্ভারে পাঠানো হয় না। ফর্ম জমা দেওয়ার আগে ডাউনলোড করা ফাইলের মাপ ও KB উপরে দেখে নিন।</p>
+</section>
+
+
+<!-- ============ PHOTO EDITOR ============ -->
+<section class="tool" id="photo-editor">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h10M18 8h2M4 16h4M12 16h8"/><circle cx="16" cy="8" r="2.2"/><circle cx="10" cy="16" r="2.2"/></svg></div>
+    <div>
+      <h2>ফটো এডিটর<span class="free-tag">ফ্রি</span><span class="en">Photo Editor</span></h2>
+      <p>ফটোর আলো ও রং ঠিক করো, ঘোরাও, পাসপোর্ট বা স্কয়ার মাপে ক্রপ করো — তারপর JPG ডাউনলোড করো। সবকিছু তোমার ব্রাউজারেই হয়।</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <label class="drop">
+      <input type="file" id="editInput" accept="image/*">
+      <span class="big">এডিট করার ফটো বেছে নিন</span><br>
+      <span class="sub">মোবাইলের গ্যালারি থেকে যেকোনো ফটো দিন</span>
+    </label>
+
+    <div id="editBody" hidden>
+      <div class="ba-grid">
+        <figure>
+          <figcaption>আগের ফটো</figcaption>
+          <img id="editBefore" alt="এডিটের আগের আসল ফটো">
+        </figure>
+        <figure>
+          <figcaption>এডিটের পর</figcaption>
+          <canvas id="editCanvas" aria-label="এডিট করা ফটোর প্রিভিউ"></canvas>
+        </figure>
+      </div>
+      <div class="file-info" id="editInfo" role="status" style="text-align:center"></div>
+
+      <div class="preset-row" role="group" aria-label="ক্রপের মাপ">
+        <button type="button" data-preset="free" class="active">আসল মাপ</button>
+        <button type="button" data-preset="passport">পাসপোর্ট 35×45 mm</button>
+        <button type="button" data-preset="square">স্কয়ার 1:1</button>
+        <button type="button" id="editRotate">ডানদিকে ঘোরাও 90°</button>
+      </div>
+
+      <div class="sliders">
+        <label>উজ্জ্বলতা <input type="range" id="editBright" min="50" max="150" step="1" value="100"></label>
+        <label>কনট্রাস্ট <input type="range" id="editContrast" min="50" max="150" step="1" value="100"></label>
+        <label>রঙের গাঢ়ত্ব <input type="range" id="editSat" min="0" max="200" step="1" value="100"></label>
+        <label>জুম <input type="range" id="editZoom" min="1" max="2.5" step="0.01" value="1"></label>
+        <label>ডানে–বাঁয়ে <input type="range" id="editX" min="-100" max="100" step="1" value="0"></label>
+        <label>উপরে–নিচে <input type="range" id="editY" min="-100" max="100" step="1" value="0"></label>
+      </div>
+
+      <label class="check-row">
+        <input type="checkbox" id="editWhite">
+        <span>হালকা ব্যাকগ্রাউন্ড সাদা করা
+          <small>ব্যাকগ্রাউন্ড আগে থেকেই হালকা বা প্রায় সাদা হলে এটি তাকে পুরোপুরি সাদা করে দেয়। রঙিন বা জটিল ব্যাকগ্রাউন্ড সরাতে পারে না — পাসপোর্ট ফটোর জন্য সাদা দেয়ালের সামনে ছবি তোলাই সবচেয়ে ভালো।</small>
+        </span>
+      </label>
+
+      <div class="btn-row">
+        <button type="button" class="btn" id="editDownload">এডিট করা ফটো JPG ডাউনলোড</button>
+        <button type="button" class="btn ghost" id="editReset">সব আগের মতো করো</button>
+      </div>
+    </div>
+    <p class="hint">ফটো কোনো সার্ভারে পাঠানো হয় না। চাকরির ফর্মের exact 300×300 মাপ লাগলে উপরের ফটো ও সিগনেচার প্যাক ব্যবহার করো।</p>
+  </div>
+</section>
+
+<!-- ============ 2. COVER PAGE ============ -->
+<section class="tool" id="cover">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div>
+    <div>
+      <h2>অ্যাসাইনমেন্ট কভার পেজ<span class="free-tag">ফ্রি</span><span class="en">Cover Page Maker</span></h2>
+      <p>তথ্য লিখলেই A4 কভার পেজ তৈরি — প্রিভিউ দেখে ছবি (PNG) ডাউনলোড করে প্রিন্ট করুন।</p>
+    </div>
+  </div>
+
+  <div class="grid2 wide-left">
+    <form class="card no-print" id="coverForm" autocomplete="off">
+      <div class="row2">
+        <div class="f" style="margin-bottom:14px">
+          <span style="display:block;font-weight:600;margin-bottom:5px">বিশ্ববিদ্যালয়ের লোগো</span>
+          <label class="drop small">
+            <input type="file" id="uniLogoInput" accept="image/*">
+            <span class="big">লোগো বেছে নিন</span><br>
+            <span class="sub">PNG বা JPG ছবি দিন</span>
+          </label>
+          <img class="logo-thumb" id="uniLogoThumb" alt="বিশ্ববিদ্যালয়ের লোগো" hidden>
+          <button type="button" class="btn ghost small" id="uniLogoRemove" hidden>লোগো সরান</button>
+        </div>
+        <div class="f" style="margin-bottom:14px">
+          <span style="display:block;font-weight:600;margin-bottom:5px">বিভাগের লোগো (ঐচ্ছিক)</span>
+          <label class="drop small">
+            <input type="file" id="deptLogoInput" accept="image/*">
+            <span class="big">লোগো বেছে নিন</span><br>
+            <span class="sub">PNG বা JPG ছবি দিন</span>
+          </label>
+          <img class="logo-thumb" id="deptLogoThumb" alt="বিভাগের লোগো" hidden>
+          <button type="button" class="btn ghost small" id="deptLogoRemove" hidden>লোগো সরান</button>
+        </div>
+      </div>
+      <p class="hint" style="margin:0 0 14px">লোগো কভার পেজের উপরে বসবে এবং PNG ডাউনলোডেও থাকবে।</p>
+      <label class="f"><span>বিশ্ববিদ্যালয়ের নাম</span><input type="text" id="cUni" placeholder="যেমন: বরেন্দ্র বিশ্ববিদ্যালয়, রাজশাহী"></label>
+      <label class="f"><span>বিভাগ (Department)</span><input type="text" id="cDept" placeholder="যেমন: কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং"></label>
+      <div class="row2">
+        <label class="f"><span>কোর্স কোড</span><input type="text" id="cCode" placeholder="CSE 4105"></label>
+        <label class="f"><span>কোর্সের নাম</span><input type="text" id="cCourse" placeholder="Engineering Ethics"></label>
+      </div>
+      <label class="f"><span>অ্যাসাইনমেন্টের শিরোনাম</span><input type="text" id="cTitle" placeholder="অ্যাসাইনমেন্টের বিষয় লিখুন"></label>
+      <div class="row2">
+        <label class="f"><span>আপনার নাম</span><input type="text" id="cName" placeholder="আপনার পুরো নাম"></label>
+        <label class="f"><span>আইডি (ID)</span><input type="text" id="cId" placeholder="232311239"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>সেকশন</span><input type="text" id="cSection" placeholder="F"></label>
+        <label class="f"><span>ব্যাচ</span><input type="text" id="cBatch" placeholder="33rd"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>শিক্ষকের নাম</span><input type="text" id="cTeacher" placeholder="শিক্ষকের নাম"></label>
+        <label class="f"><span>জমা দেওয়ার তারিখ <small>(ঐচ্ছিক)</small></span><input type="date" id="cDate"></label>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="coverDownload">PNG ডাউনলোড</button>
+      </div>
+      <p class="hint">ডাউনলোড করা PNG ছবিটি যেকোনো প্রিন্টের দোকানে A4 মাপে ছাপানো যাবে।</p>
+    </form>
+
+    <div class="a4-stage">
+      <div class="a4 cover-page" id="coverSheet" aria-label="কভার পেজের প্রিভিউ">
+        <div class="cover-frame"></div>
+        <div class="cover-logos" id="coverLogos" hidden>
+          <img id="pUniLogo" alt="বিশ্ববিদ্যালয়ের লোগো" hidden>
+          <img id="pDeptLogo" alt="বিভাগের লোগো" hidden>
+        </div>
+        <div class="uni" id="pUni">আপনার বিশ্ববিদ্যালয়</div>
+        <div class="dept" id="pDept">বিভাগের নাম</div>
+        <div class="rule"></div>
+        <div class="course" id="pCourse">কোর্স কোড ও নাম</div>
+        <div class="assign-label" id="pAssignLabel">অ্যাসাইনমেন্ট</div>
+        <div class="assign" id="pTitle">অ্যাসাইনমেন্টের শিরোনাম</div>
+        <div class="who" id="pWho"></div>
+        <div class="teacher"><span class="tlabel" id="pTeacherLabel">জমা দিতে হবে</span><br><span id="pTeacher">শিক্ষকের নাম</span></div>
+        <div class="date" id="pDate"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. ASSIGNMENT MAKER ============ -->
+<section class="tool" id="assignment">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+    <div>
+      <h2>অ্যাসাইনমেন্ট মেকার<span class="free-tag">ফ্রি</span><span class="en">Assignment Maker</span></h2>
+      <p>তোমার পয়েন্ট দাও, আমরা সাজিয়ে দিই — কভার পেজ, সূচিপত্র, ভূমিকা, প্রতিটি পয়েন্টের আলাদা অংশ, উপসংহার ও তথ্যসূত্রসহ পুরো কাঠামো তৈরি। তারপর নিজের ভাষায় লিখে জমা দাও।</p>
+    </div>
+  </div>
+
+  <div class="grid2 wide-left">
+    <form class="card no-print" id="assignForm" autocomplete="off">
+      <div class="f" style="margin-bottom:14px">
+        <span style="display:block;font-weight:600;margin-bottom:5px">বিশ্ববিদ্যালয়ের লোগো</span>
+        <label class="drop small">
+          <input type="file" id="aLogoInput" accept="image/*">
+          <span class="big">লোগো বেছে নিন</span><br>
+          <span class="sub">PNG বা JPG ছবি দিন</span>
+        </label>
+        <img class="logo-thumb" id="aLogoThumb" alt="বিশ্ববিদ্যালয়ের লোগো" hidden>
+        <button type="button" class="btn ghost small" id="aLogoRemove" hidden>লোগো সরান</button>
+      </div>
+      <label class="f"><span>বিশ্ববিদ্যালয়ের নাম</span><input type="text" id="aUni" placeholder="যেমন: বরেন্দ্র বিশ্ববিদ্যালয়, রাজশাহী"></label>
+      <label class="f"><span>বিভাগ (Department)</span><input type="text" id="aDept" placeholder="যেমন: কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং"></label>
+      <div class="row2">
+        <label class="f"><span>কোর্স কোড</span><input type="text" id="aCode" placeholder="CSE 4105"></label>
+        <label class="f"><span>কোর্সের নাম</span><input type="text" id="aCourse" placeholder="Engineering Ethics"></label>
+      </div>
+      <label class="f"><span>অ্যাসাইনমেন্টের শিরোনাম / বিষয়</span><input type="text" id="aTitle" placeholder="অ্যাসাইনমেন্টের বিষয় লিখুন"></label>
+      <div class="row2">
+        <label class="f"><span>আপনার নাম</span><input type="text" id="aName" placeholder="আপনার পুরো নাম"></label>
+        <label class="f"><span>আইডি (ID)</span><input type="text" id="aId" placeholder="232311239"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>সেকশন</span><input type="text" id="aSection" placeholder="F"></label>
+        <label class="f"><span>শিক্ষকের নাম</span><input type="text" id="aTeacher" placeholder="শিক্ষকের নাম"></label>
+      </div>
+      <label class="f"><span>তোমার পয়েন্ট ও নোট <small>— প্রতি লাইনে একটি পয়েন্ট; চাইলে “শিরোনাম: তোমার নোট” এভাবে লেখো</small></span>
+        <textarea id="aPoints" rows="7" placeholder="ভূমিকা ও পটভূমি: বিষয়টি কেন গুরুত্বপূর্ণ, নিজের নোট লেখো&#10;মূল ধারণা: সংজ্ঞা ও ব্যাখ্যা নিজের ভাষায়&#10;উদাহরণ: বাস্তব জীবনের একটি উদাহরণ&#10;সুবিধা ও সীমাবদ্ধতা&#10;নিজের মতামত"></textarea></label>
+      <div class="btn-row">
+        <button type="button" class="btn" id="assignDownload">পুরো অ্যাসাইনমেন্ট PNG ডাউনলোড</button>
+        <button type="button" class="btn ghost" id="assignCopyCover">কভার পেজের তথ্য নিন</button>
+      </div>
+      <p class="assign-status" id="assignStatus" role="status"></p>
+      <div class="note"><b>সৎ কথা:</b> এই টুল তোমার পয়েন্টগুলোকে সুন্দর কাঠামোয় সাজিয়ে দেয়, কিন্তু অ্যাসাইনমেন্টটা তোমার হয়ে লিখে দেয় না। প্রতিটি অংশ নিজের ভাষায়, নিজের বোঝা অনুযায়ী লিখে জমা দাও — তাহলেই শিখবে, আর ভাইভাতেও আটকাবে না।</div>
+    </form>
+
+    <div class="a4-stage">
+      <div class="assign-doc" id="assignDoc" aria-label="অ্যাসাইনমেন্টের প্রিভিউ"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ WRITING IMPROVER ============ -->
+<section class="tool" id="writing">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14M5 9h14M5 14h9"/><path d="m15.5 19.5 2 2 4-4.5"/></svg></div>
+    <div>
+      <h2>লেখা সাজানো<span class="free-tag">ফ্রি</span><span class="en">Writing Improver</span></h2>
+      <p>বাংলা বা ইংরেজি লেখা বসাও — শব্দ ও বাক্যের হিসাব, বারবার আসা শব্দ, অতিরিক্ত লম্বা বাক্য আর ছোটখাটো ভুল ধরে পরিষ্কার কপি তৈরি করে দিই।</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <label class="f"><span>তোমার লেখা এখানে বসাও</span>
+        <textarea id="writeInput" rows="11" placeholder="নিজের লেখা এখানে পেস্ট করো — বাংলা বা ইংরেজি, দুটোই চলবে।"></textarea></label>
+      <div class="btn-row">
+        <button type="button" class="btn" id="writeAnalyze">লেখা যাচাই ও সাজাও</button>
+        <button type="button" class="btn ghost" id="writeClear">মুছে ফেলো</button>
+      </div>
+      <div class="note"><b>সৎ কথা:</b> এই টুল তোমার নিজের লেখা উন্নত করতে সাহায্য করে। এটি AI ডিটেকশন বা প্ল্যাজিয়ারিজম সরায় না, আর ইন্টারনেটের লেখার সঙ্গে মিলিয়ে প্ল্যাজিয়ারিজম চেকও করে না — সেই ডাটাবেস আমাদের কাছে নেই। নিজের ভাষায় লেখাই নিরাপদ ও সঠিক পথ।</div>
+    </div>
+
+    <div class="card write-out" id="writeResult" aria-live="polite">
+      <p style="margin:0;color:var(--muted)">লেখা বসিয়ে “লেখা যাচাই ও সাজাও” চাপলেই এখানে হিসাব ও পরিষ্কার কপি আসবে।</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. CV BUILDER ============ -->
+<section class="tool" id="cv">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+    <div>
+      <h2>CV তৈরি করুন<span class="free-tag">ফ্রি</span><span class="en">CV Builder</span></h2>
+      <p>পরিষ্কার এক পৃষ্ঠার A4 CV — চাকরি ও ইন্টার্নশিপের আবেদনের জন্য। তথ্য লিখলেই পাশে প্রিভিউ বদলে যাবে।</p>
+    </div>
+  </div>
+
+  <div class="grid2 wide-left">
+    <form class="card no-print" id="cvForm" autocomplete="off">
+      <label class="f"><span>পুরো নাম</span><input type="text" id="vName" placeholder="যেমন: মোঃ মারুফ ইসলাম"></label>
+      <div class="row2">
+        <label class="f"><span>মোবাইল নম্বর</span><input type="tel" id="vPhone" placeholder="01XXXXXXXXX"></label>
+        <label class="f"><span>ইমেইল</span><input type="email" id="vEmail" placeholder="you@example.com"></label>
+      </div>
+      <label class="f"><span>ঠিকানা</span><input type="text" id="vAddress" placeholder="যেমন: রাজশাহী, বাংলাদেশ"></label>
+      <label class="f"><span>লক্ষ্য (Career Objective) <small>— ১–২ লাইন</small></span>
+        <textarea id="vObjective" rows="2" placeholder="যেমন: IT সাপোর্ট ও নেটওয়ার্কিংয়ে দক্ষতা কাজে লাগিয়ে একটি ভালো প্রতিষ্ঠানে ক্যারিয়ার গড়তে চাই।"></textarea></label>
+      <label class="f"><span>শিক্ষা <small>— প্রতি লাইনে একটি</small></span>
+        <textarea id="vEducation" rows="3" placeholder="B.Sc. in CSE, বরেন্দ্র বিশ্ববিদ্যালয় (চলমান)&#10;HSC (বিজ্ঞান), রাজশাহী কলেজিয়েট স্কুল অ্যান্ড কলেজ — GPA 4.75&#10;SSC, মতিহার হাই স্কুল — GPA 5.00"></textarea></label>
+      <label class="f"><span>দক্ষতা (Skills) <small>— কমা দিয়ে আলাদা করুন</small></span>
+        <textarea id="vSkills" rows="2" placeholder="কম্পিউটার ট্রাবলশুটিং, নেটওয়ার্কিং বেসিক, MS Word/Excel, টাইপিং (বাংলা ও ইংরেজি)"></textarea></label>
+      <label class="f"><span>অভিজ্ঞতা <small>— প্রতি লাইনে একটি; না থাকলে খালি রাখুন</small></span>
+        <textarea id="vExperience" rows="3" placeholder="ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট ট্রেইনি, Raj IT, রাজশাহী — সাপোর্ট ইঞ্জিনিয়ারিং"></textarea></label>
+      <div class="btn-row">
+        <button type="button" class="btn" id="cvDownload">PNG ডাউনলোড</button>
+      </div>
+      <p class="hint">শুধু সত্য তথ্য লিখুন — ভুল তথ্য দিলে ইন্টারভিউতে ধরা পড়বেন।</p>
+    </form>
+
+    <div class="a4-stage">
+      <div class="a4 cv-page" id="cvSheet" aria-label="CV-র প্রিভিউ">
+        <div class="cv-name" id="pvName">আপনার নাম</div>
+        <div class="cv-contact" id="pvContact">মোবাইল • ইমেইল • ঠিকানা</div>
+        <div class="cv-rule"></div>
+        <div id="pvObjectiveWrap"><h3 id="cvHObjective">লক্ষ্য</h3><p id="pvObjective">আপনার লক্ষ্য এখানে দেখা যাবে।</p></div>
+        <div id="pvEducationWrap"><h3 id="cvHEducation">শিক্ষা</h3><ul id="pvEducation"></ul></div>
+        <div id="pvSkillsWrap"><h3 id="cvHSkills">দক্ষতা</h3><div class="chips" id="pvSkills"></div></div>
+        <div id="pvExperienceWrap"><h3 id="cvHExperience">অভিজ্ঞতা</h3><ul id="pvExperience"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ELIGIBILITY ============ -->
+<section class="tool" id="eligibility">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></div>
+    <div>
+      <h2>সার্কুলার যোগ্যতা চেক<span class="free-tag">ফ্রি</span><span class="en">Circular Eligibility Checker</span></h2>
+      <p>“আমি কোন সরকারি চাকরির জন্য যোগ্য?” — শিক্ষা, বয়স ও টাইপিং গতি দিয়ে সাধারণ ধারণা নিন।</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <form class="card" id="eligForm">
+      <label class="f"><span>সর্বোচ্চ শিক্ষা</span>
+        <select id="eEdu">
+          <option value="1">SSC / সমমান</option>
+          <option value="2" selected>HSC / সমমান</option>
+          <option value="3">স্নাতক (Bachelor)</option>
+          <option value="4">স্নাতকোত্তর (Masters)</option>
+        </select></label>
+      <label class="f"><span>বয়স (বছর)</span><input type="number" id="eAge" min="14" max="70" value="24" inputmode="numeric"></label>
+      <div class="row2">
+        <label class="f"><span>বাংলা টাইপিং <small>(শব্দ/মিনিট)</small></span><input type="number" id="eTypeBn" min="0" max="120" value="20" inputmode="numeric"></label>
+        <label class="f"><span>ইংরেজি টাইপিং <small>(শব্দ/মিনিট)</small></span><input type="number" id="eTypeEn" min="0" max="120" value="25" inputmode="numeric"></label>
+      </div>
+      <p class="hint">টাইপিং গতি না জানলে 0 দিন — কোন পদে কত লাগে তা ফলাফলে দেখতে পাবেন।</p>
+      <div class="btn-row"><button type="submit" class="btn">আমার যোগ্যতা দেখুন</button></div>
+      <div class="note"><b>মনে রাখুন:</b> এটি সাধারণ নির্দেশনা মাত্র। প্রতিটি সার্কুলারের শর্ত আলাদা হতে পারে — আবেদনের আগে অবশ্যই অফিসিয়াল সার্কুলার পড়ে নিন।</div>
+    </form>
+    <div id="eligResult" aria-live="polite">
+      <div class="card"><p style="margin:0;color:var(--muted)">বাঁয়ে তথ্য দিয়ে “আমার যোগ্যতা দেখুন” চাপলেই এখানে ফলাফল আসবে — কোন পদে আবেদন করতে পারবেন, কোথায় একটু প্রস্তুতি লাগবে।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. TUITION ============ -->
+<section class="tool" id="tuition">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+    <div>
+      <h2>রাজশাহী টিউশন ম্যাচিং<span class="en">Tuition Matching, Rajshahi</span></h2>
+      <p>অভিভাবক টিউটর খুঁজছেন, আর ছাত্ররা টিউশন খুঁজছেন — আমরা দুই পক্ষকে মিলিয়ে দিই। নিচের ফর্ম পূরণ করলেই পাঠানোর মতো মেসেজ তৈরি হয়ে যাবে।</p>
+    </div>
+  </div>
+
+  <div class="fee-box">
+    <p><b>ফি:</b> টিউশন নিশ্চিত হলে প্রথম মাসের বেতনের মাত্র <b>২০–২৫%</b> সার্ভিস ফি।</p>
+    <p><b>অগ্রিম কোনো টাকা নয়</b> — টিউশন শুরু না হলে এক টাকাও দিতে হবে না। বাজারের অনেক মিডিয়া ৫০–৬০% পর্যন্ত নেয়, আমরা তার অর্ধেকেরও কম নিই।</p>
+  </div>
+
+  <div class="grid2">
+    <form class="card" id="tuitionForm" autocomplete="off">
+      <div class="role-toggle" role="radiogroup" aria-label="আপনি কে">
+        <label><input type="radio" name="tRole" value="guardian" checked>
+          <span class="opt">আমি অভিভাবক<small>টিউটর খুঁজছি</small></span></label>
+        <label><input type="radio" name="tRole" value="tutor">
+          <span class="opt">আমি টিউটর<small>টিউশন খুঁজছি</small></span></label>
+      </div>
+      <label class="f"><span>আপনার নাম</span><input type="text" id="tName" placeholder="আপনার নাম লিখুন"></label>
+      <label class="f"><span>রাজশাহীর কোন এলাকা?</span>
+        <select id="tArea">
+          <option>সাহেব বাজার</option><option>লক্ষ্মীপুর</option><option>উপশহর</option><option>কাজলা</option>
+          <option>বিনোদপুর</option><option>তালাইমারি</option><option>শিরোইল</option><option>হেতেমখাঁ</option>
+          <option>কাদিরগঞ্জ</option><option>নওদাপাড়া</option><option>অন্য এলাকা</option>
+        </select></label>
+      <label class="f"><span>ক্লাস ও বিষয়</span><input type="text" id="tSubject" placeholder="যেমন: ক্লাস ৯, গণিত ও ইংরেজি"></label>
+      <div class="row2">
+        <label class="f"><span>সপ্তাহে কয় দিন / সময় <small>(ঐচ্ছিক)</small></span><input type="text" id="tDays" placeholder="যেমন: সপ্তাহে ৪ দিন, বিকাল"></label>
+        <label class="f"><span>বেতন প্রত্যাশা <small>(ঐচ্ছিক)</small></span><input type="text" id="tBudget" placeholder="যেমন: মাসে ৩,০০০ টাকা"></label>
+      </div>
+      <label class="f"><span>মোবাইল নম্বর</span><input type="tel" id="tPhone" placeholder="01XXXXXXXXX"></label>
+      <div class="btn-row"><button type="submit" class="btn">মেসেজ তৈরি করুন</button></div>
+    </form>
+
+    <div class="card">
+      <h3 style="margin-top:0">পাঠানোর মেসেজ</h3>
+      <p class="hint" style="margin-top:0">ফর্ম পূরণ করে “মেসেজ তৈরি করুন” চাপুন। তারপর মেসেজটি কপি করে আমাদের Facebook পেজে বা WhatsApp-এ পাঠিয়ে দিন — আমরা মিলিয়ে দেওয়ার চেষ্টা করব।</p>
+      <textarea id="tuitionMsg" readonly placeholder="আপনার মেসেজ এখানে তৈরি হবে…"></textarea>
+      <div class="btn-row">
+        <button type="button" class="btn" id="copyMsg" disabled>মেসেজ কপি করুন</button>
+        <span class="copied" id="copiedNote" hidden>কপি হয়েছে ✓</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="tool" id="pricing">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></div>
+    <div>
+      <h2>দাম<span class="en">Pricing</span></h2>
+      <p>সব টুল ফ্রি দিয়ে শুরু। যাদের নিয়মিত দরকার, তাদের জন্য সস্তা মাসিক পাস।</p>
+    </div>
+  </div>
+
+  <div class="price-grid">
+    <div class="price-card">
+      <h3>ফ্রি</h3>
+      <div class="amount">০ টাকা</div>
+      <ul>
+        <li>ফটো ও সিগনেচার প্যাক (300×300 / 300×80)</li>
+        <li>অ্যাসাইনমেন্ট কভার পেজ ও অ্যাসাইনমেন্ট মেকার</li>
+        <li>এক পৃষ্ঠার CV</li>
+        <li>সার্কুলার যোগ্যতা চেক</li>
+        <li>ফটো এডিটর (আলো, রং, ক্রপ, পাসপোর্ট মাপ)</li>
+        <li>লেখা সাজানো (শব্দ-বাক্যের হিসাব ও ভুল ধরা)</li>
+        <li>টিউশন মেসেজ তৈরি (ফি শুধু টিউশন পেলে)</li>
+      </ul>
+    </div>
+    <div class="price-card hot">
+      <h3>মাসিক পাস</h3>
+      <div class="amount">৯৯ টাকা <small>/ মাস</small></div>
+      <ul>
+        <li>ফ্রি-র সবকিছু, সীমাহীন ব্যবহার</li>
+        <li>নতুন সার্কুলারের ডেডলাইন মনে করিয়ে দেওয়া</li>
+        <li>CV ও কভার পেজে অগ্রাধিকার সহায়তা</li>
+        <li>টিউশন ম্যাচিংয়ে অগ্রাধিকার</li>
+      </ul>
+      <div class="bkash">
+        <p class="pay-label">bKash Personal (Send Money)</p>
+        <div class="pay-row">
+          <span class="pay-number" id="bkashNumber">01773532803</span>
+          <button type="button" class="btn small pay-copy" id="copyBkash">নম্বর কপি করুন</button>
+          <span class="copied" id="bkashCopied" hidden>কপি হয়েছে ✓</span>
+        </div>
+        <p class="pay-how">মাসিক পাসের জন্য এই নম্বরে ৯৯ টাকা Send Money করুন।</p>
+        <p class="pay-how">টাকা পাঠানোর পর TrxID-টি আমাদের Facebook পেজে বা WhatsApp-এ পাঠিয়ে নিশ্চিত করুন — যাচাই করে আপনার পাস চালু করে দেওয়া হবে।</p>
+        <p class="pay-nagad">Nagad: শীঘ্রই আসছে</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="tool" id="faq">
+  <div class="sec-head">
+    <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12.5V14"/><circle cx="12" cy="17.5" r=".5" fill="currentColor"/></svg></div>
+    <div><h2>সাধারণ প্রশ্ন<span class="en">FAQ</span></h2></div>
+  </div>
+  <details>
+    <summary>ফটো 300×300 আর সিগনেচার 300×80 কেন?</summary>
+    <p>সরকারি চাকরির Teletalk অনলাইন আবেদনে সাধারণত ফটো 300×300 পিক্সেল (100 KB-এর নিচে) এবং সিগনেচার 300×80 পিক্সেল (60 KB-এর নিচে) চাওয়া হয়। আমাদের টুল ঠিক সেই মাপেই তৈরি করে দেয়। কোনো সার্কুলারে ভিন্ন মাপ থাকলে সেই সার্কুলারই অনুসরণ করুন।</p>
+  </details>
+  <details>
+    <summary>আমার ফটো কি কোথাও আপলোড হয়?</summary>
+    <p>না। ফটো ও সিগনেচার আপনার মোবাইল/কম্পিউটারের ব্রাউজারেই তৈরি হয়, আমাদের কোনো সার্ভারে পাঠানো বা রাখা হয় না।</p>
+  </details>
+  <details>
+    <summary>অ্যাসাইনমেন্ট মেকার কি পুরো অ্যাসাইনমেন্ট লিখে দেয়?</summary>
+    <p>না। তুমি তোমার পয়েন্ট ও নোট দিলে টুলটা কভার পেজ, সূচিপত্র, ভূমিকা, প্রতিটি পয়েন্টের অংশ, উপসংহার ও তথ্যসূত্রসহ পুরো কাঠামোটা সাজিয়ে দেয়। লেখাটা নিজের ভাষায় নিজেকেই লিখতে হবে — এতে শেখাও হয়, ভাইভাতেও নিজের লেখা ব্যাখ্যা করতে পারবে।</p>
+  </details>
+  <details>
+    <summary>লেখা সাজানো কি AI বা প্ল্যাজিয়ারিজম সরিয়ে দেয়?</summary>
+    <p>না। এই টুল শুধু তোমার নিজের লেখার হিসাব দেয়, বারবার আসা শব্দ ও লম্বা বাক্য দেখায়, আর অতিরিক্ত স্পেস, দ্বিগুণ যতিচিহ্নের মতো ছোট ভুল ঠিক করে পরিষ্কার কপি দেয়। এটি AI ডিটেকশন এড়াতে বা অন্যের লেখা লুকাতে সাহায্য করে না, আর ইন্টারনেটের সঙ্গে মিলিয়ে প্ল্যাজিয়ারিজম চেকও করে না। নিজের ভাষায় লেখাই সঠিক পথ।</p>
+  </details>
+  <details>
+    <summary>ফটো এডিটরে কি ব্যাকগ্রাউন্ড বদলানো যায়?</summary>
+    <p>আংশিক। ব্যাকগ্রাউন্ড আগে থেকেই হালকা বা প্রায় সাদা হলে “হালকা ব্যাকগ্রাউন্ড সাদা করা” অপশন তাকে পুরোপুরি সাদা করে দেয়। রঙিন বা জটিল ব্যাকগ্রাউন্ড এই টুল সরাতে পারে না — পাসপোর্ট ফটোর জন্য সাদা দেয়ালের সামনে ছবি তোলাই সবচেয়ে ভালো।</p>
+  </details>
+  <details>
+    <summary>টিউশনের ফি কখন দিতে হবে?</summary>
+    <p>শুধু টিউশন নিশ্চিত হয়ে পড়ানো শুরু হলে — প্রথম মাসের বেতনের ২০–২৫%। আগে কোনো অগ্রিম টাকা নেওয়া হয় না, আর টিউশন না পেলে কোনো ফিও নেই।</p>
+  </details>
+  <details>
+    <summary>যোগ্যতা চেকের ফলাফল কি চূড়ান্ত?</summary>
+    <p>না, এটি সাধারণ নির্দেশনা। বয়সসীমা, শিক্ষা ও টাইপিংয়ের শর্ত সার্কুলারভেদে বদলায়। আবেদনের আগে অফিসিয়াল সার্কুলার ভালো করে পড়ে নিন।</p>
+  </details>
+</section>
+
+</main>
+
+<nav class="bottom-nav" aria-label="অ্যাপ নেভিগেশন">
+  <a href="#photo" data-nav="photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg><span>ফটো</span></a>
+  <a href="#photo-editor" data-nav="photo-editor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h10M18 8h2M4 16h4M12 16h8"/><circle cx="16" cy="8" r="2.2"/><circle cx="10" cy="16" r="2.2"/></svg><span>এডিট</span></a>
+  <a href="#cover" data-nav="cover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg><span>কভার</span></a>
+  <a href="#assignment" data-nav="assignment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>অ্যাসাইন</span></a>
+  <a href="#writing" data-nav="writing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M5 9h14M5 14h9"/><path d="m15.5 19.5 2 2 4-4.5"/></svg><span>লেখা</span></a>
+  <a href="#cv" data-nav="cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>CV</span></a>
+  <a href="#eligibility" data-nav="eligibility"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>যোগ্যতা</span></a>
+  <a href="#tuition" data-nav="tuition"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg><span>টিউশন</span></a>
+</nav>
+
+<footer>
+  <div class="wrap">
+    <p class="owner">কাজসহজ (KajShohoj) — মোঃ মারুফ ইসলাম (Md. Maruf Islam), রাজশাহী</p>
+    <p>ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। যোগ্যতা চেকের ফলাফল সাধারণ নির্দেশনা মাত্র — আবেদনের আগে অফিসিয়াল সার্কুলার যাচাই করুন।</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+var $ = function(id){ return document.getElementById(id); };
+var bn = function(n){ return String(n).replace(/[0-9]/g, function(d){ return "০১২৩৪৫৬৭৮৯"[+d]; }); };
+
+
+/* ================= Language toggle (বাংলা / English) ================= */
+var LANG = "bn";
+var I18N = {"রাজশাহী, বাংলাদেশ": "Rajshahi, Bangladesh", "কাজসহজ": "KajShohoj", "KajShohoj": "কাজসহজ", "ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। সরকারি চাকরির আবেদন, বিশ্ববিদ্যালয়ের অ্যাসাইনমেন্ট আর টিউশন, সব বাংলায়।": "Every student & job-seeker task, made easy in one place. Government job applications, university assignments and tuition — all in Bangla and English.", "৮টি": "8", "টুল": "tools", "ফ্রি দিয়ে শুরু": "Start free", "লগইন লাগবে না": "No login needed", "মোবাইলেই চলবে": "Works on mobile", "ফটো ও সিগনেচার": "Photo & Signature", "কভার পেজ": "Cover Page", "CV তৈরি": "CV Builder", "যোগ্যতা চেক": "Eligibility Check", "টিউশন ম্যাচিং": "Tuition Matching", "দাম": "Pricing", "ফটো ও সিগনেচার প্যাক": "Photo & Signature Pack", "ফ্রি": "Free", "সরকারি চাকরির (Teletalk) অনলাইন ফর্মের মাপ অনুযায়ী ফটো ও সিগনেচার তৈরি করুন — দোকানে যাওয়ার দরকার নেই।": "Make your photo and signature in the exact size for government job (Teletalk) online forms — no need to visit a shop.", "১. আপনার ফটো": "1. Your photo", "মাপ: 300 × 300 px": "Size: 300 × 300 px", "সাইজ: 100 KB-এর নিচে": "File: under 100 KB", "ফরম্যাট: JPG": "Format: JPG", "ফটো বেছে নিন": "Choose a photo", "মোবাইলের গ্যালারি থেকে একটি পরিষ্কার ফটো দিন": "Pick a clear photo from your phone gallery", "জুম": "Zoom", "ডানে–বাঁয়ে": "Left–right", "উপরে–নিচে": "Up–down", "ফটো ডাউনলোড করুন": "Download photo", "২. আপনার সিগনেচার": "2. Your signature", "মাপ: 300 × 80 px": "Size: 300 × 80 px", "সাইজ: 60 KB-এর নিচে": "File: under 60 KB", "সিগনেচারের ছবি বেছে নিন": "Choose a signature image", "সাদা কাগজে কালো কলমে সই করে ছবি তুলে দিন": "Sign on white paper with a black pen and take a photo", "সিগনেচার ডাউনলোড করুন": "Download signature", "আপনার ফটো এই ব্রাউজারেই তৈরি হয়, কোনো সার্ভারে পাঠানো হয় না। ফর্ম জমা দেওয়ার আগে ডাউনলোড করা ফাইলের মাপ ও KB উপরে দেখে নিন।": "Your photo is made right in this browser and is never sent to any server. Check the size and KB above before submitting your form.", "অ্যাসাইনমেন্ট কভার পেজ": "Assignment Cover Page", "তথ্য লিখলেই A4 কভার পেজ তৈরি — প্রিভিউ দেখে ছবি (PNG) ডাউনলোড করে প্রিন্ট করুন।": "Type your details and your A4 cover page is ready — check the preview, download the PNG and print it.", "বিশ্ববিদ্যালয়ের লোগো": "University logo", "বিভাগের লোগো (ঐচ্ছিক)": "Department logo (optional)", "বিভাগের লোগো": "Department logo", "লোগো বেছে নিন": "Choose logo", "PNG বা JPG ছবি দিন": "PNG or JPG image", "লোগো সরান": "Remove logo", "লোগো কভার পেজের উপরে বসবে এবং PNG ডাউনলোডেও থাকবে।": "The logo will appear at the top of the cover page and in the PNG download.", "বিশ্ববিদ্যালয়ের নাম": "University name", "বিভাগ (Department)": "Department", "কোর্স কোড": "Course code", "কোর্সের নাম": "Course name", "অ্যাসাইনমেন্টের শিরোনাম": "Assignment title", "আপনার নাম": "Your name", "আইডি (ID)": "ID", "সেকশন": "Section", "ব্যাচ": "Batch", "শিক্ষকের নাম": "Teacher's name", "জমা দেওয়ার তারিখ": "Submission date", "(ঐচ্ছিক)": "(optional)", "PNG ডাউনলোড": "Download PNG", "ডাউনলোড করা PNG ছবিটি যেকোনো প্রিন্টের দোকানে A4 মাপে ছাপানো যাবে।": "The downloaded PNG can be printed at A4 size at any print shop.", "আপনার বিশ্ববিদ্যালয়": "Your University", "বিভাগের নাম": "Department name", "কোর্স কোড ও নাম": "Course code & name", "অ্যাসাইনমেন্ট": "Assignment", "জমা দিতে হবে": "Submitted to", "CV তৈরি করুন": "Build your CV", "পরিষ্কার এক পৃষ্ঠার A4 CV — চাকরি ও ইন্টার্নশিপের আবেদনের জন্য। তথ্য লিখলেই পাশে প্রিভিউ বদলে যাবে।": "A clean one-page A4 CV for job and internship applications. The preview updates as you type.", "পুরো নাম": "Full name", "মোবাইল নম্বর": "Mobile number", "ইমেইল": "Email", "ঠিকানা": "Address", "লক্ষ্য (Career Objective)": "Career Objective", "— ১–২ লাইন": "— 1–2 lines", "শিক্ষা": "Education", "— প্রতি লাইনে একটি": "— one per line", "দক্ষতা (Skills)": "Skills", "— কমা দিয়ে আলাদা করুন": "— separate with commas", "অভিজ্ঞতা": "Experience", "— প্রতি লাইনে একটি; না থাকলে খালি রাখুন": "— one per line; leave blank if none", "শুধু সত্য তথ্য লিখুন — ভুল তথ্য দিলে ইন্টারভিউতে ধরা পড়বেন।": "Write only true information — false details will be caught in the interview.", "মোবাইল • ইমেইল • ঠিকানা": "Mobile • Email • Address", "লক্ষ্য": "Objective", "আপনার লক্ষ্য এখানে দেখা যাবে।": "Your objective will appear here.", "দক্ষতা": "Skills", "সার্কুলার যোগ্যতা চেক": "Circular Eligibility Check", "“আমি কোন সরকারি চাকরির জন্য যোগ্য?” — শিক্ষা, বয়স ও টাইপিং গতি দিয়ে সাধারণ ধারণা নিন।": "“Which government jobs am I eligible for?” — get a general idea from your education, age and typing speed.", "সর্বোচ্চ শিক্ষা": "Highest education", "SSC / সমমান": "SSC / equivalent", "HSC / সমমান": "HSC / equivalent", "স্নাতক (Bachelor)": "Bachelor's degree", "স্নাতকোত্তর (Masters)": "Master's degree", "বয়স (বছর)": "Age (years)", "বাংলা টাইপিং": "Bangla typing", "(শব্দ/মিনিট)": "(words/min)", "ইংরেজি টাইপিং": "English typing", "টাইপিং গতি না জানলে 0 দিন — কোন পদে কত লাগে তা ফলাফলে দেখতে পাবেন।": "If you don't know your typing speed, enter 0 — the results will show how much each post needs.", "আমার যোগ্যতা দেখুন": "Check my eligibility", "মনে রাখুন:": "Remember:", "এটি সাধারণ নির্দেশনা মাত্র। প্রতিটি সার্কুলারের শর্ত আলাদা হতে পারে — আবেদনের আগে অবশ্যই অফিসিয়াল সার্কুলার পড়ে নিন।": "This is general guidance only. Every circular's requirements can differ — always read the official circular before applying.", "বাঁয়ে তথ্য দিয়ে “আমার যোগ্যতা দেখুন” চাপলেই এখানে ফলাফল আসবে — কোন পদে আবেদন করতে পারবেন, কোথায় একটু প্রস্তুতি লাগবে।": "Fill in your details and press “Check my eligibility” — your results will appear here: which posts you can apply for, and where you need a little preparation.", "রাজশাহী টিউশন ম্যাচিং": "Rajshahi Tuition Matching", "অভিভাবক টিউটর খুঁজছেন, আর ছাত্ররা টিউশন খুঁজছেন — আমরা দুই পক্ষকে মিলিয়ে দিই। নিচের ফর্ম পূরণ করলেই পাঠানোর মতো মেসেজ তৈরি হয়ে যাবে।": "Guardians are looking for tutors, and students are looking for tuition — we match the two sides. Fill in the form below and a ready-to-send message will be created.", "ফি:": "Fee:", "টিউশন নিশ্চিত হলে প্রথম মাসের বেতনের মাত্র": "only", "২০–২৫%": "20–25%", "সার্ভিস ফি।": "of the first month's salary as a service fee, once the tuition is confirmed.", "অগ্রিম কোনো টাকা নয়": "No advance payment", "— টিউশন শুরু না হলে এক টাকাও দিতে হবে না। বাজারের অনেক মিডিয়া ৫০–৬০% পর্যন্ত নেয়, আমরা তার অর্ধেকেরও কম নিই।": "— if the tuition doesn't start, you pay nothing. Many media services charge 50–60%; we charge less than half of that.", "আমি অভিভাবক": "I am a guardian", "টিউটর খুঁজছি": "Looking for a tutor", "আমি টিউটর": "I am a tutor", "টিউশন খুঁজছি": "Looking for tuition", "রাজশাহীর কোন এলাকা?": "Which area of Rajshahi?", "সাহেব বাজার": "Shaheb Bazar", "লক্ষ্মীপুর": "Laxmipur", "উপশহর": "Uposhohor", "কাজলা": "Kazla", "বিনোদপুর": "Binodpur", "তালাইমারি": "Talaimari", "শিরোইল": "Shiroil", "হেতেমখাঁ": "Hetemkha", "কাদিরগঞ্জ": "Kadirganj", "নওদাপাড়া": "Naodapara", "অন্য এলাকা": "Other area", "ক্লাস ও বিষয়": "Class & subject", "সপ্তাহে কয় দিন / সময়": "Days per week / time", "বেতন প্রত্যাশা": "Expected salary", "মেসেজ তৈরি করুন": "Create message", "পাঠানোর মেসেজ": "Your message", "ফর্ম পূরণ করে “মেসেজ তৈরি করুন” চাপুন। তারপর মেসেজটি কপি করে আমাদের Facebook পেজে বা WhatsApp-এ পাঠিয়ে দিন — আমরা মিলিয়ে দেওয়ার চেষ্টা করব।": "Fill in the form and press “Create message”. Then copy the message and send it to our Facebook page or WhatsApp — we will try to find you a match.", "মেসেজ কপি করুন": "Copy message", "কপি হয়েছে ✓": "Copied ✓", "সব টুল ফ্রি দিয়ে শুরু। যাদের নিয়মিত দরকার, তাদের জন্য সস্তা মাসিক পাস।": "All tools start free. For those who need them regularly, there is an affordable monthly pass.", "০ টাকা": "0 taka", "ফটো ও সিগনেচার প্যাক (300×300 / 300×80)": "Photo & signature pack (300×300 / 300×80)", "এক পৃষ্ঠার CV": "One-page CV", "টিউশন মেসেজ তৈরি (ফি শুধু টিউশন পেলে)": "Tuition message (fee only if you get a tuition)", "মাসিক পাস": "Monthly Pass", "৯৯ টাকা": "99 taka", "/ মাস": "/ month", "ফ্রি-র সবকিছু, সীমাহীন ব্যবহার": "Everything in Free, unlimited use", "নতুন সার্কুলারের ডেডলাইন মনে করিয়ে দেওয়া": "Deadline reminders for new circulars", "CV ও কভার পেজে অগ্রাধিকার সহায়তা": "Priority help with CV & cover page", "টিউশন ম্যাচিংয়ে অগ্রাধিকার": "Priority in tuition matching", "নম্বর কপি করুন": "Copy number", "মাসিক পাসের জন্য এই নম্বরে ৯৯ টাকা Send Money করুন।": "For the monthly pass, send 99 taka via Send Money to this number.", "টাকা পাঠানোর পর TrxID-টি আমাদের Facebook পেজে বা WhatsApp-এ পাঠিয়ে নিশ্চিত করুন — যাচাই করে আপনার পাস চালু করে দেওয়া হবে।": "After sending, share the TrxID with us on our Facebook page or WhatsApp to confirm — we will verify it and activate your pass.", "Nagad: শীঘ্রই আসছে": "Nagad: coming soon", "সাধারণ প্রশ্ন": "Frequently Asked Questions", "ফটো 300×300 আর সিগনেচার 300×80 কেন?": "Why photo 300×300 and signature 300×80?", "সরকারি চাকরির Teletalk অনলাইন আবেদনে সাধারণত ফটো 300×300 পিক্সেল (100 KB-এর নিচে) এবং সিগনেচার 300×80 পিক্সেল (60 KB-এর নিচে) চাওয়া হয়। আমাদের টুল ঠিক সেই মাপেই তৈরি করে দেয়। কোনো সার্কুলারে ভিন্ন মাপ থাকলে সেই সার্কুলারই অনুসরণ করুন।": "Government job Teletalk online applications usually ask for a 300×300 pixel photo (under 100 KB) and a 300×80 pixel signature (under 60 KB). Our tool makes exactly that size. If a circular asks for a different size, follow that circular.", "আমার ফটো কি কোথাও আপলোড হয়?": "Is my photo uploaded anywhere?", "না। ফটো ও সিগনেচার আপনার মোবাইল/কম্পিউটারের ব্রাউজারেই তৈরি হয়, আমাদের কোনো সার্ভারে পাঠানো বা রাখা হয় না।": "No. Your photo and signature are made in your phone/computer browser and are never sent to or stored on any server of ours.", "টিউশনের ফি কখন দিতে হবে?": "When do I pay the tuition fee?", "শুধু টিউশন নিশ্চিত হয়ে পড়ানো শুরু হলে — প্রথম মাসের বেতনের ২০–২৫%। আগে কোনো অগ্রিম টাকা নেওয়া হয় না, আর টিউশন না পেলে কোনো ফিও নেই।": "Only once the tuition is confirmed and teaching starts — 20–25% of the first month's salary. No advance is taken, and if you don't get a tuition, there is no fee.", "যোগ্যতা চেকের ফলাফল কি চূড়ান্ত?": "Is the eligibility result final?", "না, এটি সাধারণ নির্দেশনা। বয়সসীমা, শিক্ষা ও টাইপিংয়ের শর্ত সার্কুলারভেদে বদলায়। আবেদনের আগে অফিসিয়াল সার্কুলার ভালো করে পড়ে নিন।": "No, it is general guidance. Age limits, education and typing requirements vary by circular. Read the official circular carefully before applying.", "কাজসহজ (KajShohoj) — মোঃ মারুফ ইসলাম (Md. Maruf Islam), রাজশাহী": "KajShohoj — Md. Maruf Islam, Rajshahi", "ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায় — সহজে। যোগ্যতা চেকের ফলাফল সাধারণ নির্দেশনা মাত্র — আবেদনের আগে অফিসিয়াল সার্কুলার যাচাই করুন।": "Every student & job-seeker task, made easy in one place. Eligibility results are general guidance only — verify the official circular before applying.", "টুলসমূহ": "Tools", "তৈরি করা 300×300 ফটোর প্রিভিউ": "Preview of the prepared 300×300 photo", "তৈরি করা 300×80 সিগনেচারের প্রিভিউ": "Preview of the prepared 300×80 signature", "যেমন: বরেন্দ্র বিশ্ববিদ্যালয়, রাজশাহী": "e.g. Varendra University, Rajshahi", "যেমন: কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং": "e.g. Computer Science and Engineering", "অ্যাসাইনমেন্টের বিষয় লিখুন": "Write the assignment topic", "আপনার পুরো নাম": "Your full name", "কভার পেজের প্রিভিউ": "Cover page preview", "যেমন: মোঃ মারুফ ইসলাম": "e.g. Md. Maruf Islam", "যেমন: রাজশাহী, বাংলাদেশ": "e.g. Rajshahi, Bangladesh", "যেমন: IT সাপোর্ট ও নেটওয়ার্কিংয়ে দক্ষতা কাজে লাগিয়ে একটি ভালো প্রতিষ্ঠানে ক্যারিয়ার গড়তে চাই।": "e.g. I want to build a career at a good organisation using my IT support and networking skills.", "B.Sc. in CSE, বরেন্দ্র বিশ্ববিদ্যালয় (চলমান)\nHSC (বিজ্ঞান), রাজশাহী কলেজিয়েট স্কুল অ্যান্ড কলেজ — GPA 4.75\nSSC, মতিহার হাই স্কুল — GPA 5.00": "B.Sc. in CSE, Varendra University (ongoing)\nHSC (Science), Rajshahi Collegiate School and College — GPA 4.75\nSSC, Motihar High School — GPA 5.00", "কম্পিউটার ট্রাবলশুটিং, নেটওয়ার্কিং বেসিক, MS Word/Excel, টাইপিং (বাংলা ও ইংরেজি)": "Computer troubleshooting, networking basics, MS Word/Excel, typing (Bangla & English)", "ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট ট্রেইনি, Raj IT, রাজশাহী — সাপোর্ট ইঞ্জিনিয়ারিং": "Industrial Attachment Trainee, Raj IT, Rajshahi — Support Engineering", "CV-র প্রিভিউ": "CV preview", "আপনি কে": "Who are you", "আপনার নাম লিখুন": "Write your name", "যেমন: ক্লাস ৯, গণিত ও ইংরেজি": "e.g. Class 9, Math & English", "যেমন: সপ্তাহে ৪ দিন, বিকাল": "e.g. 4 days a week, afternoon", "যেমন: মাসে ৩,০০০ টাকা": "e.g. 3,000 taka per month", "আপনার মেসেজ এখানে তৈরি হবে…": "Your message will be created here…", "চাকরির ফর্মের exact মাপে, 300×300 ও 300×80": "Exact job-form size, 300×300 & 300×80", "ভার্সিটির লোগোসহ A4 কভার পেজ": "A4 cover page with your university logo", "অ্যাসাইনমেন্ট মেকার": "Assignment Maker", "তোমার পয়েন্ট দাও, পুরো কাঠামো সাজিয়ে দিই": "Give your points, we build the full structure", "পরিষ্কার এক পৃষ্ঠার A4 CV": "A clean one-page A4 CV", "কোন সরকারি চাকরিতে আবেদন করতে পারবে": "Which government jobs you can apply for", "রাজশাহীতে টিউটর ও অভিভাবক মেলানো, অগ্রিম ছাড়া": "Tutor–guardian matching in Rajshahi, no advance", "তোমার পয়েন্ট দাও, আমরা সাজিয়ে দিই — কভার পেজ, সূচিপত্র, ভূমিকা, প্রতিটি পয়েন্টের আলাদা অংশ, উপসংহার ও তথ্যসূত্রসহ পুরো কাঠামো তৈরি। তারপর নিজের ভাষায় লিখে জমা দাও।": "Give your points and we structure them — cover page, table of contents, introduction, a section for each point, conclusion and references. Then write it in your own words and submit.", "অ্যাসাইনমেন্টের শিরোনাম / বিষয়": "Assignment title / topic", "তোমার পয়েন্ট ও নোট": "Your points & notes", "— প্রতি লাইনে একটি পয়েন্ট; চাইলে “শিরোনাম: তোমার নোট” এভাবে লেখো": "— one point per line; you can write “Heading: your notes”", "পুরো অ্যাসাইনমেন্ট PNG ডাউনলোড": "Download full assignment PNG", "কভার পেজের তথ্য নিন": "Copy cover page details", "সৎ কথা:": "Honestly:", "এই টুল তোমার পয়েন্টগুলোকে সুন্দর কাঠামোয় সাজিয়ে দেয়, কিন্তু অ্যাসাইনমেন্টটা তোমার হয়ে লিখে দেয় না। প্রতিটি অংশ নিজের ভাষায়, নিজের বোঝা অনুযায়ী লিখে জমা দাও — তাহলেই শিখবে, আর ভাইভাতেও আটকাবে না।": "this tool structures your points beautifully, but it does not write the assignment for you. Write each section in your own words, from your own understanding — that is how you learn, and you will not get stuck in the viva.", "ভূমিকা ও পটভূমি: বিষয়টি কেন গুরুত্বপূর্ণ, নিজের নোট লেখো\nমূল ধারণা: সংজ্ঞা ও ব্যাখ্যা নিজের ভাষায়\nউদাহরণ: বাস্তব জীবনের একটি উদাহরণ\nসুবিধা ও সীমাবদ্ধতা\nনিজের মতামত": "Background: why this topic matters, write your notes\nMain idea: definition and explanation in your own words\nExample: a real-life example\nAdvantages and limitations\nYour own opinion", "অ্যাসাইনমেন্টের প্রিভিউ": "Assignment preview", "অ্যাসাইনমেন্ট কভার পেজ ও অ্যাসাইনমেন্ট মেকার": "Assignment cover page & Assignment Maker", "অ্যাসাইনমেন্ট মেকার কি পুরো অ্যাসাইনমেন্ট লিখে দেয়?": "Does the Assignment Maker write the whole assignment for me?", "না। তুমি তোমার পয়েন্ট ও নোট দিলে টুলটা কভার পেজ, সূচিপত্র, ভূমিকা, প্রতিটি পয়েন্টের অংশ, উপসংহার ও তথ্যসূত্রসহ পুরো কাঠামোটা সাজিয়ে দেয়। লেখাটা নিজের ভাষায় নিজেকেই লিখতে হবে — এতে শেখাও হয়, ভাইভাতেও নিজের লেখা ব্যাখ্যা করতে পারবে।": "No. When you give your points and notes, the tool builds the full structure — cover page, contents, introduction, a section for each point, conclusion and references. You still write the text yourself, in your own words — that is how you learn, and you will be able to explain your own writing in the viva.", "অ্যাপ ইনস্টল করো": "Install the app", "Install App": "অ্যাপ ইনস্টল করো", "অ্যাপ হিসেবে চলছে ✓": "Running as an app ✓", "কীভাবে অ্যাপটা ইনস্টল করবে": "How to install the app", "Android (Chrome):": "Android (Chrome):", "উপরের ডানদিকের মেনু (⋮) চাপো, তারপর “Install app” অথবা “Add to Home screen” বেছে নাও।": "Tap the menu (⋮) at the top right, then choose “Install app” or “Add to Home screen”.", "iPhone (Safari):": "iPhone (Safari):", "নিচের Share বাটন চাপো, তারপর “Add to Home Screen” বেছে নাও।": "Tap the Share button below, then choose “Add to Home Screen”.", "কম্পিউটার (Chrome / Edge):": "Computer (Chrome / Edge):", "ঠিকানার পাশের ইনস্টল আইকন চাপো, অথবা মেনু থেকে “Install কাজসহজ” বেছে নাও।": "Click the install icon beside the address bar, or choose “Install KajShohoj” from the menu.", "সৎ কথা: কিছু ব্রাউজারে সরাসরি ইনস্টল বাটন আসে না, তখন উপরের ধাপগুলোই উপায়। ইনস্টল হলে কাজসহজ ফোনের হোম স্ক্রিন থেকে অ্যাপের মতো খুলবে, আর সব টুল আগের মতোই চলবে।": "Honestly: some browsers never show a direct install button — then the steps above are the way. Once installed, KajShohoj opens like an app from your home screen, and every tool works just as before.", "বুঝেছি": "Got it", "ফটো": "Photo", "কভার": "Cover", "যোগ্যতা": "Eligibility", "টিউশন": "Tuition", "অ্যাপ নেভিগেশন": "App navigation", "ফটো এডিটর": "Photo Editor", "আলো, রং, ক্রপ ও পাসপোর্ট মাপে সাজাও": "Light, colour, crop & passport size", "লেখা সাজানো": "Writing Improver", "নিজের লেখার ভুল ধরা ও পরিষ্কার করা": "Spot mistakes in your own writing & clean it up", "ফটোর আলো ও রং ঠিক করো, ঘোরাও, পাসপোর্ট বা স্কয়ার মাপে ক্রপ করো — তারপর JPG ডাউনলোড করো। সবকিছু তোমার ব্রাউজারেই হয়।": "Fix your photo's light and colour, rotate it, crop it to passport or square size — then download the JPG. Everything happens in your browser.", "এডিট করার ফটো বেছে নিন": "Choose a photo to edit", "মোবাইলের গ্যালারি থেকে যেকোনো ফটো দিন": "Pick any photo from your phone gallery", "আগের ফটো": "Before", "এডিটের পর": "After editing", "আসল মাপ": "Original size", "পাসপোর্ট 35×45 mm": "Passport 35×45 mm", "স্কয়ার 1:1": "Square 1:1", "ডানদিকে ঘোরাও 90°": "Rotate right 90°", "উজ্জ্বলতা": "Brightness", "কনট্রাস্ট": "Contrast", "রঙের গাঢ়ত্ব": "Colour saturation", "হালকা ব্যাকগ্রাউন্ড সাদা করা": "Make a light background white", "ব্যাকগ্রাউন্ড আগে থেকেই হালকা বা প্রায় সাদা হলে এটি তাকে পুরোপুরি সাদা করে দেয়। রঙিন বা জটিল ব্যাকগ্রাউন্ড সরাতে পারে না — পাসপোর্ট ফটোর জন্য সাদা দেয়ালের সামনে ছবি তোলাই সবচেয়ে ভালো।": "If the background is already light or nearly white, this makes it fully white. It cannot remove a colourful or busy background — for a passport photo, taking the picture in front of a white wall works best.", "এডিট করা ফটো JPG ডাউনলোড": "Download edited photo (JPG)", "সব আগের মতো করো": "Reset everything", "ফটো কোনো সার্ভারে পাঠানো হয় না। চাকরির ফর্মের exact 300×300 মাপ লাগলে উপরের ফটো ও সিগনেচার প্যাক ব্যবহার করো।": "Your photo is never sent to any server. If you need the exact 300×300 job-form size, use the Photo & Signature Pack above.", "এডিটের আগের আসল ফটো": "Original photo before editing", "এডিট করা ফটোর প্রিভিউ": "Preview of the edited photo", "ক্রপের মাপ": "Crop size", "বাংলা বা ইংরেজি লেখা বসাও — শব্দ ও বাক্যের হিসাব, বারবার আসা শব্দ, অতিরিক্ত লম্বা বাক্য আর ছোটখাটো ভুল ধরে পরিষ্কার কপি তৈরি করে দিই।": "Paste Bangla or English text — we count words and sentences, flag repeated words and over-long sentences, catch small mistakes and give you a cleaned copy.", "তোমার লেখা এখানে বসাও": "Paste your writing here", "নিজের লেখা এখানে পেস্ট করো — বাংলা বা ইংরেজি, দুটোই চলবে।": "Paste your own writing here — Bangla or English, both work.", "লেখা যাচাই ও সাজাও": "Check & clean my writing", "মুছে ফেলো": "Clear", "এই টুল তোমার নিজের লেখা উন্নত করতে সাহায্য করে। এটি AI ডিটেকশন বা প্ল্যাজিয়ারিজম সরায় না, আর ইন্টারনেটের লেখার সঙ্গে মিলিয়ে প্ল্যাজিয়ারিজম চেকও করে না — সেই ডাটাবেস আমাদের কাছে নেই। নিজের ভাষায় লেখাই নিরাপদ ও সঠিক পথ।": "this tool helps you improve your own writing. It does not remove AI detection or plagiarism, and it does not check your text against the internet for plagiarism — we have no such database. Writing in your own words is the safe and right path.", "লেখা বসিয়ে “লেখা যাচাই ও সাজাও” চাপলেই এখানে হিসাব ও পরিষ্কার কপি আসবে।": "Paste your writing and press “Check & clean my writing” — the counts and a cleaned copy will appear here.", "ফটো এডিটর (আলো, রং, ক্রপ, পাসপোর্ট মাপ)": "Photo editor (light, colour, crop, passport size)", "লেখা সাজানো (শব্দ-বাক্যের হিসাব ও ভুল ধরা)": "Writing improver (word/sentence counts & mistake spotting)", "লেখা সাজানো কি AI বা প্ল্যাজিয়ারিজম সরিয়ে দেয়?": "Does the Writing Improver remove AI or plagiarism?", "না। এই টুল শুধু তোমার নিজের লেখার হিসাব দেয়, বারবার আসা শব্দ ও লম্বা বাক্য দেখায়, আর অতিরিক্ত স্পেস, দ্বিগুণ যতিচিহ্নের মতো ছোট ভুল ঠিক করে পরিষ্কার কপি দেয়। এটি AI ডিটেকশন এড়াতে বা অন্যের লেখা লুকাতে সাহায্য করে না, আর ইন্টারনেটের সঙ্গে মিলিয়ে প্ল্যাজিয়ারিজম চেকও করে না। নিজের ভাষায় লেখাই সঠিক পথ।": "No. This tool only counts your own writing, shows repeated words and long sentences, and fixes small mistakes like extra spaces and double punctuation to give a cleaned copy. It does not help evade AI detection or hide copied text, and it does not check plagiarism against the internet. Writing in your own words is the right path.", "ফটো এডিটরে কি ব্যাকগ্রাউন্ড বদলানো যায়?": "Can the Photo Editor change the background?", "আংশিক। ব্যাকগ্রাউন্ড আগে থেকেই হালকা বা প্রায় সাদা হলে “হালকা ব্যাকগ্রাউন্ড সাদা করা” অপশন তাকে পুরোপুরি সাদা করে দেয়। রঙিন বা জটিল ব্যাকগ্রাউন্ড এই টুল সরাতে পারে না — পাসপোর্ট ফটোর জন্য সাদা দেয়ালের সামনে ছবি তোলাই সবচেয়ে ভালো।": "Partly. If the background is already light or nearly white, the “Make a light background white” option makes it fully white. This tool cannot remove a colourful or busy background — for a passport photo, taking the picture in front of a white wall works best.", "এডিট": "Edit", "অ্যাসাইন": "Assign.", "লেখা": "Writing"};
+var num = function(n){ return LANG === "en" ? String(n) : bn(n); };
+var LANG_REFRESH = [];
+var i18nNodes = [], i18nAttrs = [];
+(function collectI18n(){
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  var node;
+  while((node = walker.nextNode())){
+    var parent = node.parentElement;
+    if(!parent || parent.closest("[data-no-i18n]") || parent.tagName === "SCRIPT" || parent.tagName === "STYLE") continue;
+    if(node.nodeValue.trim()) i18nNodes.push({node: node, orig: node.nodeValue});
+  }
+  document.querySelectorAll("[placeholder],[alt],[aria-label]").forEach(function(el){
+    if(el.closest("[data-no-i18n]")) return;
+    ["placeholder","alt","aria-label"].forEach(function(a){
+      if(el.hasAttribute(a)) i18nAttrs.push({el: el, attr: a, orig: el.getAttribute(a)});
+    });
+  });
+})();
+function setLang(l){
+  LANG = l;
+  document.documentElement.lang = l === "en" ? "en" : "bn";
+  document.title = l === "en" ? "KajShohoj (কাজসহজ) — Every student & job-seeker task, made easy" : "কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়";
+  var meta = document.querySelector('meta[name="description"]');
+  if(meta) meta.setAttribute("content", l === "en"
+    ? "KajShohoj — every student & job-seeker task, made easy in one place: government job photo & signature, photo editor, cover page, assignment maker, writing improver, CV, circular eligibility check and Rajshahi tuition matching."
+    : "কাজসহজ (KajShohoj) — ছাত্র ও চাকরিপ্রার্থীদের সব কাজ এক জায়গায়, সহজে: সরকারি চাকরির ফটো ও সিগনেচার, কভার পেজ, অ্যাসাইনমেন্ট মেকার, CV, সার্কুলার যোগ্যতা চেক ও রাজশাহী টিউশন ম্যাচিং।");
+  $("langBn").classList.toggle("active", l === "bn");
+  $("langEn").classList.toggle("active", l === "en");
+  $("langBn").setAttribute("aria-pressed", l === "bn" ? "true" : "false");
+  $("langEn").setAttribute("aria-pressed", l === "en" ? "true" : "false");
+  i18nNodes.forEach(function(it){
+    if(l === "bn"){ it.node.nodeValue = it.orig; return; }
+    var m = it.orig.match(/^(\s*)([\s\S]*?)(\s*)$/);
+    var key = m[2].replace(/\s+/g, " ");
+    if(I18N[key] !== undefined) it.node.nodeValue = m[1] + I18N[key] + m[3];
+  });
+  i18nAttrs.forEach(function(it){
+    it.el.setAttribute(it.attr, l === "en" && I18N[it.orig] !== undefined ? I18N[it.orig] : it.orig);
+  });
+  if(typeof renderCover === "function") renderCover();
+  if(typeof renderCv === "function") renderCv();
+  LANG_REFRESH.forEach(function(fn){ fn(); });
+  window.__noScroll = true;
+  if(document.querySelector("#eligResult .post")) $("eligForm").dispatchEvent(new Event("submit", {cancelable: true}));
+  if($("tuitionMsg").value) $("tuitionForm").dispatchEvent(new Event("submit", {cancelable: true}));
+  window.__noScroll = false;
+}
+$("langBn").addEventListener("click", function(){ setLang("bn"); });
+$("langEn").addEventListener("click", function(){ setLang("en"); });
+
+/* ================= Photo & Signature ================= */
+function setupImageTool(cfg){
+  var img = null, url = null;
+  var input = $(cfg.input), preview = $(cfg.preview), imgEl = $(cfg.img),
+      info = $(cfg.info), dl = $(cfg.download);
+  var zoom = $(cfg.zoom), ox = $(cfg.x), oy = $(cfg.y);
+
+  input.addEventListener("change", function(){
+    var file = input.files && input.files[0];
+    if(!file) return;
+    var src = URL.createObjectURL(file);
+    var image = new Image();
+    image.onload = function(){ img = image; preview.hidden = false; process(); };
+    image.onerror = function(){ info.textContent = LANG === "en" ? "Could not read that image — please choose another." : "ছবিটি পড়া যায়নি — অন্য ছবি দিন।"; preview.hidden = false; };
+    image.src = src;
+  });
+  [zoom, ox, oy].forEach(function(el){ el.addEventListener("input", function(){ if(img) process(); }); });
+  LANG_REFRESH.push(function(){ if(img) process(); });
+
+  function draw(){
+    var c = document.createElement("canvas");
+    c.width = cfg.w; c.height = cfg.h;
+    var ctx = c.getContext("2d");
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, cfg.w, cfg.h);
+    var z = parseFloat(zoom.value);
+    var scale = cfg.mode === "cover"
+      ? Math.max(cfg.w / img.naturalWidth, cfg.h / img.naturalHeight) * z
+      : Math.min(cfg.w / img.naturalWidth, cfg.h / img.naturalHeight) * z;
+    var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
+    var dx = (cfg.w - dw) / 2 + (parseFloat(ox.value) / 100) * cfg.w * 0.5;
+    var dy = (cfg.h - dh) / 2 + (parseFloat(oy.value) / 100) * cfg.h * 0.5;
+    ctx.drawImage(img, dx, dy, dw, dh);
+    return c;
+  }
+
+  function process(){
+    var canvas = draw();
+    var maxBytes = cfg.maxKB * 1024;
+    var qualities = [0.92, 0.85, 0.78, 0.7, 0.62, 0.54, 0.46, 0.38, 0.3];
+    var i = 0;
+    (function attempt(){
+      canvas.toBlob(function(blob){
+        if(!blob) return;
+        if(blob.size > maxBytes && i < qualities.length - 1){ i++; attempt(); return; }
+        if(url) URL.revokeObjectURL(url);
+        url = URL.createObjectURL(blob);
+        imgEl.src = url;
+        dl.href = url;
+        dl.classList.remove("disabled");
+        var kb = (blob.size / 1024).toFixed(1);
+        var ok = blob.size <= maxBytes;
+        info.innerHTML = num(cfg.w) + " × " + num(cfg.h) + " px &nbsp;•&nbsp; " + num(kb) + " KB &nbsp;•&nbsp; JPG " +
+          (ok ? '<span class="ok">✓ ' + (LANG === "en" ? "under " + cfg.maxKB + " KB" : bn(cfg.maxKB) + " KB-এর নিচে") + "</span>"
+              : '<span style="color:var(--bad)">' + (LANG === "en" ? "over " + cfg.maxKB + " KB — try less zoom" : bn(cfg.maxKB) + " KB-এর বেশি — জুম কমিয়ে দেখুন") + "</span>");
+      }, "image/jpeg", qualities[i]);
+    })();
+  }
+}
+setupImageTool({input:"photoInput",preview:"photoPreview",img:"photoImg",info:"photoInfo",download:"photoDownload",
+  zoom:"photoZoom",x:"photoX",y:"photoY",w:300,h:300,maxKB:100,mode:"cover"});
+setupImageTool({input:"sigInput",preview:"sigPreview",img:"sigImg",info:"sigInfo",download:"sigDownload",
+  zoom:"sigZoom",x:"sigX",y:"sigY",w:300,h:80,maxKB:60,mode:"contain"});
+
+/* ================= Canvas text helpers ================= */
+function wrapLines(ctx, text, maxW){
+  var words = String(text).split(/\s+/).filter(Boolean), lines = [], line = "";
+  words.forEach(function(w){
+    var test = line ? line + " " + w : w;
+    if(ctx.measureText(test).width > maxW && line){ lines.push(line); line = w; }
+    else line = test;
+  });
+  if(line) lines.push(line);
+  return lines.length ? lines : [""];
+}
+function drawWrapped(ctx, text, x, y, maxW, lineH, align){
+  ctx.textAlign = align || "left";
+  var lines = wrapLines(ctx, text, maxW);
+  lines.forEach(function(l, i){ ctx.fillText(l, x, y + i * lineH); });
+  return y + lines.length * lineH;
+}
+function downloadCanvas(canvas, name){
+  canvas.toBlob(function(blob){
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+  }, "image/png");
+}
+var SERIF = '"Noto Serif Bengali","Hind Siliguri",serif';
+var SANS = '"Hind Siliguri","Noto Sans Bengali",sans-serif';
+
+/* ================= Cover page ================= */
+function coverData(){
+  return {
+    uni: $("cUni").value.trim(), dept: $("cDept").value.trim(),
+    code: $("cCode").value.trim(), course: $("cCourse").value.trim(),
+    title: $("cTitle").value.trim(), name: $("cName").value.trim(),
+    id: $("cId").value.trim(), section: $("cSection").value.trim(),
+    batch: $("cBatch").value.trim(), teacher: $("cTeacher").value.trim(),
+    date: $("cDate").value
+  };
+}
+function fmtDate(v){
+  if(!v) return "";
+  var p = v.split("-");
+  return num(p[2] + "/" + p[1] + "/" + p[0]);
+}
+function renderCover(){
+  var d = coverData();
+  var en = LANG === "en";
+  $("pUni").textContent = d.uni || (en ? "Your University" : "আপনার বিশ্ববিদ্যালয়");
+  $("pDept").textContent = d.dept || (en ? "Department name" : "বিভাগের নাম");
+  $("pCourse").textContent = [d.code, d.course].filter(Boolean).join(" — ") || (en ? "Course code & name" : "কোর্স কোড ও নাম");
+  $("pAssignLabel").textContent = en ? "Assignment" : "অ্যাসাইনমেন্ট";
+  $("pTitle").textContent = d.title || (en ? "Assignment title" : "অ্যাসাইনমেন্টের শিরোনাম");
+  var rows = [];
+  rows.push("<b>" + (en ? "Name:" : "নাম:") + "</b> " + escapeHtml(d.name || (en ? "Your name" : "আপনার নাম")));
+  if(d.id) rows.push("<b>" + (en ? "ID:" : "আইডি:") + "</b> " + escapeHtml(d.id));
+  if(d.section) rows.push("<b>" + (en ? "Section:" : "সেকশন:") + "</b> " + escapeHtml(d.section));
+  if(d.batch) rows.push("<b>" + (en ? "Batch:" : "ব্যাচ:") + "</b> " + escapeHtml(d.batch));
+  if(d.dept) rows.push("<b>" + (en ? "Department:" : "বিভাগ:") + "</b> " + escapeHtml(d.dept));
+  $("pWho").innerHTML = rows.join("<br>");
+  $("pTeacherLabel").textContent = en ? "Submitted to" : "জমা দিতে হবে";
+  $("pTeacher").textContent = d.teacher || (en ? "Teacher's name" : "শিক্ষকের নাম");
+  $("pDate").textContent = d.date ? (en ? "Submission date: " : "জমা দেওয়ার তারিখ: ") + fmtDate(d.date) : "";
+}
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+$("coverForm").addEventListener("input", renderCover);
+renderCover();
+
+var LOGOS = {uni: null, dept: null};
+function setupLogo(inputId, thumbId, removeId, previewId, key){
+  var input = $(inputId), thumb = $(thumbId), removeBtn = $(removeId), preview = $(previewId);
+  function sync(){
+    var any = !!(LOGOS.uni || LOGOS.dept);
+    $("coverLogos").hidden = !any;
+    $("coverSheet").classList.toggle("has-logo", any);
+  }
+  input.addEventListener("change", function(){
+    var file = input.files && input.files[0];
+    if(!file) return;
+    var src = URL.createObjectURL(file);
+    var image = new Image();
+    image.onload = function(){
+      LOGOS[key] = image;
+      thumb.src = src; thumb.hidden = false;
+      preview.src = src; preview.hidden = false;
+      removeBtn.hidden = false;
+      sync();
+    };
+    image.src = src;
+  });
+  removeBtn.addEventListener("click", function(){
+    LOGOS[key] = null;
+    input.value = "";
+    thumb.hidden = true; thumb.removeAttribute("src");
+    preview.hidden = true; preview.removeAttribute("src");
+    removeBtn.hidden = true;
+    sync();
+  });
+}
+setupLogo("uniLogoInput", "uniLogoThumb", "uniLogoRemove", "pUniLogo", "uni");
+setupLogo("deptLogoInput", "deptLogoThumb", "deptLogoRemove", "pDeptLogo", "dept");
+
+$("coverDownload").addEventListener("click", function(){
+  var d = coverData();
+  var W = 1240, H = 1754, c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  var ctx = c.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = "#006a4e"; ctx.lineWidth = 4;
+  ctx.strokeRect(56, 56, W - 112, H - 112);
+  ctx.lineWidth = 1.5; ctx.strokeRect(72, 72, W - 144, H - 144);
+  ctx.lineWidth = 11; ctx.lineCap = "square";
+  ctx.beginPath(); ctx.moveTo(42, 140); ctx.lineTo(42, 42); ctx.lineTo(140, 42); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(W - 140, H - 42); ctx.lineTo(W - 42, H - 42); ctx.lineTo(W - 42, H - 140); ctx.stroke();
+  var en = LANG === "en";
+  var cx = W / 2, y = 235;
+  var logoImgs = [LOGOS.uni, LOGOS.dept].filter(Boolean);
+  if(logoImgs.length){
+    var maxH = 165, maxW = 300, gap = 64;
+    var sizes = logoImgs.map(function(im){
+      var sc = Math.min(maxW / im.naturalWidth, maxH / im.naturalHeight);
+      return {im: im, w: im.naturalWidth * sc, h: im.naturalHeight * sc};
+    });
+    var totalW = sizes.reduce(function(a, b){ return a + b.w; }, 0) + gap * (sizes.length - 1);
+    var lx = cx - totalW / 2;
+    sizes.forEach(function(sz){
+      ctx.drawImage(sz.im, lx, 118 + (maxH - sz.h) / 2, sz.w, sz.h);
+      lx += sz.w + gap;
+    });
+    y = 385;
+  }
+  ctx.fillStyle = "#004d38"; ctx.font = "800 66px " + SERIF;
+  y = drawWrapped(ctx, d.uni || (en ? "Your University" : "আপনার বিশ্ববিদ্যালয়"), cx, y, W - 260, 84, "center");
+  ctx.fillStyle = "#1a1a1a"; ctx.font = "600 46px " + SERIF;
+  y = drawWrapped(ctx, d.dept || (en ? "Department name" : "বিভাগের নাম"), cx, y + 22, W - 260, 60, "center");
+  ctx.fillStyle = "#d92b3a"; ctx.fillRect(cx - 170, y + 28, 340, 8);
+  y += 105;
+  ctx.fillStyle = "#1a1a1a"; ctx.font = "700 48px " + SERIF;
+  y = drawWrapped(ctx, [d.code, d.course].filter(Boolean).join(" — ") || (en ? "Course code & name" : "কোর্স কোড ও নাম"), cx, y, W - 280, 64, "center");
+  ctx.fillStyle = "#555555"; ctx.font = "400 40px " + SERIF;
+  y = drawWrapped(ctx, en ? "Assignment" : "অ্যাসাইনমেন্ট", cx, y + 58, W - 280, 54, "center");
+  ctx.fillStyle = "#1a1a1a"; ctx.font = "800 58px " + SERIF;
+  y = drawWrapped(ctx, d.title || (en ? "Assignment title" : "অ্যাসাইনমেন্টের শিরোনাম"), cx, y + 26, W - 320, 76, "center");
+  y += 95;
+  ctx.font = "400 44px " + SERIF; ctx.textAlign = "left";
+  var rows = [[en ? "Name:" : "নাম:", d.name || (en ? "Your name" : "আপনার নাম")]];
+  if(d.id) rows.push([en ? "ID:" : "আইডি:", d.id]);
+  if(d.section) rows.push([en ? "Section:" : "সেকশন:", d.section]);
+  if(d.batch) rows.push([en ? "Batch:" : "ব্যাচ:", d.batch]);
+  if(d.dept) rows.push([en ? "Department:" : "বিভাগ:", d.dept]);
+  rows.forEach(function(r){
+    ctx.fillStyle = "#004d38"; ctx.font = "700 44px " + SERIF;
+    ctx.fillText(r[0], 215, y);
+    ctx.fillStyle = "#1a1a1a"; ctx.font = "400 44px " + SERIF;
+    ctx.fillText(r[1], 215 + ctx.measureText(r[0]).width + 18, y);
+    y += 74;
+  });
+  y += 60;
+  ctx.textAlign = "center"; ctx.fillStyle = "#555555"; ctx.font = "400 38px " + SERIF;
+  ctx.fillText(en ? "Submitted to" : "জমা দিতে হবে", cx, y); y += 62;
+  ctx.fillStyle = "#1a1a1a"; ctx.font = "600 46px " + SERIF;
+  y = drawWrapped(ctx, d.teacher || (en ? "Teacher's name" : "শিক্ষকের নাম"), cx, y, W - 280, 60, "center");
+  if(d.date){
+    ctx.fillStyle = "#444444"; ctx.font = "400 40px " + SERIF;
+    ctx.fillText((en ? "Submission date: " : "জমা দেওয়ার তারিখ: ") + fmtDate(d.date), cx, y + 46);
+  }
+  downloadCanvas(c, "cover-page.png");
+});
+
+/* ================= CV ================= */
+function cvData(){
+  return {
+    name: $("vName").value.trim(), phone: $("vPhone").value.trim(),
+    email: $("vEmail").value.trim(), address: $("vAddress").value.trim(),
+    objective: $("vObjective").value.trim(),
+    education: lines($("vEducation").value),
+    skills: $("vSkills").value.split(",").map(function(s){ return s.trim(); }).filter(Boolean),
+    experience: lines($("vExperience").value)
+  };
+}
+function lines(v){ return v.split("\n").map(function(s){ return s.trim(); }).filter(Boolean); }
+function renderCv(){
+  var d = cvData();
+  var en = LANG === "en";
+  $("pvName").textContent = d.name || (en ? "Your name" : "আপনার নাম");
+  $("pvContact").textContent = [d.phone, d.email, d.address].filter(Boolean).join("  •  ") || (en ? "Mobile • Email • Address" : "মোবাইল • ইমেইল • ঠিকানা");
+  $("cvHObjective").textContent = en ? "Objective" : "লক্ষ্য";
+  $("cvHEducation").textContent = en ? "Education" : "শিক্ষা";
+  $("cvHSkills").textContent = en ? "Skills" : "দক্ষতা";
+  $("cvHExperience").textContent = en ? "Experience" : "অভিজ্ঞতা";
+  $("pvObjectiveWrap").style.display = d.objective ? "" : "none";
+  $("pvObjective").textContent = d.objective;
+  fillList("pvEducation", d.education, "pvEducationWrap");
+  fillList("pvExperience", d.experience, "pvExperienceWrap");
+  $("pvSkillsWrap").style.display = d.skills.length ? "" : "none";
+  $("pvSkills").innerHTML = d.skills.map(function(s){ return "<span>" + escapeHtml(s) + "</span>"; }).join("");
+}
+function fillList(id, items, wrapId){
+  $(wrapId).style.display = items.length ? "" : "none";
+  $(id).innerHTML = items.map(function(s){ return "<li>" + escapeHtml(s) + "</li>"; }).join("");
+}
+$("cvForm").addEventListener("input", renderCv);
+renderCv();
+
+$("cvDownload").addEventListener("click", function(){
+  var d = cvData();
+  var W = 1240, H = 1754, M = 105, c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  var ctx = c.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
+  var y = 150;
+  ctx.fillStyle = "#004d38"; ctx.font = "800 68px " + SERIF; ctx.textAlign = "left";
+  var en = LANG === "en";
+  y = drawWrapped(ctx, d.name || (en ? "Your name" : "আপনার নাম"), M, y, W - 2 * M, 84, "left");
+  ctx.fillStyle = "#444444"; ctx.font = "400 36px " + SANS;
+  var contact = [d.phone, d.email, d.address].filter(Boolean).join("  •  ");
+  if(contact) y = drawWrapped(ctx, contact, M, y + 8, W - 2 * M, 48, "left");
+  ctx.fillStyle = "#006a4e"; ctx.fillRect(M, y + 22, W - 2 * M, 7);
+  y += 95;
+  function section(title){
+    ctx.fillStyle = "#006a4e"; ctx.font = "700 40px " + SANS; ctx.textAlign = "left";
+    ctx.fillText(title, M, y);
+    ctx.fillStyle = "#cfe3d6"; ctx.fillRect(M, y + 14, W - 2 * M, 3);
+    y += 62;
+    ctx.fillStyle = "#1a1a1a"; ctx.font = "400 37px " + SANS;
+  }
+  if(d.objective){
+    section(en ? "Objective" : "লক্ষ্য");
+    y = drawWrapped(ctx, d.objective, M, y, W - 2 * M, 52, "left") + 42;
+  }
+  if(d.education.length){
+    section(en ? "Education" : "শিক্ষা");
+    d.education.forEach(function(item){
+      ctx.fillText("•", M, y);
+      y = drawWrapped(ctx, item, M + 34, y, W - 2 * M - 34, 52, "left") + 10;
+    });
+    y += 32;
+  }
+  if(d.skills.length){
+    section(en ? "Skills" : "দক্ষতা");
+    y = drawWrapped(ctx, d.skills.join(",  "), M, y, W - 2 * M, 54, "left") + 42;
+  }
+  if(d.experience.length){
+    section(en ? "Experience" : "অভিজ্ঞতা");
+    d.experience.forEach(function(item){
+      ctx.fillText("•", M, y);
+      y = drawWrapped(ctx, item, M + 34, y, W - 2 * M - 34, 52, "left") + 10;
+    });
+  }
+  downloadCanvas(c, "cv.png");
+});
+
+/* ================= Eligibility ================= */
+var EDU_NAMES = {1:"SSC", 2:"HSC", 3:"স্নাতক", 4:"স্নাতকোত্তর"};
+var EDU_NAMES_EN = {1:"SSC", 2:"HSC", 3:"Bachelor's", 4:"Master's"};
+var POSTS = [
+  {title:"অফিস সহায়ক / MLSS", titleEn:"Office Assistant / MLSS", edu:1, bn:0, en:0,
+   desc:"সাধারণত SSC বা সমমান শিক্ষাই যথেষ্ট। সরকারি অফিসে সবচেয়ে বেশি সংখ্যায় নিয়োগ হয় এই পদে।",
+   descEn:"SSC or equivalent is usually enough. This post has the largest number of government office vacancies."},
+  {title:"অফিস সহকারী কাম কম্পিউটার অপারেটর", titleEn:"Office Assistant cum Computer Operator", edu:2, bn:20, en:20,
+   desc:"সাধারণত HSC ও কম্পিউটার টাইপিংয়ে বাংলা ২০ ও ইংরেজি ২০ শব্দ/মিনিট লাগে।",
+   descEn:"Usually requires HSC and computer typing of 20 words/min in both Bangla and English."},
+  {title:"ডাটা এন্ট্রি অপারেটর", titleEn:"Data Entry Operator", edu:2, bn:20, en:25,
+   desc:"সাধারণত HSC ও দ্রুত টাইপিং লাগে — সার্কুলারভেদে বাংলা ২০–২৫ ও ইংরেজি ২৫–৩০ শব্দ/মিনিট হতে পারে।",
+   descEn:"Usually requires HSC and fast typing — depending on the circular, Bangla 20–25 and English 25–30 words/min."},
+  {title:"কম্পিউটার অপারেটর", titleEn:"Computer Operator", edu:3, bn:25, en:30,
+   desc:"সাধারণত স্নাতক (অনেক ক্ষেত্রে বিজ্ঞান বিভাগ) ও বাংলা ২৫, ইংরেজি ৩০ শব্দ/মিনিট টাইপিং লাগে।",
+   descEn:"Usually requires a bachelor's degree (often in science) and typing of Bangla 25, English 30 words/min."},
+  {title:"প্রাথমিক বিদ্যালয়ের সহকারী শিক্ষক", titleEn:"Primary School Assistant Teacher", edu:3, bn:0, en:0,
+   desc:"বর্তমানে সাধারণত স্নাতক ডিগ্রি লাগে। লিখিত ও মৌখিক পরীক্ষার মাধ্যমে নিয়োগ হয়।",
+   descEn:"A bachelor's degree is usually required now. Recruitment is through written and viva exams."},
+  {title:"সহকারী কর্মকর্তা / ব্যাংক অফিসার (সাধারণ পদ)", titleEn:"Assistant Officer / Bank Officer (general posts)", edu:3, bn:0, en:0,
+   desc:"স্নাতক ডিগ্রি লাগে; ব্যাংক ও সরকারি প্রতিষ্ঠানে প্রতিযোগিতামূলক পরীক্ষা হয়।",
+   descEn:"Requires a bachelor's degree; banks and government institutions hold competitive exams."}
+];
+$("eligForm").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var en = LANG === "en";
+  var eduNames = en ? EDU_NAMES_EN : EDU_NAMES;
+  var edu = parseInt($("eEdu").value, 10);
+  var age = parseInt($("eAge").value, 10) || 0;
+  var tBn = parseInt($("eTypeBn").value, 10) || 0;
+  var tEn = parseInt($("eTypeEn").value, 10) || 0;
+  var ageOk = age >= 18 && age <= 32;
+  var yes = 0, near = 0;
+  var html = "";
+  POSTS.forEach(function(p){
+    var eduOk = edu >= p.edu;
+    var typeOk = tBn >= p.bn && tEn >= p.en;
+    var gaps = [];
+    if(!eduOk) gaps.push(en ? eduNames[p.edu] + " education required (you have " + eduNames[edu] + ")"
+                            : eduNames[p.edu] + " শিক্ষা লাগবে (আপনার " + eduNames[edu] + ")");
+    if(age < 18) gaps.push(en ? "you must be at least 18 years old" : "বয়স কমপক্ষে ১৮ বছর হতে হবে");
+    if(age > 32) gaps.push(en ? "the age limit for general government posts is 32 — you are over it"
+                              : "সাধারণ সরকারি পদের বয়সসীমা ৩২ বছর — আপনার বয়স তার বেশি");
+    if(p.bn && tBn < p.bn) gaps.push(en ? "Bangla typing " + p.bn + " words/min required (yours " + tBn + ")"
+                                        : "বাংলা টাইপিং " + bn(p.bn) + " শব্দ/মিনিট লাগবে (আপনার " + bn(tBn) + ")");
+    if(p.en && tEn < p.en) gaps.push(en ? "English typing " + p.en + " words/min required (yours " + tEn + ")"
+                                        : "ইংরেজি টাইপিং " + bn(p.en) + " শব্দ/মিনিট লাগবে (আপনার " + bn(tEn) + ")");
+    var cls, verdict;
+    if(eduOk && ageOk && typeOk){ cls = "yes"; verdict = en ? "✓ You can apply" : "✓ আবেদন করতে পারবেন"; yes++; }
+    else if(ageOk && edu >= p.edu - 1){ cls = "near"; verdict = en ? "A little preparation needed" : "একটু প্রস্তুতি লাগবে"; near++; }
+    else { cls = "no"; verdict = en ? "Not eligible yet" : "এখন যোগ্য নন"; }
+    html += '<div class="post ' + cls + '"><span class="verdict">' + verdict + "</span>" +
+      "<h3>" + (en ? p.titleEn : p.title) + "</h3><p>" + (en ? p.descEn : p.desc) + "</p>" +
+      (gaps.length && cls !== "yes" ? "<p><b>" + (en ? "Still needed:" : "যা বাকি:") + "</b> " + gaps.join("; ") + (en ? "." : "।") + "</p>" : "") +
+      "</div>";
+  });
+  var summary;
+  if(age > 32) summary = en ? "You are over the age limit for general government posts (32 years) — but age is no barrier for private jobs, tuition and your own work. See details below."
+                            : "সাধারণ সরকারি পদের বয়সসীমা (৩২ বছর) পেরিয়ে গেছে — তবে বেসরকারি চাকরি, টিউশন ও নিজের কাজে বয়স বাধা নয়। নিচে বিস্তারিত দেখুন।";
+  else if(age < 18) summary = en ? "You can apply for government jobs once you turn 18. Until then, keep studying and practising typing."
+                                 : "বয়স ১৮ বছর হলেই সরকারি চাকরিতে আবেদন করা যাবে। ততদিন পড়াশোনা ও টাইপিং অনুশীলন চালিয়ে যান।";
+  else summary = en ? "You are currently eligible to apply for " + yes + " types of posts" +
+                      (near ? ", and need a little preparation (education/typing) for " + near + " more." : ".")
+                    : "আপনি এখন " + bn(yes) + " ধরনের পদে আবেদনের যোগ্য" +
+                      (near ? ", আর " + bn(near) + " ধরনের পদের জন্য একটু প্রস্তুতি (শিক্ষা/টাইপিং) লাগবে।" : "।");
+  $("eligResult").innerHTML =
+    '<p class="result-summary">' + summary + "</p>" + html +
+    '<div class="note"><b>' + (en ? "Caution:" : "সতর্কতা:") + "</b> " +
+    (en ? "This is general guidance only. Every circular's requirements (education, age, typing, quota) can differ — always read the official circular before applying."
+        : "এটি সাধারণ নির্দেশনা মাত্র। প্রতিটি সার্কুলারের শর্ত (শিক্ষা, বয়স, টাইপিং, কোটা) আলাদা হতে পারে — আবেদনের আগে অফিসিয়াল সার্কুলার অবশ্যই পড়ুন।") + "</div>";
+  if(!window.__noScroll) $("eligResult").scrollIntoView({behavior:"smooth", block:"nearest"});
+});
+
+/* ================= Tuition ================= */
+$("tuitionForm").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var en = LANG === "en";
+  var role = document.querySelector('input[name="tRole"]:checked').value;
+  var name = $("tName").value.trim(), area = $("tArea").value,
+      subject = $("tSubject").value.trim(), days = $("tDays").value.trim(),
+      budget = $("tBudget").value.trim(), phone = $("tPhone").value.trim();
+  var linesOut = [];
+  if(en){
+    if(role === "guardian"){
+      linesOut.push("Assalamu alaikum, I am a guardian looking for a tutor for my child in Rajshahi.");
+      if(subject) linesOut.push("Class & subject: " + subject);
+    } else {
+      linesOut.push("Assalamu alaikum, I am looking for tuition work in Rajshahi.");
+      if(subject) linesOut.push("Classes & subjects I can teach: " + subject);
+    }
+    linesOut.push("Area: " + area + ", Rajshahi");
+    if(days) linesOut.push("Days/time: " + days);
+    if(budget) linesOut.push("Expected salary: " + budget);
+    if(name) linesOut.push("Name: " + name);
+    if(phone) linesOut.push("Mobile: " + phone);
+    linesOut.push("Sent via KajShohoj. I know about the fee — 20–25% of the first month's salary once the tuition is confirmed, no advance.");
+  } else {
+    if(role === "guardian"){
+      linesOut.push("আসসালামু আলাইকুম, আমি একজন অভিভাবক। রাজশাহীতে আমার সন্তানের জন্য একজন টিউটর খুঁজছি।");
+      if(subject) linesOut.push("ক্লাস ও বিষয়: " + subject);
+    } else {
+      linesOut.push("আসসালামু আলাইকুম, আমি রাজশাহীতে টিউশন খুঁজছি।");
+      if(subject) linesOut.push("যে ক্লাস ও বিষয় পড়াতে পারি: " + subject);
+    }
+    linesOut.push("এলাকা: " + area + ", রাজশাহী");
+    if(days) linesOut.push("দিন/সময়: " + days);
+    if(budget) linesOut.push("বেতন প্রত্যাশা: " + budget);
+    if(name) linesOut.push("নাম: " + name);
+    if(phone) linesOut.push("মোবাইল: " + phone);
+    linesOut.push("কাজসহজের মাধ্যমে পাঠানো হলো। ফি সম্পর্কে জানি — টিউশন নিশ্চিত হলে প্রথম মাসের বেতনের ২০–২৫%, কোনো অগ্রিম নয়।");
+  }
+  $("tuitionMsg").value = linesOut.join("\n");
+  $("copyMsg").disabled = false;
+  $("copiedNote").hidden = true;
+  if(!window.__noScroll) $("tuitionMsg").scrollIntoView({behavior:"smooth", block:"nearest"});
+});
+$("copyMsg").addEventListener("click", function(){
+  var ta = $("tuitionMsg");
+  function done(){ $("copiedNote").hidden = false; }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(ta.value).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    ta.removeAttribute("readonly"); ta.select();
+    try { document.execCommand("copy"); done(); } catch(e) {}
+    ta.setAttribute("readonly", "");
+  }
+});
+
+/* ================= Assignment Maker ================= */
+var ASSIGN_LOGO = null;
+function assignData(){
+  return {
+    uni: $("aUni").value.trim(), dept: $("aDept").value.trim(),
+    code: $("aCode").value.trim(), course: $("aCourse").value.trim(),
+    title: $("aTitle").value.trim(), name: $("aName").value.trim(),
+    id: $("aId").value.trim(), section: $("aSection").value.trim(),
+    teacher: $("aTeacher").value.trim(), pointsRaw: $("aPoints").value
+  };
+}
+function parsePoints(raw){
+  return lines(raw).slice(0, 15).map(function(line){
+    var m = line.match(/^(.{2,80}?)\s*[:：—]\s*(.+)$/);
+    if(m) return {head: m[1].trim(), notes: m[2].trim()};
+    return {head: line, notes: ""};
+  });
+}
+function assignPoints(d){
+  var pts = parsePoints(d.pointsRaw);
+  if(pts.length) return {pts: pts, example: false};
+  var en = LANG === "en";
+  var heads = en
+    ? ["Background of the topic", "Main idea and explanation", "Example", "Advantages and limitations", "Your own opinion"]
+    : ["বিষয়ের পটভূমি", "মূল ধারণা ও ব্যাখ্যা", "উদাহরণ", "সুবিধা ও সীমাবদ্ধতা", "নিজের মতামত"];
+  return {pts: heads.map(function(h){ return {head: h, notes: ""}; }), example: true};
+}
+function assignTexts(d, pts){
+  var en = LANG === "en";
+  var title = d.title || (en ? "Assignment title" : "অ্যাসাইনমেন্টের শিরোনাম");
+  var heads = pts.map(function(p){ return p.head; }).join(", ");
+  return {
+    title: title,
+    toc: en ? "Table of Contents" : "সূচিপত্র",
+    introH: en ? "Introduction" : "ভূমিকা",
+    intro: en
+      ? "The topic of this assignment is “" + title + "”. It discusses, step by step: " + heads + ". Each part is written in my own words, from my own understanding."
+      : "এই অ্যাসাইনমেন্টের বিষয় হলো “" + title + "”। এতে ধাপে ধাপে আলোচনা করা হয়েছে: " + heads + "। প্রতিটি অংশ নিজের ভাষায়, নিজের বোঝা অনুযায়ী লেখা হয়েছে।",
+    introGuide: en
+      ? "Write here: why this topic matters, and what you will discuss in this assignment (4–5 lines, in your own words)."
+      : "এখানে লেখো: বিষয়টি কেন গুরুত্বপূর্ণ, আর এই অ্যাসাইনমেন্টে কী কী আলোচনা করবে (নিজের ভাষায় ৪–৫ লাইন)।",
+    sectionGuide: en
+      ? "Write 5–7 lines here in your own words — the main point, the reason, and one example."
+      : "এই অংশে নিজের ভাষায় ৫–৭ লাইন লেখো — মূল কথা, কারণ আর একটি উদাহরণ দাও।",
+    notesGuide: en
+      ? "Expand your notes above into 5–7 lines in your own words."
+      : "উপরের নোটগুলো নিজের ভাষায় ৫–৭ লাইনে বিস্তারিত লেখো।",
+    conclH: en ? "Conclusion" : "উপসংহার",
+    concl: en
+      ? "In conclusion, to understand “" + title + "”, every part discussed above — " + heads + " — is important. Writing this assignment has made the topic much clearer to me."
+      : "সবশেষে বলা যায়, “" + title + "” বিষয়টি বুঝতে উপরে আলোচিত প্রতিটি অংশই গুরুত্বপূর্ণ — " + heads + "। এই অ্যাসাইনমেন্ট লিখতে গিয়ে বিষয়টি আমার কাছে অনেক পরিষ্কার হয়েছে।",
+    conclGuide: en
+      ? "Add 3–4 lines: what you learned, and your own final opinion."
+      : "আরও ৩–৪ লাইন যোগ করো: কী শিখলে, আর তোমার নিজের শেষ মতামত।",
+    refsH: en ? "References" : "তথ্যসূত্র",
+    refs: en
+      ? ["Book / website name — author, year of publication", "Class lecture notes — course teacher", "Website link — date you visited it"]
+      : ["বই / ওয়েবসাইটের নাম — লেখক, প্রকাশের বছর", "ক্লাসের লেকচার নোট — কোর্স শিক্ষক", "ওয়েবসাইটের লিংক — যেদিন দেখেছ সেই তারিখ"]
+  };
+}
+function renderAssignment(){
+  var d = assignData();
+  var en = LANG === "en";
+  var got = assignPoints(d), pts = got.pts;
+  var t = assignTexts(d, pts);
+  var who = [];
+  who.push("<b>" + (en ? "Name:" : "নাম:") + "</b> " + escapeHtml(d.name || (en ? "Your name" : "আপনার নাম")));
+  if(d.id) who.push("<b>" + (en ? "ID:" : "আইডি:") + "</b> " + escapeHtml(d.id));
+  if(d.section) who.push("<b>" + (en ? "Section:" : "সেকশন:") + "</b> " + escapeHtml(d.section));
+  if(d.dept) who.push("<b>" + (en ? "Department:" : "বিভাগ:") + "</b> " + escapeHtml(d.dept));
+  var html = '<div class="doc-cover">' +
+    (ASSIGN_LOGO ? '<img src="' + $("aLogoThumb").src + '" alt="">' : "") +
+    '<div class="doc-uni">' + escapeHtml(d.uni || (en ? "Your University" : "আপনার বিশ্ববিদ্যালয়")) + "</div>" +
+    '<div class="doc-dept">' + escapeHtml(d.dept || (en ? "Department name" : "বিভাগের নাম")) + "</div>" +
+    '<div class="doc-rule"></div>' +
+    '<div class="doc-course">' + escapeHtml([d.code, d.course].filter(Boolean).join(" — ") || (en ? "Course code & name" : "কোর্স কোড ও নাম")) + "</div>" +
+    '<div class="doc-label">' + (en ? "Assignment" : "অ্যাসাইনমেন্ট") + "</div>" +
+    '<div class="doc-title">' + escapeHtml(t.title) + "</div>" +
+    '<div class="doc-who">' + who.join("<br>") + "</div>" +
+    '<div class="doc-teacher"><span class="tlabel">' + (en ? "Submitted to" : "জমা দিতে হবে") + "</span><br>" +
+    escapeHtml(d.teacher || (en ? "Teacher's name" : "শিক্ষকের নাম")) + "</div></div>";
+  html += '<h3 class="doc-h">' + t.toc + '</h3><ol class="doc-toc"><li>' + t.introH + "</li>" +
+    pts.map(function(p){ return "<li>" + escapeHtml(p.head) + "</li>"; }).join("") +
+    "<li>" + t.conclH + "</li><li>" + t.refsH + "</li></ol>";
+  html += '<h3 class="doc-h">' + t.introH + '</h3><p class="doc-p">' + escapeHtml(t.intro) + "</p>" +
+    '<div class="doc-guide">' + escapeHtml(t.introGuide) + '</div><div class="doc-lines"></div>';
+  pts.forEach(function(p, i){
+    html += '<h3 class="doc-h">' + num(i + 1) + ". " + escapeHtml(p.head) + "</h3>";
+    if(p.notes) html += '<p class="doc-p">' + escapeHtml(p.notes) + "</p>";
+    html += '<div class="doc-guide">' + escapeHtml(p.notes ? t.notesGuide : t.sectionGuide) + '</div><div class="doc-lines"></div>';
+  });
+  html += '<h3 class="doc-h">' + t.conclH + '</h3><p class="doc-p">' + escapeHtml(t.concl) + "</p>" +
+    '<div class="doc-guide">' + escapeHtml(t.conclGuide) + '</div><div class="doc-lines"></div>';
+  html += '<h3 class="doc-h">' + t.refsH + '</h3><ol class="doc-refs">' +
+    t.refs.map(function(r){ return "<li>" + escapeHtml(r) + "</li>"; }).join("") + "</ol>";
+  $("assignDoc").innerHTML = html;
+  $("assignStatus").textContent = got.example
+    ? (en ? "Showing an example structure — type your own points and it will change." : "উদাহরণ কাঠামো দেখানো হচ্ছে — তোমার পয়েন্ট লিখলেই বদলে যাবে।")
+    : (en ? pts.length + " sections built from your points. Now write each one in your own words."
+          : bn(pts.length) + "টি অংশ তোমার পয়েন্ট থেকে তৈরি হয়েছে। এবার প্রতিটি নিজের ভাষায় লেখো।");
+}
+$("assignForm").addEventListener("input", renderAssignment);
+LANG_REFRESH.push(renderAssignment);
+(function setupAssignLogo(){
+  var input = $("aLogoInput"), thumb = $("aLogoThumb"), removeBtn = $("aLogoRemove");
+  input.addEventListener("change", function(){
+    var file = input.files && input.files[0];
+    if(!file) return;
+    var src = URL.createObjectURL(file);
+    var image = new Image();
+    image.onload = function(){
+      ASSIGN_LOGO = image;
+      thumb.src = src; thumb.hidden = false; removeBtn.hidden = false;
+      renderAssignment();
+    };
+    image.src = src;
+  });
+  removeBtn.addEventListener("click", function(){
+    ASSIGN_LOGO = null; input.value = "";
+    thumb.hidden = true; thumb.removeAttribute("src"); removeBtn.hidden = true;
+    renderAssignment();
+  });
+})();
+$("assignCopyCover").addEventListener("click", function(){
+  [["cUni","aUni"],["cDept","aDept"],["cCode","aCode"],["cCourse","aCourse"],["cTitle","aTitle"],
+   ["cName","aName"],["cId","aId"],["cSection","aSection"],["cTeacher","aTeacher"]].forEach(function(pair){
+    if($(pair[0]).value.trim()) $(pair[1]).value = $(pair[0]).value;
+  });
+  if(!ASSIGN_LOGO && LOGOS.uni){
+    ASSIGN_LOGO = LOGOS.uni;
+    $("aLogoThumb").src = $("pUniLogo").src;
+    $("aLogoThumb").hidden = false;
+    $("aLogoRemove").hidden = false;
+  }
+  renderAssignment();
+});
+function drawAssign(ctx, dry){
+  var d = assignData();
+  var en = LANG === "en";
+  var pts = assignPoints(d).pts;
+  var t = assignTexts(d, pts);
+  var W = 1240, M = 110, cx = W / 2, y = 80;
+  function text(str, x, yy, font, color, align, maxW, lineH){
+    ctx.font = font;
+    var ls = wrapLines(ctx, str, maxW);
+    if(!dry){
+      ctx.fillStyle = color; ctx.textAlign = align;
+      ls.forEach(function(l, i){ ctx.fillText(l, x, yy + i * lineH); });
+    }
+    return yy + ls.length * lineH;
+  }
+  function guide(str, yy){
+    ctx.font = "400 33px " + SANS;
+    var ls = wrapLines(ctx, str, W - 2 * M - 52);
+    var h = ls.length * 48 + 40;
+    if(!dry){
+      ctx.fillStyle = "#fdf3dd"; ctx.fillRect(M, yy, W - 2 * M, h);
+      ctx.strokeStyle = "#d9a441"; ctx.lineWidth = 2; ctx.setLineDash([8, 6]);
+      ctx.strokeRect(M, yy, W - 2 * M, h); ctx.setLineDash([]);
+      ctx.fillStyle = "#7a5200"; ctx.textAlign = "left";
+      ls.forEach(function(l, i){ ctx.fillText(l, M + 26, yy + 52 + i * 48); });
+    }
+    return yy + h;
+  }
+  function ruled(yy){
+    if(!dry){
+      ctx.strokeStyle = "#c9d8cd"; ctx.lineWidth = 2;
+      for(var i = 0; i < 3; i++){
+        ctx.beginPath(); ctx.moveTo(M, yy + 56 + i * 60); ctx.lineTo(W - M, yy + 56 + i * 60); ctx.stroke();
+      }
+    }
+    return yy + 196;
+  }
+  function heading(str, yy){
+    yy = text(str, M, yy + 58, "700 46px " + SERIF, "#004d38", "left", W - 2 * M, 58);
+    if(!dry){ ctx.fillStyle = "#cfe3d6"; ctx.fillRect(M, yy - 34, W - 2 * M, 3); }
+    return yy + 14;
+  }
+  /* cover block */
+  var coverTop = y;
+  y += 66;
+  if(ASSIGN_LOGO){
+    if(!dry){
+      var sc = Math.min(300 / ASSIGN_LOGO.naturalWidth, 165 / ASSIGN_LOGO.naturalHeight);
+      var lw = ASSIGN_LOGO.naturalWidth * sc, lh = ASSIGN_LOGO.naturalHeight * sc;
+      ctx.drawImage(ASSIGN_LOGO, cx - lw / 2, y + (165 - lh) / 2, lw, lh);
+    }
+    y += 195;
+  }
+  y = text(d.uni || (en ? "Your University" : "আপনার বিশ্ববিদ্যালয়"), cx, y + 58, "800 62px " + SERIF, "#004d38", "center", W - 320, 78);
+  y = text(d.dept || (en ? "Department name" : "বিভাগের নাম"), cx, y + 18, "600 44px " + SERIF, "#1a1a1a", "center", W - 320, 58);
+  if(!dry){ ctx.fillStyle = "#d92b3a"; ctx.fillRect(cx - 150, y + 22, 300, 8); }
+  y += 92;
+  y = text([d.code, d.course].filter(Boolean).join(" — ") || (en ? "Course code & name" : "কোর্স কোড ও নাম"), cx, y, "700 46px " + SERIF, "#1a1a1a", "center", W - 340, 60);
+  y = text(en ? "Assignment" : "অ্যাসাইনমেন্ট", cx, y + 52, "400 38px " + SERIF, "#555555", "center", W - 340, 50);
+  y = text(t.title, cx, y + 24, "800 56px " + SERIF, "#1a1a1a", "center", W - 380, 72);
+  y += 66;
+  var whoRows = [[en ? "Name:" : "নাম:", d.name || (en ? "Your name" : "আপনার নাম")]];
+  if(d.id) whoRows.push([en ? "ID:" : "আইডি:", d.id]);
+  if(d.section) whoRows.push([en ? "Section:" : "সেকশন:", d.section]);
+  if(d.dept) whoRows.push([en ? "Department:" : "বিভাগ:", d.dept]);
+  whoRows.forEach(function(r){
+    if(!dry){
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#004d38"; ctx.font = "700 42px " + SERIF;
+      ctx.fillText(r[0], 230, y);
+      ctx.fillStyle = "#1a1a1a"; ctx.font = "400 42px " + SERIF;
+      ctx.fillText(r[1], 230 + ctx.measureText(r[0]).width + 16, y);
+    }
+    y += 68;
+  });
+  y += 44;
+  y = text(en ? "Submitted to" : "জমা দিতে হবে", cx, y, "400 37px " + SERIF, "#555555", "center", W - 340, 48);
+  y = text(d.teacher || (en ? "Teacher's name" : "শিক্ষকের নাম"), cx, y + 16, "600 44px " + SERIF, "#1a1a1a", "center", W - 340, 58);
+  y += 58;
+  if(!dry){
+    ctx.strokeStyle = "#006a4e"; ctx.lineWidth = 4;
+    ctx.strokeRect(64, coverTop, W - 128, y - coverTop);
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(80, coverTop + 16, W - 160, y - coverTop - 32);
+  }
+  y += 56;
+  /* contents */
+  y = heading(t.toc, y);
+  var tocItems = [t.introH].concat(pts.map(function(p){ return p.head; }), [t.conclH, t.refsH]);
+  tocItems.forEach(function(item, i){
+    y = text(num(i + 1) + ".  " + item, M + 18, y + 44, "400 40px " + SANS, "#1a1a1a", "left", W - 2 * M - 36, 54);
+  });
+  y += 30;
+  /* introduction */
+  y = heading(t.introH, y);
+  y = text(t.intro, M, y + 40, "400 39px " + SANS, "#1a1a1a", "left", W - 2 * M, 62);
+  y = guide(t.introGuide, y + 14);
+  y = ruled(y);
+  /* sections from the student's points */
+  pts.forEach(function(p, i){
+    y = heading(num(i + 1) + ". " + p.head, y);
+    if(p.notes) y = text(p.notes, M, y + 40, "400 39px " + SANS, "#1a1a1a", "left", W - 2 * M, 62);
+    y = guide(p.notes ? t.notesGuide : t.sectionGuide, y + 14);
+    y = ruled(y);
+  });
+  /* conclusion + references */
+  y = heading(t.conclH, y);
+  y = text(t.concl, M, y + 40, "400 39px " + SANS, "#1a1a1a", "left", W - 2 * M, 62);
+  y = guide(t.conclGuide, y + 14);
+  y = ruled(y);
+  y = heading(t.refsH, y);
+  t.refs.forEach(function(r, i){
+    y = text(num(i + 1) + ".  " + r, M + 18, y + 42, "400 38px " + SANS, "#444444", "left", W - 2 * M - 36, 54);
+  });
+  return y + 80;
+}
+$("assignDownload").addEventListener("click", function(){
+  var probe = document.createElement("canvas").getContext("2d");
+  var H = Math.ceil(drawAssign(probe, true));
+  var c = document.createElement("canvas");
+  c.width = 1240; c.height = H;
+  var ctx = c.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, c.width, c.height);
+  drawAssign(ctx, false);
+  downloadCanvas(c, "assignment.png");
+});
+renderAssignment();
+
+/* ================= Photo Editor ================= */
+(function(){
+  var img = null, rotation = 0, preset = "free";
+  var input = $("editInput"), body = $("editBody"), before = $("editBefore"),
+      canvas = $("editCanvas"), info = $("editInfo");
+  var bright = $("editBright"), contrast = $("editContrast"), sat = $("editSat"),
+      zoom = $("editZoom"), ox = $("editX"), oy = $("editY"), white = $("editWhite");
+
+  input.addEventListener("change", function(){
+    var file = input.files && input.files[0];
+    if(!file) return;
+    var src = URL.createObjectURL(file);
+    var image = new Image();
+    image.onload = function(){
+      img = image; rotation = 0;
+      before.src = src; body.hidden = false;
+      render();
+    };
+    image.onerror = function(){
+      body.hidden = false;
+      info.textContent = LANG === "en" ? "Could not read that image — please choose another." : "ছবিটি পড়া যায়নি — অন্য ছবি দিন।";
+    };
+    image.src = src;
+  });
+
+  document.querySelectorAll("[data-preset]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      preset = btn.getAttribute("data-preset");
+      document.querySelectorAll("[data-preset]").forEach(function(b){
+        b.classList.toggle("active", b === btn);
+      });
+      if(img) render();
+    });
+  });
+  $("editRotate").addEventListener("click", function(){
+    rotation = (rotation + 90) % 360;
+    if(img) render();
+  });
+  [bright, contrast, sat, zoom, ox, oy].forEach(function(el){
+    el.addEventListener("input", function(){ if(img) render(); });
+  });
+  white.addEventListener("change", function(){ if(img) render(); });
+  $("editReset").addEventListener("click", function(){
+    bright.value = 100; contrast.value = 100; sat.value = 100;
+    zoom.value = 1; ox.value = 0; oy.value = 0; white.checked = false;
+    rotation = 0;
+    if(img) render();
+  });
+  LANG_REFRESH.push(function(){ if(img) render(); });
+
+  function rotatedSource(){
+    var swap = rotation === 90 || rotation === 270;
+    var c = document.createElement("canvas");
+    c.width = swap ? img.naturalHeight : img.naturalWidth;
+    c.height = swap ? img.naturalWidth : img.naturalHeight;
+    var ctx = c.getContext("2d");
+    ctx.translate(c.width / 2, c.height / 2);
+    ctx.rotate(rotation * Math.PI / 180);
+    ctx.drawImage(img, -img.naturalWidth / 2, -img.naturalHeight / 2);
+    return c;
+  }
+
+  function render(){
+    var src = rotatedSource();
+    var outW, outH;
+    if(preset === "passport"){ outW = 413; outH = 531; }
+    else if(preset === "square"){ outW = 800; outH = 800; }
+    else {
+      var cap = 1600, sc = Math.min(1, cap / Math.max(src.width, src.height));
+      outW = Math.max(1, Math.round(src.width * sc));
+      outH = Math.max(1, Math.round(src.height * sc));
+    }
+    canvas.width = outW; canvas.height = outH;
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, outW, outH);
+    var z = parseFloat(zoom.value);
+    var scale = Math.max(outW / src.width, outH / src.height) * z;
+    if(preset === "free" && z === 1) scale = Math.min(outW / src.width, outH / src.height);
+    var dw = src.width * scale, dh = src.height * scale;
+    var dx = (outW - dw) / 2 + (parseFloat(ox.value) / 100) * outW * 0.5;
+    var dy = (outH - dh) / 2 + (parseFloat(oy.value) / 100) * outH * 0.5;
+    ctx.drawImage(src, dx, dy, dw, dh);
+
+    var bF = parseFloat(bright.value) / 100;
+    var cF = parseFloat(contrast.value) / 100;
+    var sF = parseFloat(sat.value) / 100;
+    var doWhite = white.checked;
+    if(bF !== 1 || cF !== 1 || sF !== 1 || doWhite){
+      var data = ctx.getImageData(0, 0, outW, outH);
+      var px = data.data;
+      for(var i = 0; i < px.length; i += 4){
+        var r = px[i], g = px[i + 1], bl = px[i + 2];
+        if(doWhite){
+          var mn = Math.min(r, g, bl);
+          if(mn > 185){
+            var t = Math.min(1, (mn - 185) / 55);
+            r += (255 - r) * t; g += (255 - g) * t; bl += (255 - bl) * t;
+          }
+        }
+        r *= bF; g *= bF; bl *= bF;
+        r = (r - 128) * cF + 128;
+        g = (g - 128) * cF + 128;
+        bl = (bl - 128) * cF + 128;
+        var gray = 0.299 * r + 0.587 * g + 0.114 * bl;
+        px[i]     = Math.max(0, Math.min(255, gray + (r - gray) * sF));
+        px[i + 1] = Math.max(0, Math.min(255, gray + (g - gray) * sF));
+        px[i + 2] = Math.max(0, Math.min(255, gray + (bl - gray) * sF));
+      }
+      ctx.putImageData(data, 0, 0);
+    }
+    var label = preset === "passport"
+      ? (LANG === "en" ? "Passport 35×45 mm" : "পাসপোর্ট 35×45 mm")
+      : preset === "square" ? (LANG === "en" ? "Square 1:1" : "স্কয়ার 1:1")
+      : (LANG === "en" ? "Original size" : "আসল মাপ");
+    info.textContent = label + "  •  " + num(outW) + " × " + num(outH) + " px  •  JPG";
+  }
+
+  $("editDownload").addEventListener("click", function(){
+    if(!img) return;
+    canvas.toBlob(function(blob){
+      if(!blob) return;
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = preset === "passport" ? "passport-photo.jpg" : "edited-photo.jpg";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+      var kb = (blob.size / 1024).toFixed(1);
+      info.textContent += "  •  " + num(kb) + " KB";
+    }, "image/jpeg", 0.92);
+  });
+})();
+
+/* ================= Writing Improver (লেখা সাজানো) ================= */
+(function(){
+  var input = $("writeInput"), result = $("writeResult");
+  var STOP = {};
+  ("the a an and or but of to in on for with is are was were be been it this that i you he she we they my your his her our their as at by from not have has had will would can could do does did so if then than too very just " +
+   "এবং ও আর কিন্তু যে এই সেই তা তার তাদের আমার তোমার আপনার আমি তুমি আপনি সে তারা আমরা হয় হবে ছিল আছে নেই না করে করা হয়েছ থেকে জন্য মধ্যে উপর নিচে কাছে দিয়ে নিয়ে বলে মতো এমন যেমন তখন এখন যখন যদি তবে তাই আরও খুব শুধু এক একটি দুই")
+   .split(/\s+/).forEach(function(w){ STOP[w] = true; });
+
+  function wordsOf(text){
+    return text.split(/\s+/).map(function(w){
+      return w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+    }).filter(Boolean);
+  }
+  function sentencesOf(text){
+    var parts = text.replace(/\n+/g, " ").match(/[^.!?।]+[.!?।]?/g) || [];
+    return parts.map(function(s){ return s.trim(); }).filter(function(s){ return wordsOf(s).length > 0; });
+  }
+  function countMatches(text, re){
+    var m = text.match(re);
+    return m ? m.length : 0;
+  }
+
+  function cleanText(raw){
+    var fixes = {spaces: 0, doublePunct: 0, spaceBefore: 0, missingSpace: 0, caps: 0};
+    var t = raw.replace(/\r\n?/g, "\n");
+    fixes.spaces += countMatches(t, /[ \t]{2,}/g) + countMatches(t, /\n{3,}/g) + countMatches(t, /[ \t]+$/gm);
+    t = t.replace(/[ \t]+/g, " ").replace(/ +$/gm, "").replace(/^ +/gm, "").replace(/\n{3,}/g, "\n\n");
+    fixes.spaceBefore += countMatches(t, / +([.,!?;:।])/g);
+    t = t.replace(/ +([.,!?;:।])/g, "$1");
+    fixes.doublePunct += countMatches(t, /\.\.(?!\.)/g) + countMatches(t, /([!?।,;:])\1+/g) + countMatches(t, /\.{4,}/g);
+    t = t.replace(/\.{4,}/g, "...").replace(/\.\.(?!\.)/g, ".").replace(/([!?।,;:])\1+/g, "$1");
+    fixes.missingSpace += countMatches(t, /([.!?।,;:])(?=[^\s\d.,!?।;:)"'”’])/g);
+    t = t.replace(/([.!?।,;:])(?=[^\s\d.,!?।;:)"'”’])/g, "$1 ");
+    t = t.replace(/(^|[.!?।]\s+|\n\s*)([a-z])/g, function(m, pre, ch){
+      fixes.caps++;
+      return pre + ch.toUpperCase();
+    });
+    t = t.replace(/\bi\b/g, function(){ fixes.caps++; return "I"; });
+    return {text: t.trim(), fixes: fixes};
+  }
+
+  function analyze(){
+    var en = LANG === "en";
+    var raw = input.value;
+    if(!raw.trim()){
+      result.innerHTML = "<p style=\"margin:0;color:var(--muted)\">" +
+        (en ? "Paste some writing first, then press the button." : "আগে কিছু লেখা বসাও, তারপর বাটন চাপো।") + "</p>";
+      return;
+    }
+    var words = wordsOf(raw);
+    var sents = sentencesOf(raw);
+    var paras = raw.split(/\n\s*\n/).filter(function(p){ return p.trim(); }).length || 1;
+    var avg = sents.length ? (words.length / sents.length) : words.length;
+    var avgTxt = (Math.round(avg * 10) / 10).toFixed(1).replace(/\.0$/, "");
+
+    var freq = {};
+    words.forEach(function(w){
+      var k = w.toLowerCase();
+      if(k.length < 3 || STOP[k] || /^\d+$/.test(k)) return;
+      freq[k] = (freq[k] || 0) + 1;
+    });
+    var repeated = Object.keys(freq).filter(function(k){ return freq[k] >= 3; })
+      .sort(function(a, b){ return freq[b] - freq[a]; }).slice(0, 12);
+
+    var longSents = sents.map(function(s){ return {s: s, n: wordsOf(s).length}; })
+      .filter(function(x){ return x.n > 25; });
+
+    var cleaned = cleanText(raw);
+    var f = cleaned.fixes;
+    var fixLines = [];
+    if(f.spaces) fixLines.push(en ? "Extra spaces / blank lines cleaned: " + f.spaces : "অতিরিক্ত স্পেস / ফাঁকা লাইন পরিষ্কার: " + bn(f.spaces) + "টি");
+    if(f.doublePunct) fixLines.push(en ? "Double punctuation fixed (e.g. “..” → “.”): " + f.doublePunct : "দ্বিগুণ যতিচিহ্ন ঠিক করা (যেমন “..” → “.”): " + bn(f.doublePunct) + "টি");
+    if(f.spaceBefore) fixLines.push(en ? "Space before punctuation removed: " + f.spaceBefore : "যতিচিহ্নের আগের স্পেস সরানো: " + bn(f.spaceBefore) + "টি");
+    if(f.missingSpace) fixLines.push(en ? "Missing space after punctuation added: " + f.missingSpace : "যতিচিহ্নের পরে বাদ পড়া স্পেস যোগ: " + bn(f.missingSpace) + "টি");
+    if(f.caps) fixLines.push(en ? "English capital letters fixed: " + f.caps : "ইংরেজি বড় হাতের অক্ষর ঠিক করা: " + bn(f.caps) + "টি");
+
+    var html = '<div class="stat-grid">' +
+      '<div class="stat"><b>' + num(words.length) + "</b><span>" + (en ? "Words" : "শব্দ") + "</span></div>" +
+      '<div class="stat"><b>' + num(sents.length) + "</b><span>" + (en ? "Sentences" : "বাক্য") + "</span></div>" +
+      '<div class="stat"><b>' + num(avgTxt) + "</b><span>" + (en ? "Avg. words / sentence" : "গড় শব্দ / বাক্য") + "</span></div>" +
+      '<div class="stat"><b>' + num(paras) + "</b><span>" + (en ? "Paragraphs" : "অনুচ্ছেদ") + "</span></div></div>";
+
+    html += "<h3>" + (en ? "Repeated words" : "বারবার আসা শব্দ") + "</h3>";
+    if(repeated.length){
+      html += '<div class="word-chips">' + repeated.map(function(k){
+        return "<span>" + escapeHtml(k) + " × " + num(freq[k]) + "</span>";
+      }).join("") + "</div><p class=\"hint\">" +
+        (en ? "These words come up a lot — try a synonym or restructure a few sentences."
+            : "এই শব্দগুলো অনেকবার এসেছে — কয়েক জায়গায় সমার্থক শব্দ বা বাক্য বদলে দেখো।") + "</p>";
+    } else {
+      html += '<p class="good">' + (en ? "No word is repeated too often. Good." : "কোনো শব্দ অতিরিক্ত বারবার আসেনি। ভালো।") + "</p>";
+    }
+
+    html += "<h3>" + (en ? "Very long sentences (over 25 words)" : "অতিরিক্ত লম্বা বাক্য (২৫ শব্দের বেশি)") + "</h3>";
+    if(longSents.length){
+      html += "<ul>" + longSents.slice(0, 6).map(function(x){
+        var snip = x.s.length > 110 ? x.s.slice(0, 110) + "…" : x.s;
+        return "<li><b>" + num(x.n) + (en ? " words:</b> " : " শব্দ:</b> ") + escapeHtml(snip) + "</li>";
+      }).join("") + "</ul><p class=\"hint\">" +
+        (en ? "Long sentences are hard to read — split them into two where you can."
+            : "লম্বা বাক্য পড়তে কঠিন — যেখানে পারো দুই ভাগ করে দাও।") + "</p>";
+    } else {
+      html += '<p class="good">' + (en ? "No over-long sentences. Sentence length looks fine." : "অতিরিক্ত লম্বা বাক্য নেই। বাক্যের দৈর্ঘ্য ঠিক আছে।") + "</p>";
+    }
+
+    html += "<h3>" + (en ? "Small fixes made" : "যে ছোট ভুলগুলো ঠিক করা হলো") + "</h3>";
+    if(fixLines.length){
+      html += "<ul>" + fixLines.map(function(l){ return "<li>" + escapeHtml(l) + "</li>"; }).join("") + "</ul>";
+    } else {
+      html += '<p class="good">' + (en ? "No spacing or punctuation mistakes found." : "স্পেস বা যতিচিহ্নের কোনো ভুল পাওয়া যায়নি।") + "</p>";
+    }
+
+    html += "<h3>" + (en ? "Cleaned copy" : "পরিষ্কার কপি") + "</h3>" +
+      '<textarea id="writeClean" readonly aria-label="' + (en ? "Cleaned copy of your writing" : "তোমার লেখার পরিষ্কার কপি") + '"></textarea>' +
+      '<div class="btn-row"><button type="button" class="btn" id="writeCopy">' +
+      (en ? "Copy cleaned text" : "পরিষ্কার লেখা কপি করো") + '</button>' +
+      '<span class="copied" id="writeCopied" hidden>' + (en ? "Copied ✓" : "কপি হয়েছে ✓") + "</span></div>" +
+      '<p class="hint">' + (en
+        ? "This only cleans spacing, punctuation and capitals — your words and meaning stay yours. It does not remove AI detection or plagiarism."
+        : "এখানে শুধু স্পেস, যতিচিহ্ন ও বড় হাতের অক্ষর পরিষ্কার করা হয়েছে — শব্দ ও অর্থ তোমারই থাকে। এটি AI ডিটেকশন বা প্ল্যাজিয়ারিজম সরায় না।") + "</p>";
+
+    result.innerHTML = html;
+    $("writeClean").value = cleaned.text;
+    $("writeCopy").addEventListener("click", function(){
+      var ta = $("writeClean");
+      function done(){ $("writeCopied").hidden = false; }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(ta.value).then(done, function(){ fallback(); });
+      } else fallback();
+      function fallback(){
+        ta.removeAttribute("readonly"); ta.select();
+        try { document.execCommand("copy"); done(); } catch(e) {}
+        ta.setAttribute("readonly", "");
+      }
+    });
+  }
+
+  $("writeAnalyze").addEventListener("click", analyze);
+  $("writeClear").addEventListener("click", function(){
+    input.value = "";
+    result.innerHTML = "<p style=\"margin:0;color:var(--muted)\">" +
+      (LANG === "en" ? "Paste your writing and press “Check & clean my writing” — the counts and a cleaned copy will appear here."
+                     : "লেখা বসিয়ে “লেখা যাচাই ও সাজাও” চাপলেই এখানে হিসাব ও পরিষ্কার কপি আসবে।") + "</p>";
+    input.focus();
+  });
+  LANG_REFRESH.push(function(){ if(input.value.trim() && $("writeClean")) analyze(); });
+})();
+
+/* ================= bKash number copy ================= */
+$("copyBkash").addEventListener("click", function(){
+  var number = $("bkashNumber").textContent.trim();
+  function done(){ $("bkashCopied").hidden = false; }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(number).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = number;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+});
+
+/* ================= App install (PWA) ================= */
+(function(){
+  var btn = $("installBtn"), panel = $("installPanel"), chip = $("installedChip");
+  var deferred = null;
+  function isStandalone(){
+    return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  }
+  function showInstalled(){
+    btn.hidden = true; panel.hidden = true; chip.hidden = false;
+  }
+  if(isStandalone()) showInstalled();
+  window.addEventListener("beforeinstallprompt", function(e){
+    e.preventDefault();
+    deferred = e;
+  });
+  window.addEventListener("appinstalled", function(){ deferred = null; showInstalled(); });
+  btn.addEventListener("click", function(){
+    if(deferred){
+      var promptEvent = deferred;
+      deferred = null;
+      promptEvent["prompt"](); /* the browser's own install dialog, not window.prompt */
+      if(promptEvent.userChoice){
+        promptEvent.userChoice.then(function(choice){
+          if(choice && choice.outcome === "accepted") showInstalled();
+          else panel.hidden = false;
+        }).catch(function(){ panel.hidden = false; });
+      }
+    } else {
+      panel.hidden = !panel.hidden;
+      if(!panel.hidden) panel.scrollIntoView({block: "nearest", behavior: "smooth"});
+    }
+  });
+  $("installClose").addEventListener("click", function(){ panel.hidden = true; btn.focus(); });
+
+  /* Offline shell: register the service worker where the host allows it.
+     If the runtime only serves it under assets/, the broader scope is
+     refused and we quietly carry on — install via Add to Home screen
+     still works, the page just needs a connection. */
+  if("serviceWorker" in navigator && window.isSecureContext){
+    navigator.serviceWorker.register("data:application/javascript;base64,LyogS2FqU2hvaG9qIHNlcnZpY2Ugd29ya2VyIOKAlCBjYWNoZXMgdGhlIGFwcCBzaGVsbCBmb3Igb2ZmbGluZSB1c2UuCiAgIFJlZ2lzdGVyZWQgZnJvbSBpbmRleC5odG1sOyBpZiB0aGUgaG9zdGluZyBydW50aW1lIGRvZXMgbm90IGFsbG93IGEKICAgcm9vdC1zY29wZSB3b3JrZXIsIHJlZ2lzdHJhdGlvbiBmYWlscyBxdWlldGx5IGFuZCB0aGUgc2l0ZSB3b3JrcyBhcyB1c3VhbC4gKi8KdmFyIENBQ0hFID0gImthanNob2hvai12MSI7CnZhciBTSEVMTCA9IFsiLi4vIiwgIi4uL2luZGV4Lmh0bWwiLCAibWFuaWZlc3Qud2VibWFuaWZlc3QiLCAiaWNvbi0xOTIucG5nIiwgImljb24tNTEyLnBuZyJdOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IHJldHVybiBjYWNoZS5hZGRBbGwoU0hFTEwpOyB9KQogICAgICAudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgICAgIC5jYXRjaChmdW5jdGlvbiAoKSB7IC8qIHNoZWxsIG5vdCByZWFjaGFibGUgZnJvbSB0aGlzIHNjb3BlOyBpZ25vcmUgKi8gfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrKSB7IHJldHVybiBrID09PSBDQUNIRSA/IG51bGwgOiBjYWNoZXMuZGVsZXRlKGspOyB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIGlmIChldmVudC5yZXF1ZXN0Lm1ldGhvZCAhPT0gIkdFVCIpIHJldHVybjsKICBldmVudC5yZXNwb25kV2l0aCgKICAgIGZldGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsgY2FjaGUucHV0KGV2ZW50LnJlcXVlc3QsIGNvcHkpOyB9KS5jYXRjaChmdW5jdGlvbiAoKSB7fSk7CiAgICAgIHJldHVybiByZXM7CiAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7CiAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goZXZlbnQucmVxdWVzdCkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgICAgcmV0dXJuIGhpdCB8fCBjYWNoZXMubWF0Y2goIi4uL2luZGV4Lmh0bWwiKTsKICAgICAgfSk7CiAgICB9KQogICk7Cn0pOwo=", {scope: "./"}).catch(function(){});
+  }
+
+  /* Bottom navigation: highlight the tool currently on screen */
+  var links = {};
+  document.querySelectorAll("nav.bottom-nav a[data-nav]").forEach(function(a){
+    links[a.getAttribute("data-nav")] = a;
+  });
+  if("IntersectionObserver" in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        Object.keys(links).forEach(function(k){ links[k].classList.toggle("active", k === en.target.id); });
+      });
+    }, {rootMargin: "-35% 0px -55% 0px"});
+    ["photo","photo-editor","cover","assignment","writing","cv","eligibility","tuition"].forEach(function(id){
+      var el = $(id); if(el) spy.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
